@@ -77,6 +77,7 @@
 - [Art. 58. · Succursali di imprese di investimento estere](art-058.md)
 - [Art. 59. · Sistemi di indennizzo](art-059.md)
 - [Art. 60. · Adesione ai sistemi d'indennizzo da parte di intermediari esteri](art-060.md)
+- [Art. 60-bis. · Responsabilita' delle SIM, delle SGR e delle SICAV per illecito amministrativo dipendente da reato](art-060-bis.md)
 - [XIV](altro/chp_XIV.md)
 - [Art. 61. · Mercati regolamentati di strumenti finanziari](art-061.md)
 - [Art. 62. · Regolamento del mercato](art-062.md)
