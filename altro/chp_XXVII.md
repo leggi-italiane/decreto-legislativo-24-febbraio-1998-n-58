@@ -1,1 +1,1 @@
-## Sezione V · Collegio sindacale
+## Sezione V · Organi di controllo
