@@ -87,7 +87,7 @@
 - [Art. 67. · Riconoscimento dei mercati](art-067.md)
 - [Art. 68. · Sistemi di garanzia dei contratti](art-068.md)
 - [Art. 69. · Compensazione e liquidazione delle operazioni su strumenti finanziari non derivati](art-069.md)
-- [Art. 70. · Compensazione e garanzia delle operazioni su strumenti finanziari derivati](art-070.md)
+- [Art. 70. · (Compensazione e garanzia delle operazioni su strumenti finanziari)](art-070.md)
 - [Art. 72. · Disciplina delle insolvenze di mercato](art-072.md)
 - [Art. 73. · Vigilanza sulle societa' di gestione](art-073.md)
 - [Art. 74. · Vigilanza sui mercati](art-074.md)
