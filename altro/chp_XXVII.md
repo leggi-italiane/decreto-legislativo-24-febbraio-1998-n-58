@@ -1,1 +1,1 @@
-## Sezione VI · Revisione contabile
+## Sezione V · Collegio sindacale

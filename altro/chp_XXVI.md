@@ -1,1 +1,1 @@
-## Sezione V · Collegio sindacale
+## Sezione IV · Azioni di risparmio

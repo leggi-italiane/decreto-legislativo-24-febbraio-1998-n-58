@@ -1,1 +1,1 @@
-## Sezione I · Assetti proprietari
+## CAPO II · DISCIPLINA DELLE SOCIETA' CON AZIONI QUOTATE

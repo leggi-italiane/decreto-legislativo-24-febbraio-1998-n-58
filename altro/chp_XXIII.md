@@ -1,1 +1,1 @@
-## Sezione II · Tutela delle minoranze
+## Sezione I · Assetti proprietari
