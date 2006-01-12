@@ -1,1 +1,1 @@
-## TITOLO I-BIS · ABUSO DI INFORMAZIONI PRIVILEGIATE E MANIPOLAZIONE DEL MERCATO CAPO I DISPOSIZIONI GENERALI
+## Sezione VI-bis · Rapporti con societa' estere aventi sede legale in Stati che non garantiscono la trasparenza societaria

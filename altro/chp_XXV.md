@@ -1,1 +1,1 @@
-## Sezione III · Deleghe di voto
+## Sezione II · Tutela delle minoranze
