@@ -1,6 +1,6 @@
-## Art. 25-bis. · (Prodotti finanziari emessi da banche e da imprese di assicurazione).
+## Art. 25-bis. · Prodotti finanziari emessi da banche e da imprese di assicurazione).
 
-1. Gli articoli 21 e 23 si applicano alla sottoscrizione e al collocamento di prodotti finanziari emessi da banche nonche', in quanto compatibili, da imprese di assicurazione.
+1. Gli articoli 21 e 23 si applicano alla sottoscrizione e al collocamento di prodotti finanziari emessi da banche e , da imprese di assicurazione.
 
 2. In relazione ai prodotti di cui al comma 1 e nel perseguimento delle finalita' di cui all'articolo 5, comma 3, la CONSOB esercita sui soggetti abilitati e sulle imprese di assicurazione i poteri di vigilanza regolamentare, informativa e ispettiva di cui all'articolo 6, comma 2, all'articolo 8, commi 1 e 2, e all'articolo 10, comma 1, nonche' i poteri di cui all'articolo 7, comma 1.
 
@@ -10,4 +10,4 @@
 
 5. I commi 3 e 4 si applicano anche all'organo che svolge funzioni di controllo e alle societa' incaricate della revisione contabile presso le societa' che controllano l'impresa di assicurazione o che sono da queste controllate ai sensi dell'articolo 2359 del codice civile.
 
-6. L'ISVAP e la CONSOB si comunicano reciprocamente le ispezioni da ciascuna disposte sulle imprese di assicurazione. Ciascuna autorita' puo' chiedere all'altra di svolgere accertamenti su aspetti di propria competenza
+6. L'ISVAP e la CONSOB si comunicano reciprocamente le ispezioni da ciascuna disposte sulle imprese di assicurazione. Ciascuna autorita' puo' chiedere all'altra di svolgere accertamenti su aspetti di propria competenza.
