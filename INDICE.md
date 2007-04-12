@@ -204,7 +204,7 @@
 - [Art. 154-bis. · Dirigente preposto alla redazione dei documenti contabili societari).](art-154-bis.md)
 - [Sezione VI · Revisione contabile](altro/chp_XXXI.md)
 - [Art. 155. · Attivita' di revisione contabile](art-155.md)
-- [Art. 156. · Giudizi sui bilanci](art-156.md)
+- [Art. 156. · Relazioni di revisione](art-156.md)
 - [Art. 157. · Effetti dei giudizi sui bilanci](art-157.md)
 - [Art. 158. · Proposte di aumento di capitale, di fusione, di scissione e di distribuzione di acconti sui dividendi](art-158.md)
 - [Art. 159. · (Conferimento e revoca dell'incarico).](art-159.md)
