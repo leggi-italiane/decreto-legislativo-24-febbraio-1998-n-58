@@ -1,1 +1,1 @@
-## TITOLO III · EMITTENTI CAPO I INFORMAZIONE SOCIETARIA
+## Sezione III · Disposizioni comuni

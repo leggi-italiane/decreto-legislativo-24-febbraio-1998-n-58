@@ -1,1 +1,1 @@
-## Sezione II · Tutela delle minoranze
+## CAPO II · DISCIPLINA DELLE SOCIETA' CON AZIONI QUOTATE

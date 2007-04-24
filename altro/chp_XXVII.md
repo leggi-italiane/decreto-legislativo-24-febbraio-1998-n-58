@@ -1,1 +1,1 @@
-## Sezione IV · Azioni di risparmio ed altre categorie di azioni
+## Sezione I-bis · Informazioni sull'adesione a codici di comportamento

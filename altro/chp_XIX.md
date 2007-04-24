@@ -1,1 +1,1 @@
-## CAPO II · OFFERTE PUBBLICHE DI ACQUISTO O DI SCAMBIO Sezione I Disposizioni generali
+## Sezione I · Offerta al pubblico di strumenti finanziari comunitari e di prodotti finanziari diversi dalle quote o azioni di OICR aperti

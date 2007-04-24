@@ -1,1 +1,1 @@
-## Sezione I · Assetti proprietari
+## Sezione II · Offerte pubbliche di acquisto obbligatorie
