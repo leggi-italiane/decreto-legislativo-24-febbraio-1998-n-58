@@ -2,7 +2,7 @@
 
 1. Nel presente Capo si intendono per:
 
-a) "strumenti finanziari comunitari": gli strumenti finanziari di cui all'articolo 1, comma 2, lettere a), b), qualsiasi altro titolo normalmente negoziato che permetta di acquisire gli strumenti indicati in precedenza mediante sottoscrizione o scambio o che comporti un regolamento a pronti determinato con riferimento a strumenti finanziari comunitari, valute, tassi di interesse o rendimenti, merci o altri indici o misure nonche' le quote di fondi chiusi;
+a) "strumenti finanziari comunitari": i valuti mobiliari e le quote di fondi chiusi;
 
 b) "titoli di capitale": le azioni e altri strumenti negoziabili equivalenti ad azioni di societa' nonche' qualsiasi altro tipo di strumento finanziario comunitario negoziabile che attribuisca il diritto di acquisire i summenzionati strumenti mediante conversione o esercizio di diritti che essi conferiscono, purche' gli strumenti di quest'ultimo tipo siano emessi dall'emittente delle azioni sottostanti o da un'entita' appartenente al gruppo di detto emittente;
 

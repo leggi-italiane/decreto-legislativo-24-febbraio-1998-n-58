@@ -1,45 +1,55 @@
 ## Allegato
 
-SEZIONE A - Servizi
+Sezione A - Attivita' e servizi di investimento.
 
-1. Ricezione e trasmissione, per conto degli investitori, di ordini in relazione a uno o piu' strumenti indicati nella sezione B.
+(1) Ricezione e trasmissione di ordini riguardanti uno o piu' strumenti finanziari.
 
-2. Esecuzione di tali ordini per conto terzi.
+(2) Esecuzione di ordini per conto dei clienti.
 
-3. Negoziazione per conto proprio di tutti gli strumenti indicati nella sezione B.
+(3) Negoziazione per conto proprio.
 
-4. Gestione, su base discrezionale e individualizzata, di portafogli di investimento nell'ambito di un mandato conferito dagli investitori, qualora tali portafogli includano uno o piu' strumenti contemplati nella sezione B.
+(4) Gestione di portafogli.
 
-5. Assunzione a fermo per tutte o per alcune emissioni degli strumenti indicati nella sezione B e collocamento di tali emissioni.
+(5) Consulenza in materia di investimenti.
 
-SEZIONE B - Strumenti
+(6) Sottoscrizione e/o collocamento di strumenti finanziari con assunzione a fermo ovvero con assunzione di garanzia nei confronti dell'emittente.
 
-1. Valori mobiliari.
+(7) Collocamento di strumenti finanziari senza assunzione a fermo ne' assunzione di garanzia nei confronti dell'emittente.
 
-2. Quote di un organismo di investimento collettivo.
+(8) Gestione di sistemi multilaterali di negoziazione.
 
-3. Strumenti del mercato monetario.
+Sezione B - Servizi accessori.
 
-4. Contratti a termine fermo (futures) su strumenti finanziari, compresi gli strumenti equivalenti che si regolano in contanti.
+(1) Affitto di cassette di sicurezza e amministrazione di strumenti finanziari per conto dei clienti, inclusi la custodia e i servizi connessi come la gestione di contante/garanzie collaterali. (2) Concessione di crediti o prestiti agli investitori per consentire loro di effettuare un'operazione relativa a uno o piu' strumenti finanziari, nella quale interviene l'impresa che concede il credito o il prestito.
 
-5. Contratti a termine su tassi di interesse (FRA).
+(3) Consulenza alle imprese in materia di struttura del capitale, di strategia industriale e di questioni connesse, nonche' consulenza e servizi concernenti le concentrazioni e l'acquisto di imprese.
 
-6. Contratti SWAPS su tassi di interesse, su valute o contratti di scambio connessi a indici azionari ("equity swaps").
+(4) Servizio di cambio quando detto servizio e' legato alla fornitura di servizi di investimento.
 
-7. Opzioni per acquistare o vendere qualsiasi strumento contemplato da questa sezione dell'Allegato, compresi gli strumenti equivalenti che si regolano in contanti. Sono comprese in particolare in questa categoria le opzioni su valute e sui tassi di interesse.
+(5) Ricerca in materia di investimenti e analisi finanziaria o altre forme di raccomandazione generale riguardanti le operazioni relative a strumenti finanziari.
 
-SEZIONE C - Servizi accessori
+(6) Servizi connessi con l'assunzione a fermo.
 
-1. Custodia e amministrazione in relazione a uno o piu' degli strumenti indicati nella sezione B.
+(7) Servizi e attivita' di investimento, nonche' servizi accessori del tipo di cui alle sezioni A o B, collegati agli strumenti derivati di cui alla sezione C, punti (5), (6), (7) e (10), se legati alla prestazione di servizi di investimento o accessori.
 
-2. Affitto di cassette di sicurezza.
+Sezione C - Strumenti finanziari.
 
-3. Concessione di crediti o prestiti agli investitori per consentire loro di effettuare una transazione relativa a uno o piu' strumenti indicati nella sezione B, transazione in cui interviene l'impresa che concede il credito o il prestito.
+(1) Valori mobiliari.
 
-4. Consulenza alle imprese in materia di struttura finanziaria, di strategia industriale e di questioni connesse, nonche' consulenza e servizi concernenti le concentrazioni e l'acquisto di imprese.
+(2) Strumenti del mercato monetario.
 
-5. Servizi connessi all'assunzione a fermo.
+(3) Quote di un organismo di investimento collettivo.
 
-6. Consulenza in materia di investimenti in merito a uno o piu' degli strumenti elencati nella sezione B.
+(4) Contratti di opzione, contratti finanziari a termine standardizzati ("future"), "swap", accordi per scambi futuri di tassi di interesse e altri contratti derivati connessi a valori mobiliari, valute, tassi di interesse o rendimenti, o ad altri strumenti derivati, indici finanziari o misure finanziarie che possono essere regolati con consegna fisica del sottostante o attraverso il pagamento di differenziali in contanti.
 
-7. Servizio di cambio allorquando detto servizio e' legato alla fornitura di servizi di investimento.
+(5) Contratti di opzione, contratti finanziari a termine standardizzati ("future"), "swap", accordi per scambi futuri di tassi di interesse e altri contratti derivati connessi a merci il cui regolamento avviene attraverso il pagamento di differenziali in contanti o puo' avvenire in tal modo a discrezione di una delle parti, con esclusione dei casi in cui tale facolta' consegue a inadempimento o ad altro evento che determina la risoluzione del contratto.
+
+(6) Contratti di opzione, contratti finanziari a termine standardizzati ("future"), "swap" ed altri contratti derivati connessi a merci il cui regolamento puo' avvenire attraverso la consegna del sottostante e che sono negoziati su un mercato regolamentato e/o in un sistema multilaterale di negoziazione.
+
+(7) Contratti di opzione, contratti finanziari a termine standardizzati ("future"), "swap", contratti a termine ("forward") e altri contratti derivati connessi a merci il cui regolamento puo' avvenire attraverso la consegna fisica del sottostante, diversi da quelli indicati al numero (6), che non hanno scopi commerciali, e aventi le caratteristiche di altri strumenti finanziari derivati, considerando, tra l'altro, se sono compensati ed eseguiti attraverso stanze di compensazione riconosciute o se sono soggetti a regolari richiami di margini.
+
+(8) Strumenti finanziari derivati per il trasferimento del rischio di credito.
+
+(9) Contratti finanziari differenziali.
+
+(10) Contratti di opzione, contratti finanziari a termine standardizzati ("future"), "swap", contratti a termine sui tassi d'interesse e altri contratti derivati connessi a variabili climatiche, tariffe di trasporto, quote di emissione, tassi di inflazione o altre statistiche economiche ufficiali, il cui regolamento avviene attraverso il pagamento di differenziali in contanti o puo' avvenire in tale modo a discrezione di una delle parti, con esclusione dei casi in cui tale facolta' consegue a inadempimento o ad altro evento che determina la risoluzione del contratto, nonche' altri contratti derivati connessi a beni, diritti, obblighi, indici e misure, diversi da quelli indicati ai numeri precedenti, aventi le caratteristiche di altri strumenti finanziari derivati, considerando, tra l'altro, se sono negoziati su un mercato regolamentato o in un sistema multilaterale di negoziazione, se sono compensati ed eseguiti attraverso stanze di compensazione riconosciute o se sono soggetti a regolari richiami di margini.

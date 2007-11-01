@@ -1,1 +1,1 @@
-## Sezione IV-bis · Organi di amministrazione
+## Sezione III · Deleghe di voto

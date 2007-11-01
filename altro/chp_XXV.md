@@ -1,1 +1,1 @@
-## CAPO II · DISCIPLINA DELLE SOCIETA' CON AZIONI QUOTATE
+## Sezione II · Offerte pubbliche di acquisto obbligatorie

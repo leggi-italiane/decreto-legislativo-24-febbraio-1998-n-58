@@ -1,1 +1,1 @@
-## Sezione III · Deleghe di voto
+## Sezione I-bis · Informazioni sull'adesione a codici di comportamento
