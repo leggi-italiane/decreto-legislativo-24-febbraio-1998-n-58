@@ -1,1 +1,1 @@
-## Sezione V-bis · Redazione dei documenti contabili societari
+## Sezione V-bis · Informazione finanziaria
