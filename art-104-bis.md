@@ -1,6 +1,6 @@
-## Art. 104-bis. · (Regola di neutralizzazione).
+## Art. 104-bis. · (Regola di neutralizzazione)
 
-1. Fermo quanto previsto dall'articolo 123, comma 3, le disposizioni del presente articolo si applicano quando e' promossa un'offerta pubblica di acquisto o di scambio avente ad oggetto i titoli emessi da societa' italiane quotate, ad esclusione delle societa' cooperative.
+1. Fermo quanto previsto dall'articolo 123, comma 3, gli statuti delle societa' italiane quotate, diverse dalle societa' cooperative, possono prevedere che, quando sia promossa un'offerta pubblica di acquisto o di scambio avente ad oggetto i titoli da loro emessi si applichino le regole previste dai commi 2 e 3.
 
 2. Nel periodo di adesione all'offerta non hanno effetto nei confronti dell'offerente le limitazioni al trasferimento di titoli previste nello statuto ne' hanno effetto, nelle assemblee chiamate a decidere sugli atti e le operazioni previsti dall'articolo 104, le limitazioni al diritto di voto previste nello statuto o da patti parasociali.
 
@@ -16,4 +16,4 @@ b) qualsiasi diritto speciale in materia di nomina o revoca degli amministratori
 
 6. L'indennizzo di cui al comma 5 non e' dovuto per l'eventuale pregiudizio patrimoniale derivante dall'esercizio del diritto di voto in contrasto con un patto parasociale, se al momento dell'esercizio del diritto di voto e' gia' stata presentata la dichiarazione di recesso di cui all'articolo 123, comma 3.
 
-7. Restano ferme le disposizioni in materia di poteri speciali di cui all'articolo 2 del decreto-legge 31 maggio 1994, n. 332, convertito, con modificazioni, dalla legge 30 luglio 1994, n. 474, e successive modificazioni, e in materia di limiti di possesso azionario di cui all'articolo 3 del medesimo decreto-legge.
+7. Restano ferme le disposizioni in materia di poteri speciali di cui all'articolo 2 del decreto-legge 31 maggio 1994, n. 332, convertito, con modificazioni, dalla legge 30 luglio 1994, n. 474, e successive modificazioni, e in materia di limiti di possesso azionario e al diritto di voto di cui all'articolo 3 del medesimo decreto-legge.
