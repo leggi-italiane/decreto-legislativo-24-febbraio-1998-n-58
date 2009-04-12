@@ -157,7 +157,7 @@
 - [Art. 104-ter. · (Clausola di reciprocita').](art-104-ter.md)
 - [Sezione II · Offerte pubbliche di acquisto obbligatorie](altro/chp_XXV.md)
 - [Art. 105. · Disposizioni generali](art-105.md)
-- [Art. 106. · (Offerta pubblica di acquisto totalitaria).](art-106.md)
+- [Art. 106. · Offerta pubblica di acquisto totalitaria](art-106.md)
 - [Art. 107. · Offerta pubblica di acquisto preventiva](art-107.md)
 - [Art. 108. · (Obbligo di acquisto).](art-108.md)
 - [Art. 109. · (Acquisto di concerto).](art-109.md)
