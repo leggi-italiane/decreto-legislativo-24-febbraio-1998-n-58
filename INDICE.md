@@ -25,6 +25,7 @@
 - [TITOLO II · SERVIZI E ATTIVITA' DI INVESTIMENTO CAPO I SOGGETTI E AUTORIZZAZIONE](altro/chp_IV.md)
 - [Art. 18. · Soggetti](art-018.md)
 - [Art. 18-bis. · (Consulenti finanziari).](art-018-bis.md)
+- [Art. 18-ter. · (Societa' di consulenza finanziaria).](art-018-ter.md)
 - [Art. 19. · Autorizzazione](art-019.md)
 - [Art. 20. · Albo](art-020.md)
 - [CAPO II · SVOLGIMENTO DEI SERVIZI E DELLE ATTIVITA'](altro/chp_V.md)
