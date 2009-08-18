@@ -4,7 +4,7 @@
 
 2. Le informazioni regolamentate sono depositate presso la Consob e la societa' di gestione del mercato per il quale l'emittente ha richiesto o ha approvato l'ammissione alla negoziazione dei propri valori mobiliari o quote di fondi chiusi, al fine di assicurare l'esercizio delle funzioni attribuite a detta societa' ai sensi dell'articolo 64, comma 1.
 
-3. La Consob, nell'esercizio dei poteri ad essa attribuiti dal presente Titolo, stabilisce modalita' e termini di diffusione al pubblico delle informazioni regolamentate, tenuto conto della natura di tali informazioni, al fine di assicurarne un accesso rapido, non discriminatorio e ragionevolmente idoneo a garantirne l'effettiva diffusione in tutta la Comunita' europea.
+3. La Consob, nell'esercizio dei poteri ad essa attribuiti dal presente Titolo, stabilisce modalita' e termini di diffusione al pubblico delle informazioni regolamentate, ferma restando la necessita' di pubblicazione tramite mezzi di informazione su giornali quotidiani nazionali, tenuto conto della natura di tali informazioni, al fine di assicurarne un accesso rapido, non discriminatorio e ragionevolmente idoneo a garantirne l'effettiva diffusione in tutta la Comunita' europea.
 
 4. La Consob:
 

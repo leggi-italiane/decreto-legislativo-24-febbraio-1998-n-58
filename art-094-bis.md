@@ -1,6 +1,6 @@
 ## Art. 94-bis. · Approvazione del prospetto
 
-1. Ai fini dell'approvazione, la Consob verifica la completezza del prospetto nonche' la coerenza e la comprensibilita' delle informazioni fornite.
+1. Ai fini dell'approvazione, la Consob verifica la completezza del prospetto ivi incluse la coerenza e la comprensibilita' delle informazioni fornite.
 
 2. La Consob approva il prospetto nei termini da essa stabiliti con regolamento conformemente alle disposizioni comunitarie. La mancata decisione da parte della Consob nei termini previsti non costituisce approvazione del prospetto.
 

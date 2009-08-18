@@ -4,7 +4,7 @@
 
 2. La Consob:
 
-a) determina con regolamento i contenuti del prospetto e le relative modalita' di pubblicazione e di aggiornamento del prospetto dettando specifiche disposizioni per i casi in cui l'ammissione alla quotazione in un mercato regolamentato avvenga simultaneamente ad un'offerta al pubblico;
+a) determina con regolamento i contenuti del prospetto e le relative modalita' di pubblicazione ferma restando la necessita' di pubblicazione tramite mezzi di informazione su giornali quotidiani nazionali, e di aggiornamento del prospetto dettando specifiche disposizioni per i casi in cui l'ammissione alla quotazione in un mercato regolamentato avvenga simultaneamente ad un'offerta al pubblico;
 
 b) puo' indicare all'emittente informazioni integrative da inserire nel prospetto e specifiche modalita' di pubblicazione;
 

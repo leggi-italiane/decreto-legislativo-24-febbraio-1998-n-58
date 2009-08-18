@@ -30,6 +30,8 @@ d) avvalersi, ove necessario, dei dati contenuti nell'anagrafe dei conti e dei d
 
 e) accedere direttamente, mediante apposita connessione telematica, ai dati contenuti nella Centrale dei rischi della Banca d'Italia, di cui alla deliberazione del Comitato interministeriale per il credito e il risparmio del 29 marzo 1994, pubblicata nella Gazzetta Ufficiale n. 91 del 20 aprile 1994.
 
+e-bis) avvalersi, ove necessario, anche mediante connessione telematica, dei dati contenuti nell'apposita sezione dell'anagrafe tributaria di cui all'articolo 7, sesto comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 605.
+
 5. I poteri di cui al comma 3, lettere d) e f), e al comma 4, lettera b), sono esercitati previa autorizzazione del procuratore della Repubblica. Detta autorizzazione e' necessaria anche in caso di esercizio dei poteri di cui al comma 3, lettere b) ed e), e al comma 4, lettera c), nei confronti di soggetti diversi dai soggetti abilitati, dai soggetti indicati nell'articolo 114, commi 1, 2 e 8, e dagli altri soggetti vigilati ai sensi del presente decreto.
 
 6. Qualora sussistano elementi che facciano presumere l'esistenza di violazioni delle norme del presente titolo, la CONSOB puo' in via cautelare ordinare di porre termine alle relative condotte.
