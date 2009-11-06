@@ -1,8 +1,8 @@
 ## Art. 104-ter. · (Clausola di reciprocita').
 
-1. Qualora previste dagli statuti, le disposizioni di cui agli articoli 104, commi 1-bis e 1-ter e 104-bis, commi 2 e 3 non si applicano in caso di offerta pubblica promossa da chi non sia soggetto a tali disposizioni ovvero a disposizioni equivalenti, ovvero da una societa' o ente da questi controllata. In caso di offerta promossa di concerto, e' sufficiente che a tali disposizioni non sia soggetto anche uno solo fra gli offerenti.
+1. Le disposizioni di cui all'articolo 104, commi 1 e 1-bis, e, qualora previste negli statuti, le disposizioni di cui all'articolo 104-bis, commi 2 e 3, non si applicano in caso di offerta pubblica promossa da chi non sia soggetto a tali disposizioni ovvero a disposizioni equivalenti, ovvero da una societa' o ente da questi controllata. In caso di offerta promossa di concerto, e' sufficiente che a tali disposizioni non sia soggetto anche uno solo fra gli offerenti.
 
-2. COMMA SOPPRESSO DAL D.L. 29 NOVEMBRE 2008, N. 185, CONVERTITO CON MODIFICAZIONI DALLA L. 28 GENNAIO 2009, N. 2 .
+2. COMMA SOPPRESSO DAL D.L. 29 NOVEMBRE 2008, N. 185, CONVERTITO CON MODIFICAZIONI DALLA L. 28 GENNAIO 2009, N. 2.
 
 3. La Consob, su istanza dell'offerente o della societa' emittente ed entro venti giorni dalla presentazione di questa, determina se le disposizioni applicabili ai soggetti di cui al comma 1 siano equivalenti a quelle cui e' soggetta la societa' emittente. La Consob stabilisce con regolamento i contenuti e le modalita' di presentazione di tale istanza.
 

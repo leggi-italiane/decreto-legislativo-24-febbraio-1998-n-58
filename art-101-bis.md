@@ -10,18 +10,26 @@ a) offerte pubbliche di acquisto o di scambio aventi ad oggetto prodotti finanzi
 
 b) offerte pubbliche di acquisto o scambio che non hanno ad oggetto titoli che attribuiscono il diritto di voto sugli argomenti di cui all'articolo 105, commi 2 e 3;
 
-c) offerte pubbliche di acquisto o di scambio promosse da chi dispone individualmente, direttamente o indirettamente, della maggioranza dei diritti di voto esercitabili nell'assemblea ordinaria della societa';
+c) offerte pubbliche di acquisto o di scambio promosse da chi detiene individualmente, direttamente o indirettamente, la maggioranza dei diritti di voto esercitabili nell'assemblea ordinaria della societa';
 
 d) offerte pubbliche di acquisto aventi ad oggetto azioni proprie.
 
-4. Per "persone che agiscono di concerto" si intendono:
+3-bis. Salvo quanto previsto dal comma 3, la Consob puo' individuare con regolamento le offerte pubbliche di acquisto o di scambio, aventi ad oggetto prodotti finanziari diversi dai titoli, alle quali le disposizioni della presente Sezione non si applicano in tutto o in parte, ove cio' non contrasti con le finalita' indicate all'articolo 91.
 
-a) gli aderenti a un patto, anche nullo, previsto dall'articolo 122;
+4. Per "persone che agiscono di concerto" si intendono i soggetti che cooperano tra di loro sulla base di un accordo, espresso o tacito, verbale o scritto, ancorche' invalido o inefficace, volto ad acquisire, mantenere o rafforzare il controllo della societa' emittente o a contrastare il conseguimento degli obiettivi di un'offerta pubblica di acquisto o di scambio.
+
+4-bis. Sono, in ogni caso, persone che agiscono di concerto:
+
+a) gli aderenti a un patto, anche nullo, previsto dall'articolo 122, comma 1 e comma 5 lettere a), b), c) e d);
 
 b) un soggetto, il suo controllante, e le societa' da esso controllate;
 
 c) le societa' sottoposte a comune controllo;
 
-d) una societa' e i suoi amministratori, componenti del consiglio di gestione o di sorveglianza o direttori generali;
+d) una societa' e i suoi amministratori, componenti del consiglio di gestione, o di sorveglianza o direttori generali;
 
-e) i soggetti che cooperano fra loro al fine di ottenere il controllo della societa' emittente.
+4-ter. Fermo restando il comma 4-bis, la Consob individua con regolamento:
+
+a) i casi per i quali si presume che i soggetti coinvolti siano persone che agiscono di concerto ai sensi del comma 4, salvo che provino che non ricorrono le condizioni di cui al medesimo comma;
+
+b) i casi nei quali la cooperazione tra piu' soggetti non configura un'azione di concerto ai sensi del comma 4.
