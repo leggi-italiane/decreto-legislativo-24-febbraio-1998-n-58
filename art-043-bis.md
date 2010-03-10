@@ -1,4 +1,4 @@
-## Art. 43-bis. · (SICAV che designano una SGR o una societa' di gestione armonizzata).
+## Art. 43-bis. · SICAV che designano una SGR o una societa' di gestione armonizzata).
 
 1. La Banca d'Italia, sentita la CONSOB, autorizza la costituzione di SICAV che designano per la gestione del proprio patrimonio una SGR o una societa' di gestione armonizzata quando ricorrono le seguenti condizioni:
 
@@ -10,7 +10,7 @@ c) il capitale sociale sia di ammontare non inferiore a quello determinato in vi
 
 d) i soggetti che svolgono funzioni di amministrazione, direzione e controllo abbiano i requisiti di professionalita' e di onorabilita' stabiliti ai sensi dell'articolo 13;
 
-e) i partecipanti al capitale abbiano i requisiti di onorabilita' stabiliti ai sensi dell'articolo 14;
+e) i titolari delle partecipazioni indicate all'articolo 15, comma 1 abbiano i requisiti di onorabilita' stabiliti ai sensi dell'articolo 14 e non ricorrano le condizioni per il divieto previsto dall'articolo 15, comma 2;
 
 f) lo statuto preveda:
 
