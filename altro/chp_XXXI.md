@@ -1,1 +1,1 @@
-## Sezione III · Deleghe di voto
+## CAPO II · DISCIPLINA DELLE SOCIETA' CON AZIONI QUOTATE

@@ -1,6 +1,6 @@
 ## Art. 113-ter. · Disposizioni generali in materia di informazioni regolamentate
 
-1. Per informazioni regolamentate si intendono quelle che devono essere pubblicate dagli emittenti quotati, dagli emittenti quotati aventi l'Italia come Stato membro d'origine o dai soggetti che li controllano, ai sensi delle disposizioni contenute nel presente Titolo, Capo I e Capo II, Sezioni I, I-bis, II e V-bis, e nei relativi regolamenti di attuazione ovvero delle disposizioni previste da Paesi extracomunitari ritenute equivalenti dalla Consob.
+1. Per informazioni regolamentate si intendono quelle che devono essere pubblicate dagli emittenti quotati, dagli emittenti quotati aventi l'Italia come Stato membro d'origine o dai soggetti che li controllano, ai sensi delle disposizioni contenute nel presente Titolo, Capo I e Capo II, Sezioni I, I-bis . . . e V-bis, e nei relativi regolamenti di attuazione ovvero delle disposizioni previste da Paesi extracomunitari ritenute equivalenti dalla Consob.
 
 2. Le informazioni regolamentate sono depositate presso la Consob e la societa' di gestione del mercato per il quale l'emittente ha richiesto o ha approvato l'ammissione alla negoziazione dei propri valori mobiliari o quote di fondi chiusi, al fine di assicurare l'esercizio delle funzioni attribuite a detta societa' ai sensi dell'articolo 64, comma 1.
 

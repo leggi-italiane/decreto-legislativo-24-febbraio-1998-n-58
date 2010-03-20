@@ -1,0 +1,11 @@
+## Art. 125-quater. · (Sito Internet)
+
+1. Fermo restando quanto previsto negli articoli 125-bis e 125-ter, entro il termine di pubblicazione dell'avviso di convocazione sono messi a disposizione sul sito Internet della societa':
+
+a) i documenti che saranno sottoposti all'assemblea;
+
+b) i moduli che gli azionisti hanno la facolta' di utilizzare per il voto per delega e, qualora previsto dallo statuto, per il voto per corrispondenza; qualora i moduli non possano essere resi disponibili in forma elettronica per motivi tecnici, sul medesimo sito sono indicate le modalita' per ottenerli in forma cartacea e, in tal caso, la societa' e' tenuta a trasmettere, anche per il tramite degli intermediari, i moduli per corrispondenza e gratuitamente a ciascun socio che ne faccia richiesta;
+
+c) informazioni sull'ammontare del capitale sociale con l'indicazione del numero e delle categorie di azioni in cui e' suddiviso.
+
+2. Un rendiconto sintetico delle votazioni contenente il numero di azioni rappresentate in assemblea e delle azioni per le quali e' stato espresso il voto, la percentuale di capitale che tali azioni rappresentano, nonche' il numero di voti favorevoli e contrari alla delibera e il numero di astensioni, e' reso disponibile sul sito Internet della societa' entro cinque giorni dalla data dell'assemblea. Il verbale dell'assemblea di cui all'articolo 2375 del codice civile e' comunque reso disponibile sul sito Internet entro trenta giorni dalla data dell'assemblea.

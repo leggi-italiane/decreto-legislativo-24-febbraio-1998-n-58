@@ -1,1 +1,1 @@
-## Sezione IV-bis · Organi di amministrazione
+## Sezione I-bis · Informazioni sull'adesione a codici di comportamento

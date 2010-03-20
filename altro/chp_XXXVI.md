@@ -1,1 +1,1 @@
-## Sezione VI · Revisione contabile
+## Sezione II-ter · Deleghe di voto

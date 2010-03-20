@@ -1,47 +1,33 @@
 ## Art. 154-ter. · Relazioni finanziarie
 
-1. Fermi restando i termini di cui agli articoli 2429 del codice
+1. Fermo restando quanto previsto dagli articoli 2364, secondo comma, e 2364-bis, secondo comma, del codice civile, entro centoventi giorni dalla chiusura dell'esercizio, gli emittenti quotati aventi l'Italia come Stato membro d'origine mettono a disposizione del pubblico presso la sede sociale, sul sito Internet e con le altre modalita' previste dalla Consob con regolamento, la relazione finanziaria annuale, comprendente il progetto di bilancio di esercizio nonche' il bilancio consolidato, ove redatto, la relazione sulla gestione e l'attestazione di cui all'articolo 154-bis, comma 5.
 
-civile e 156, comma 5, entro centoventi giorni dalla chiusura dell'esercizio gli emittenti quotati aventi l'Italia come Stato membro d'origine approvano il bilancio d'esercizio e pubblicano la relazione finanziaria annuale comprendente il bilancio di esercizio, il bilancio consolidato, ove redatto, la relazione sulla gestione e l'attestazione di cui all'articolo 154-bis, comma 5. Le relazioni di revisione di cui all'articolo 156 sono pubblicate integralmente insieme alla relazione finanziaria annuale.
+Le relazioni di revisione di cui all'articolo 156 nonche' le relazioni indicate nell'articolo 153 sono messe integralmente a disposizione del pubblico insieme alla relazione finanziaria annuale.
 
-2. Entro sessanta giorni dalla chiusura del primo semestre
+1-bis. Tra la pubblicazione di cui al comma 1 e la data dell'assemblea intercorrono non meno di ventuno giorni.
 
-dell'esercizio, gli emittenti quotati aventi l'Italia come Stato membro d'origine pubblicano una relazione finanziaria semestrale comprendente il bilancio semestrale abbreviato, la relazione intermedia sulla gestione e l'attestazione prevista dall'articolo 154-bis, comma 5. La relazione sul bilancio semestrale abbreviato della societa' di revisione, ove redatta, e' pubblicata integralmente entro il medesimo termine.
+1-ter. In deroga all'articolo 2429, primo comma, del codice civile il progetto di bilancio di esercizio e' comunicato dagli amministratori al collegio sindacale e alla societa' di revisione, con la relazione sulla gestione, almeno quindici giorni prima della pubblicazione di cui al comma 1.
+
+2. Entro sessanta giorni dalla chiusura del primo semestre dell'esercizio, gli emittenti quotati aventi l'Italia come Stato membro d'origine pubblicano una relazione finanziaria semestrale comprendente il bilancio semestrale abbreviato, la relazione intermedia sulla gestione e l'attestazione prevista dall'articolo 154-bis, comma 5. La relazione sul bilancio semestrale abbreviato della societa' di revisione, ove redatta, e' pubblicata integralmente entro il medesimo termine.
 
 3. Il bilancio semestrale abbreviato di cui al comma 2, e' redatto in conformita' ai principi contabili internazionali applicabili riconosciuti nella Comunita' europea ai sensi del regolamento (CE) n. 1606/2002. Tale bilancio e' redatto in forma consolidata se l'emittente quotato avente l'Italia come Stato membro d'origine e' obbligato a redigere il bilancio consolidato.
 
-4. La relazione intermedia sulla gestione contiene almeno
-
-riferimenti agli eventi importanti che si sono verificati nei primi sei mesi dell'esercizio e alla loro incidenza sul bilancio semestrale abbreviato, unitamente a una descrizione dei principali rischi e incertezze per i sei mesi restanti dell'esercizio. Per gli emittenti azioni quotate aventi l'Italia come Stato membro d'origine, la relazione intermedia sulla gestione contiene, altresi', informazioni sulle operazioni rilevanti con parti correlate.
+4. La relazione intermedia sulla gestione contiene almeno riferimenti agli eventi importanti che si sono verificati nei primi sei mesi dell'esercizio e alla loro incidenza sul bilancio semestrale abbreviato, unitamente a una descrizione dei principali rischi e incertezze per i sei mesi restanti dell'esercizio. Per gli emittenti azioni quotate aventi l'Italia come Stato membro d'origine, la relazione intermedia sulla gestione contiene, altresi', informazioni sulle operazioni rilevanti con parti correlate.
 
 5. Gli emittenti azioni quotate aventi l'Italia come Stato membro d'origine pubblicano, entro quarantacinque giorni dalla chiusura del primo e del terzo trimestre di esercizio, un resoconto intermedio di gestione che fornisce:
 
-a) una descrizione generale della situazione patrimoniale e
+a) una descrizione generale della situazione patrimoniale e dell'andamento economico dell'emittente e delle sue imprese controllate nel periodo di riferimento;
 
-dell'andamento economico dell'emittente e delle sue imprese controllate nel periodo di riferimento;
+b) un'illustrazione degli eventi rilevanti e delle operazioni che hanno avuto luogo nel periodo di riferimento e la loro incidenza sulla situazione patrimoniale dell'emittente e delle sue imprese controllate.
 
-b) un'illustrazione degli eventi rilevanti e delle operazioni che
+6. La Consob, in conformita' alla disciplina comunitaria, stabilisce con regolamento:
 
-hanno avuto luogo nel periodo di riferimento e la loro incidenza sulla situazione patrimoniale dell'emittente e delle sue imprese controllate.
+a) le modalita' di pubblicazione dei documenti di cui ai commi 1, 2 e 5;
 
-6. La Consob, in conformita' alla disciplina comunitaria,
+b) i casi di esenzione dall'obbligo di pubblicazione della relazione finanziaria semestrale;
 
-stabilisce con regolamento:
+c) il contenuto delle informazioni sulle operazioni rilevanti con parti correlate di cui al comma 4;
 
-a) le modalita' di pubblicazione dei documenti di cui ai commi 1,
-
-2 e 5;
-
-b) i casi di esenzione dall'obbligo di pubblicazione della
-
-relazione finanziaria semestrale;
-
-c) il contenuto delle informazioni sulle operazioni rilevanti con
-
-parti correlate di cui al comma 4;
-
-d) le modalita' di applicazione del presente articolo per gli
-
-emittenti quote di fondi chiusi.
+d) le modalita' di applicazione del presente articolo per gli emittenti quote di fondi chiusi.
 
 7. Fermi restando i poteri previsti dall'articolo 157, comma 2, la Consob, nel caso in cui abbia accertato che i documenti che compongono le relazioni finanziarie di cui al presente articolo non sono conformi alle norme che ne disciplinano la redazione, puo' chiedere all'emittente di rendere pubblica tale circostanza e di provvedere alla pubblicazione delle informazioni supplementari necessarie a ripristinare una corretta informazione del mercato.

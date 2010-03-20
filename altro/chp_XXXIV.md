@@ -1,1 +1,1 @@
-## Sezione V · Organi di controllo
+## Sezione II · Diritti dei soci

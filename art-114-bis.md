@@ -1,8 +1,6 @@
-## Art. 114-bis.
+## Art. 114-bis. · Informazione al mercato in materia di attribuzione di strumenti finanziari a esponenti aziendali, dipendenti o collaboratori).
 
-(Informazione al mercato in materia di attribuzione di strumenti finanziari a esponenti aziendali, dipendenti o collaboratori).
-
-1. I piani di compensi basati su . . . strumenti finanziari a favore di componenti del consiglio di amministrazione ovvero del consiglio di gestione, di dipendenti o di collaboratori non legati alla societa' da rapporti di lavoro subordinato, ovvero di componenti del consiglio di amministrazione ovvero del consiglio di gestione, di dipendenti o di collaboratori di altre societa' controllanti o controllate sono approvati dall'assemblea ordinaria dei soci. Almeno quindici giorni prima del termine fissato per l'assemblea, convocata per le deliberazioni di cui al presente comma, l'emittente mette a disposizione del pubblico la relazione con le informazioni concernenti :
+1. I piani di compensi basati su strumenti finanziari a favore di componenti del consiglio di amministrazione ovvero del consiglio di gestione, di dipendenti o di collaboratori non legati alla societa' da rapporti di lavoro subordinato, ovvero di componenti del consiglio di amministrazione ovvero del consiglio di gestione, di dipendenti o di collaboratori di altre societa' controllanti o controllate sono approvati dall'assemblea ordinaria dei soci. Nei termini e con le modalita' previsti dall'articolo 125-ter, comma 1, l'emittente mette a disposizione del pubblico la relazione con le informazioni concernenti:
 
 a) le ragioni che motivano l'adozione del piano;
 

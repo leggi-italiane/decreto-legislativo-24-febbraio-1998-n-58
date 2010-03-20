@@ -1,1 +1,1 @@
-## Sezione I · Offerta al pubblico di strumenti finanziari comunitari e di prodotti finanziari diversi dalle quote o azioni di OICR aperti
+## Sezione II · Gestione accentrata di strumenti finanziari rappresentati da titoli

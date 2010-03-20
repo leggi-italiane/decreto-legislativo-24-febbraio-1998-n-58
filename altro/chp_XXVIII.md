@@ -1,1 +1,1 @@
-## Sezione I · Assetti proprietari
+## CAPO II · OFFERTE PUBBLICHE DI ACQUISTO O DI SCAMBIO Sezione I Disposizioni generali

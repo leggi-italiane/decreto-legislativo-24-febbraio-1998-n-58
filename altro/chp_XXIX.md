@@ -1,1 +1,1 @@
-## Sezione I-bis · Informazioni sull'adesione a codici di comportamento
+## Sezione II · Offerte pubbliche di acquisto obbligatorie
