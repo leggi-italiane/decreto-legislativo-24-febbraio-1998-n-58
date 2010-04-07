@@ -2,13 +2,13 @@
 
 1. Fermo restando quanto previsto dagli articoli 2364, secondo comma, e 2364-bis, secondo comma, del codice civile, entro centoventi giorni dalla chiusura dell'esercizio, gli emittenti quotati aventi l'Italia come Stato membro d'origine mettono a disposizione del pubblico presso la sede sociale, sul sito Internet e con le altre modalita' previste dalla Consob con regolamento, la relazione finanziaria annuale, comprendente il progetto di bilancio di esercizio nonche' il bilancio consolidato, ove redatto, la relazione sulla gestione e l'attestazione di cui all'articolo 154-bis, comma 5.
 
-Le relazioni di revisione di cui all'articolo 156 nonche' le relazioni indicate nell'articolo 153 sono messe integralmente a disposizione del pubblico insieme alla relazione finanziaria annuale.
+Le relazioni di revisione redatte dal revisore legale o dalla societa' di revisione legale nonche' le relazioni indicate nell'articolo 153 sono messe integralmente a disposizione del pubblico insieme alla relazione finanziaria annuale.
 
 1-bis. Tra la pubblicazione di cui al comma 1 e la data dell'assemblea intercorrono non meno di ventuno giorni.
 
 1-ter. In deroga all'articolo 2429, primo comma, del codice civile il progetto di bilancio di esercizio e' comunicato dagli amministratori al collegio sindacale e alla societa' di revisione, con la relazione sulla gestione, almeno quindici giorni prima della pubblicazione di cui al comma 1.
 
-2. Entro sessanta giorni dalla chiusura del primo semestre dell'esercizio, gli emittenti quotati aventi l'Italia come Stato membro d'origine pubblicano una relazione finanziaria semestrale comprendente il bilancio semestrale abbreviato, la relazione intermedia sulla gestione e l'attestazione prevista dall'articolo 154-bis, comma 5. La relazione sul bilancio semestrale abbreviato della societa' di revisione, ove redatta, e' pubblicata integralmente entro il medesimo termine.
+2. Entro sessanta giorni dalla chiusura del primo semestre dell'esercizio, gli emittenti quotati aventi l'Italia come Stato membro d'origine pubblicano una relazione finanziaria semestrale comprendente il bilancio semestrale abbreviato, la relazione intermedia sulla gestione e l'attestazione prevista dall'articolo 154-bis, comma 5. La relazione sul bilancio semestrale abbreviato del revisore legale o della societa' di revisione legale, ove redatta, e' pubblicata integralmente entro il medesimo termine.
 
 3. Il bilancio semestrale abbreviato di cui al comma 2, e' redatto in conformita' ai principi contabili internazionali applicabili riconosciuti nella Comunita' europea ai sensi del regolamento (CE) n. 1606/2002. Tale bilancio e' redatto in forma consolidata se l'emittente quotato avente l'Italia come Stato membro d'origine e' obbligato a redigere il bilancio consolidato.
 
