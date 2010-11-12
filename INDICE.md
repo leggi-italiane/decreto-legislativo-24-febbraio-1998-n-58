@@ -7,6 +7,7 @@
 - [Art. 2. · Rapporti con il diritto comunitario](art-002.md)
 - [Art. 3. · Provvedimenti](art-003.md)
 - [Art. 4. · Collaborazione tra autorita' e segreto d'ufficio](art-004.md)
+- [Art. 4-bis.](art-004-bis.md)
 - [PARTE II · DISCIPLINA DEGLI INTERMEDIARI TITOLO I DISPOSIZIONI GENERALI CAPO I VIGILANZA](altro/chp_II.md)
 - [Art. 5. · Finalita' e destinatari della vigilanza](art-005.md)
 - [Art. 6. · Vigilanza regolamentare](art-006.md)
