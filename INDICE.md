@@ -205,6 +205,7 @@
 - [Art. 122. · Patti parasociali](art-122.md)
 - [Art. 123. · Durata dei patti e diritto di recesso](art-123.md)
 - [Art. 123-bis. · (Relazione sul governo societario e gli assetti proprietari).](art-123-bis.md)
+- [Art. 123-ter. · (Relazione sulla remunerazione).](art-123-ter.md)
 - [Art. 124. · Casi di inapplicabilita'](art-124.md)
 - [Sezione I-bis · Informazioni sull'adesione a codici di comportamento](altro/chp_XXXIII.md)
 - [Art. 124-ter. · (Informazione relativa ai codici di comportamento).](art-124-ter.md)
