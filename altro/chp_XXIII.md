@@ -1,1 +1,1 @@
-## PARTE IV · DISCIPLINA DEGLI EMITTENTI TITOLO I DISPOSIZIONI GENERALI
+## Sezione II · Gestione accentrata di strumenti finanziari rappresentati da titoli

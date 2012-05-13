@@ -20,4 +20,6 @@ f) "Stato membro d'origine":
 
 3) per tutti gli emittenti di strumenti finanziari comunitari che non sono menzionati nel punto 2) aventi sede in un paese terzo, lo Stato membro della UE nel quale gli strumenti finanziari comunitari sono destinati ad essere offerti al pubblico per la prima volta dopo la data di entrata in vigore della direttiva 2003/71/CE o nel quale e' stata presentata la prima domanda di ammissione alla negoziazione in un mercato regolamentato a scelta dell'emittente, dell'offerente o della persona che chiede l'ammissione, secondo il caso, salvo scelta successiva da parte degli emittenti aventi sede in un paese terzo, qualora lo Stato membro d'origine non fosse stato determinato da una loro scelta;
 
+3-bis) in relazione all'offerta di quote o azioni di OICR armonizzati, lo Stato membro della UE in cui l'OICR e' stato costituito.
+
 g) "Stato membro ospitante": lo Stato membro della UE in cui viene effettuata un'offerta al pubblico o viene richiesta l'ammissione alla negoziazione di strumenti finanziari comunitari, qualora sia diverso dallo Stato membro d'origine.

@@ -1,1 +1,1 @@
-## Sezione II · Gestione accentrata di strumenti finanziari rappresentati da titoli
+## CAPO I · DISCIPLINA DELLE SOCIETA' DI GESTIONE ACCENTRATA

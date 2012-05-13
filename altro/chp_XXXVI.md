@@ -1,1 +1,1 @@
-## Sezione II-ter · Deleghe di voto
+## Sezione II · Diritti dei soci

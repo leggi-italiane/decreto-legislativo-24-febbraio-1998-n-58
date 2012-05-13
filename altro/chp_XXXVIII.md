@@ -1,1 +1,1 @@
-## Sezione IV · Azioni di risparmio ed altre categorie di azioni
+## Sezione II-ter · Deleghe di voto

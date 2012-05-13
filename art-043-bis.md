@@ -18,4 +18,6 @@ f) lo statuto preveda:
 
 2) l'affidamento della gestione dell'intero patrimonio a una SGR o ad una societa' di gestione armonizzata e l'indicazione della societa' designata. L'affidamento della gestione a una societa' di gestione armonizzata e' subordinato all'esistenza di intese di collaborazione con le competenti Autorita' dello Stato di origine, al fine di assicurare l'effettiva vigilanza sulla gestione del patrimonio della SICAV.
 
+f-bis) sia stato stipulato un accordo tra la societa' di gestione armonizzata e la banca depositaria che assicuri a quest'ultima la disponibilita' delle informazioni necessarie per lo svolgimento delle proprie funzioni, secondo quanto previsto nell'articolo 41-bis, comma 2-bis.
+
 2. Ai fini di quanto dispone il comma 1, si applicano i commi 3, 4, 5 e 8 dell'articolo 43.

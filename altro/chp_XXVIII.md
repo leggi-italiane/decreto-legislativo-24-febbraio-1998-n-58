@@ -1,1 +1,1 @@
-## CAPO II · OFFERTE PUBBLICHE DI ACQUISTO O DI SCAMBIO Sezione I Disposizioni generali
+## Sezione II · Offerta al pubblico di quote o azioni di OICR aperti

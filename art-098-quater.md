@@ -1,13 +1,15 @@
 ## Art. 98-quater. · Disposizioni di attuazione
 
-1. La Consob detta con regolamento disposizioni di attuazione della presente Sezione anche differenziate in relazione alle caratteristiche degli OICR aperti, degli emittenti e dei mercati. In armonia con le disposizioni comunitarie, il regolamento stabilisce in particolare:
+1. La Consob detta con regolamento disposizioni di attuazione della presente sezione anche differenziate in relazione alle caratteristiche degli OICR aperti, degli emittenti e dei mercati. In armonia con le disposizioni comunitarie, il regolamento stabilisce in particolare:
 
-a) il contenuto della comunicazione alla Consob e dei prospetti nonche' le modalita' di pubblicazione dei prospetti ed il loro eventuale aggiornamento;
+a) il contenuto della comunicazione alla Consob e del prospetto, nonche' le modalita' e i termini di pubblicazione del documento contenente le informazioni chiave per gli investitori e del prospetto, il relativo regime di consegna ed il loro eventuale aggiornamento;
+
+a-bis) il contenuto della documentazione d'offerta di quote o azioni di OICR italiani e comunitari non armonizzati ed extracomunitari, il relativo regime di consegna e di pubblicazione;
+
+a-ter) il regime linguistico del documento contenente le informazioni chiave per gli investitori e del prospetto;
 
 b) le modalita' da osservare per diffondere notizie, svolgere indagini di mercato ovvero raccogliere intenzioni di acquisto o di sottoscrizione;
 
 c) le modalita' di svolgimento dell'offerta anche al fine di assicurare la parita' di trattamento tra i destinatari.
 
-2. Se l'offerta ha ad oggetto quote o azioni di OICR aperti i cui prospetti non sono disciplinati ai sensi del comma 1, lettera a), la Consob stabilisce, su richiesta degli offerenti, il contenuto dei prospetti.
-
-3. La Consob individua con regolamento le norme di correttezza che sono tenuti a osservare l'offerente e chi colloca quote o azioni di OICR aperti nonche' coloro che si trovano in rapporto di controllo o di collegamento con tali soggetti.
+2. Ove le caratteristiche degli OICR lo richiedano la Consob puo' consentire, su istanza degli offerenti, l'inserimento nella documentazione d'offerta di informazioni ulteriori o equivalenti a quelle previste dal regolamento di cui al comma 1.

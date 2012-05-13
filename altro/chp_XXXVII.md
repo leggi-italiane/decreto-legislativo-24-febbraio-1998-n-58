@@ -1,1 +1,1 @@
-## Sezione III · Sollecitazione di deleghe
+## Sezione II-bis · Societa' cooperative
