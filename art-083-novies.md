@@ -14,7 +14,7 @@ e) segnala altresi' all'emittente, a richiesta dell'interessato ovvero quando pr
 
 f) nei casi in cui siano diversi dai soggetti richiedenti le certificazioni o a cui favore siano state effettuate le comunicazioni per l'intervento in assemblea, segnala all'emittente i nominativi degli aventi diritti sugli strumenti finanziari ai fini degli adempimenti a carico dell'emittente;
 
-g) nei casi in cui effettua le comunicazioni di cui alla lettera c) e le segnalazioni di cui alle lettere d), e) ed f), segnala all'emittente le registrazioni di cui all'articolo 83-octies.
+g) nei casi in cui effettua le comunicazioni di cui alla lettera c) e le segnalazioni di cui alle lettere d), e) ed f), segnala all'emittente i vincoli sugli strumenti finanziari iscritti ai sensi dell'articolo 83-octies.
 
 2. Il deposito delle certificazioni rilasciate dall'intermediario sostituisce, ad ogni effetto di legge, il deposito del titolo previsto da disposizioni vigenti.
 

@@ -1,3 +1,7 @@
-## Art. 135-bis. · (Disciplina delle societa' cooperative)
+## Art. 135-bis. · Disciplina delle societa' cooperative
 
-1. Ferme restando le esclusioni espressamente previste dal presente decreto legislativo, non si applicano alle societa' cooperative con azioni quotate gli articoli 116, comma 2-ter, 125-bis, 125-ter, , 125-quater, , 126, comma 2, 126-bis, 127-bis, 127-ter, 127-quater, 147-ter, comma 1-bis, 148, comma 2, ultimo periodo, 154-ter, commi 1, 1-bis e 1-ter, 158, comma 2, Alle predette societa' si applicano le disposizioni della presente sezione.
+1. Alle societa' cooperative non si applica il comma 2 dell'articolo 125-bis, nonche' il comma 4, lettera b), numero 1), limitatamente alle parole: "del diritto di porre domande prima dell'assemblea" e numero 3, e lettera c), del medesimo articolo. Non si applicano altresi' gli articoli 127-bis, 127-ter e 127-quater.
+
+2. Restano ferme le altre esclusioni espressamente previste dal presente decreto.
+
+3. Il termine previsto dall'articolo 126-bis, comma 2, primo periodo, e' ridotto a dieci giorni.

@@ -8,4 +8,4 @@
 
 Sono nulli gli atti di disposizione aventi a oggetto le certificazioni suddette.
 
-4. Non puo' esservi, per gli stessi strumenti finanziari, piu' di una certificazione ai fini della legittimazione all'esercizio degli stessi diritti.
+4. Fuori dai casi previsti dall'articolo 2352, ultimo comma, del codice civile, non puo' esservi, per gli stessi strumenti finanziari, piu' di una certificazione ai fini della legittimazione all'esercizio degli stessi diritti.
