@@ -4,7 +4,7 @@
 - [preambolo](altro/preamble.md)
 - [PARTE I · DISPOSIZIONI COMUNI](altro/chp_I.md)
 - [Art. 1. · Definizioni](art-001.md)
-- [Art. 2. · Rapporti con il diritto comunitario](art-002.md)
+- [Art. 2. · (Rapporti con il diritto dell'Unione europea e integrazione nel SEVIF).](art-002.md)
 - [Art. 3. · Provvedimenti](art-003.md)
 - [Art. 4. · Collaborazione tra autorita' e segreto d'ufficio](art-004.md)
 - [Art. 4-bis.](art-004-bis.md)
