@@ -335,7 +335,7 @@
 - [PARTE VI · DISPOSIZIONI TRANSITORIE E FINALI](altro/chp_LV.md)
 - [Art. 197. · Personale della CONSOB](art-197.md)
 - [Art. 198. · Girata di titoli azionari](art-198.md)
-- [Art. 199. · Societa' fiduciarie](art-199.md)
+- [Art. 199. · (Societa' fiduciarie).](art-199.md)
 - [Art. 200. · Intermediari gia' autorizzati](art-200.md)
 - [Art. 201. · Agenti di cambio](art-201.md)
 - [Art. 203. · Contratti a termine](art-203.md)
