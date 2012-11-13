@@ -158,7 +158,7 @@
 - [Art. 94. · Prospetto d'offerta](art-094.md)
 - [Art. 94-bis. · Approvazione del prospetto](art-094-bis.md)
 - [Art. 95. · Disposizioni di attuazione](art-095.md)
-- [Art. 95-bis. · Revoca dell'acquisto o della sottoscrizione](art-095-bis.md)
+- [Art. 95-bis.](art-095-bis.md)
 - [Art. 96. · (Bilanci dell'emittente).](art-096.md)
 - [Art. 97. · Obblighi informativi](art-097.md)
 - [Art. 98. · Validita' comunitaria del prospetto](art-098.md)

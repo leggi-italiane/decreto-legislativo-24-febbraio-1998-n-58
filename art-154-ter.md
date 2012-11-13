@@ -26,7 +26,7 @@ b) un'illustrazione degli eventi rilevanti e delle operazioni che hanno avuto lu
 
 a) le modalita' di pubblicazione dei documenti di cui ai commi 1, 2 e 5;
 
-b) i casi di esenzione dall'obbligo di pubblicazione della relazione finanziaria semestrale;
+b) i casi di esenzione dall'obbligo di pubblicazione delle relazioni finanziarie;
 
 c) il contenuto delle informazioni sulle operazioni rilevanti con parti correlate di cui al comma 4;
 

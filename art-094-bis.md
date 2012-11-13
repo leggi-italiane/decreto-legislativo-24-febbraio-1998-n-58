@@ -2,9 +2,9 @@
 
 1. Ai fini dell'approvazione, la Consob verifica la completezza del prospetto ivi incluse la coerenza e la comprensibilita' delle informazioni fornite.
 
-2. La Consob approva il prospetto nei termini da essa stabiliti con regolamento conformemente alle disposizioni comunitarie. La mancata decisione da parte della Consob nei termini previsti non costituisce approvazione del prospetto.
+2. La Consob approva il prospetto nei termini e secondo le modalita' e le procedure da essa stabiliti con regolamento conformemente alle disposizioni comunitarie. La mancata decisione da parte della Consob nei termini previsti non costituisce approvazione del prospetto.
 
-3. Tenuto anche conto delle caratteristiche dei singoli mercati, la Consob puo' affidare alla societa' di gestione del mercato, mediante apposite convenzioni, compiti inerenti al controllo del prospetto per offerte riguardanti strumenti finanziari comunitari ammessi alle negoziazioni ovvero oggetto di domanda di ammissione alle negoziazioni in un mercato regolamentato nel rispetto dei principi stabiliti dalle disposizioni comunitarie. Nel rispetto dei suddetti principi e delle relative eccezioni, le deleghe di compiti hanno termine il 31 dicembre 2011. La Consob informa la Commissione europea e le autorita' competenti degli altri Stati membri in merito agli accordi relativi alla delega di compiti, precisando le condizioni che disciplinano la delega.
+3. COMMA ABROGATO DAL D.LGS. 11 OTTOBRE 2012, N. 184.
 
 4. Al fine di assicurare l'efficienza del procedimento di approvazione del prospetto avente ad oggetto titoli di debito bancari non destinati alla negoziazione in un mercato regolamentato, la Consob stipula accordi di collaborazione con la Banca d'Italia.
 
