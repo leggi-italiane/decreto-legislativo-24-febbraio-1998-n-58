@@ -1,1 +1,1 @@
-## Sezione I · Offerta al pubblico di strumenti finanziari comunitari e di prodotti finanziari diversi dalle quote o azioni di OICR aperti
+## TITOLO II · APPELLO AL PUBBLICO RISPARMIO CAPO I OFFERTA AL PUBBLICO DI SOTTOSCRIZIONE E DI VENDITA

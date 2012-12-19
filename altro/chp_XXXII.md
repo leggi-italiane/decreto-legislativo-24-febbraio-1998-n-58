@@ -1,1 +1,1 @@
-## TITOLO III · EMITTENTI CAPO I INFORMAZIONE SOCIETARIA
+## Sezione II · Offerte pubbliche di acquisto obbligatorie
