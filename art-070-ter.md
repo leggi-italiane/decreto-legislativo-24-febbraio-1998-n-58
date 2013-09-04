@@ -1,6 +1,8 @@
-## Art. 70-ter. · (Accordi fra sistemi di garanzia, compensazione e liquidazione nell'ambito dei mercati regolamentati).
+## Art. 70-ter.
 
-1. Le societa' di gestione dei mercati regolamentati possono concludere accordi con le societa' che gestiscono i sistemi di controparte centrale, di compensazione e liquidazione di un altro Stato membro al fine di disporre la garanzia, la compensazione o il regolamento di alcune o tutte le operazioni concluse dai partecipanti al mercato regolamentato.
+( Accordi conclusi dalle societa' di gestione dei mercati regolamentati con controparti centrali o con societa' che gestiscono servizi di liquidazione ).
+
+1. Le societa' di gestione dei mercati regolamentati possono concludere accordi con le controparti centrali o con le societa' che gestiscono servizi di liquidazione di un altro Stato membro al fine di disporre la compensazione o la liquidazione di alcune o tutte le operazioni concluse dai partecipanti al mercato regolamentato.
 
 2. La Consob, d'intesa con la Banca d'Italia, puo' opporsi agli accordi di cui al comma 1 qualora, tenuto anche conto delle condizioni previste all'articolo 70-bis, comma 2, cio' si renda necessario per preservare l'ordinato funzionamento del mercato regolamentato. A tale fine, la Consob, d'intesa con la Banca d'Italia, disciplina con regolamento gli adempimenti informativi delle societa' di gestione in occasione degli accordi di cui al comma 1.
 

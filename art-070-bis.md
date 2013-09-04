@@ -1,6 +1,8 @@
-## Art. 70-bis. · (Accesso ai sistemi di garanzia, compensazione e liquidazione delle operazioni su strumenti finanziari).
+## Art. 70-bis.
 
-1. Le imprese di investimento e le banche comunitarie autorizzate all'esercizio dei servizi o delle attivita' di investimento possono accedere ai sistemi di garanzia, compensazione e liquidazione di cui agli articoli 68, 69 e 70 per finalizzare o per disporre la finalizzazione delle operazioni su strumenti finanziari.
+( Accesso alle controparti centrali e ai sistemi di liquidazione delle operazioni su strumenti finanziari ).
+
+1. Le imprese di investimento e le banche comunitarie autorizzate all'esercizio dei servizi o delle attivita' di investimento possono accedere alle controparti centrali e ai sistemi di cui agli articoli 68 e 69, per finalizzare o per disporre la finalizzazione delle operazioni su strumenti finanziari.
 
 2. Le societa' di gestione assicurano ai partecipanti ai mercati da esse gestiti il diritto di designare un sistema di compensazione e liquidazione delle operazioni su strumenti finanziari effettuate su tali mercati, diverso da quello designato dal mercato stesso, qualora risultino rispettate le seguenti condizioni:
 
