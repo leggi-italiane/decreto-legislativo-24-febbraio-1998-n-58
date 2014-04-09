@@ -1,1 +1,1 @@
-## TITOLO III · EMITTENTI CAPO I INFORMAZIONE SOCIETARIA
+## Sezione II · Gestione accentrata di strumenti finanziari cartolari

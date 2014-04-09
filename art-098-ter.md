@@ -1,6 +1,6 @@
 ## Art. 98-ter. · Documento contenente le informazioni chiave per gli investitori e prospetto
 
-1. L'offerta al pubblico di quote o azioni di OICR aperti italiani o comunitari non armonizzati ed extracomunitari e' preceduta da una comunicazione alla Consob. Nel caso di offerta di OICR italiani armonizzati, alla comunicazione sono allegati il documento contenente le informazioni chiave per gli investitori e il prospetto destinati alla pubblicazione. Nel caso di offerta di OICR italiani e comunitari non armonizzati ed extracomunitari alla comunicazione e' allegata la documentazione d'offerta individuata dalla Consob ai sensi dell'articolo 98-quater, lettera a-bis).
+1. L'offerta al pubblico di quote o azioni di Oicr aperti italiani, FIA UE e non UE e' preceduta da una comunicazione alla Consob. Nel caso di offerta di OICVM italiani, alla comunicazione sono allegati il documento contenente le informazioni chiave per gli investitori e il prospetto destinati alla pubblicazione. Nel caso di offerta di FIA italiani aperti, FIA UE e non UE, alla comunicazione e' allegata la documentazione d'offerta individuata dalla Consob ai sensi dell'articolo 98-quater, lettera a-bis).
 
 2. Il documento contenente le informazioni chiave per gli investitori e' redatto in conformita' ai regolamenti comunitari che disciplinano la materia e alle relative disposizioni attuative adottate in sede comunitaria.
 
@@ -8,4 +8,6 @@
 
 4. Si applica l'articolo 94, commi 8, 9 e 11. Nessuno puo' essere chiamato a rispondere esclusivamente sulla base del documento contenente le informazioni chiave per gli investitori, ivi compresa la relativa traduzione, a meno che esse possano risultare fuorvianti, imprecise o non coerenti con le corrispondenti parti del prospetto.
 
-5. Nel caso di offerta di quote o azioni di OICR comunitari armonizzati, il documento contenente le informazioni chiave per gli investitori e il prospetto possono essere pubblicati in Italia una volta espletata la procedura di notifica prevista dall'articolo 42.
+5. Nel caso di offerta di quote o azioni di OICVM comunitari, il documento contenente le informazioni chiave per gli investitori e il prospetto possono essere pubblicati in Italia una volta espletata la procedura di notifica prevista dall'articolo 42.
+
+5-bis. Nel caso di offerta al pubblico di quote o azioni di FIA italiani, di FIA UE e non UE aperti, la documentazione d'offerta e' pubblicata quando si e' conclusa la procedura prevista dall'articolo 43 o dall'articolo 44 e dalle relative disposizioni di attuazione.

@@ -2,13 +2,13 @@
 
 1. Nel presente Capo si intendono per:
 
-a) "strumenti finanziari comunitari": i valuti mobiliari e le quote di fondi chiusi;
+a) "strumenti finanziari comunitari": i valuti mobiliari e le quote di Oicr chiusi;
 
 b) "titoli di capitale": le azioni e altri strumenti negoziabili equivalenti ad azioni di societa' nonche' qualsiasi altro tipo di strumento finanziario comunitario negoziabile che attribuisca il diritto di acquisire i summenzionati strumenti mediante conversione o esercizio di diritti che essi conferiscono, purche' gli strumenti di quest'ultimo tipo siano emessi dall'emittente delle azioni sottostanti o da un'entita' appartenente al gruppo di detto emittente;
 
 c) "strumenti diversi dai titoli di capitale": tutti gli strumenti finanziari comunitari che non sono titoli di capitale;
 
-d) "quote o azioni di OICR aperti": le quote di un fondo comune di investimento di tipo aperto e le azioni di una societa' di investimento a capitale variabile;
+d) LETTERA ABROGATA DAL D.LGS. 4 MARZO 2014, N. 44;
 
 e) "responsabile del collocamento": il soggetto che organizza e costituisce il consorzio di collocamento, il coordinatore del collocamento o il collocatore unico;
 

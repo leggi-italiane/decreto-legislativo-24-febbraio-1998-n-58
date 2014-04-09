@@ -1,1 +1,1 @@
-## Sezione II-ter · Deleghe di voto
+## Sezione III · Disposizioni comuni

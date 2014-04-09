@@ -1,0 +1,33 @@
+## Art. 35-bis. · (Costituzione).
+
+1. La Banca d'Italia, sentita la Consob, autorizza la costituzione delle Sicav e delle Sicaf se ricorrono le seguenti condizioni:
+
+a) e' adottata la forma di societa' per azioni nel rispetto delle disposizioni del presente capo;
+
+b) la sede legale e la direzione generale della societa' sono situate nel territorio della Repubblica;
+
+c) il capitale sociale e' di ammontare non inferiore a quello determinato in via generale dalla Banca d'Italia;
+
+d) i soggetti che svolgono funzioni di amministrazione, direzione e controllo hanno i requisiti di professionalita', indipendenza e onorabilita' indicati dall'articolo 13;
+
+e) i titolari delle partecipazioni indicate all'articolo 15, comma 1, hanno i requisiti di onorabilita' stabiliti dall'articolo 14 e non ricorrono le condizioni per il divieto previsto dall'articolo 15, comma 2;
+
+f) per le Sicav lo statuto prevede come oggetto esclusivo l'investimento collettivo del patrimonio raccolto mediante offerta delle proprie azioni; per le Sicaf lo statuto prevede come oggetto esclusivo l'investimento collettivo del patrimonio raccolto mediante offerta delle proprie azioni e degli strumenti finanziari partecipativi indicati nello statuto stesso;
+
+g) la struttura del gruppo di cui e' parte la societa' non e' tale da pregiudicare l'effettivo esercizio della vigilanza sulla societa' e sono fornite almeno le informazioni richieste ai sensi dell'articolo 15, comma 5;
+
+h) e' presentato, unitamente all'atto costitutivo e allo statuto, un programma concernente l'attivita' iniziale nonche' una relazione sulla struttura organizzativa.
+
+2. La Banca d'Italia, sentita la Consob, con regolamento:
+
+a) disciplina la procedura di autorizzazione prevista dal comma 1 e le ipotesi di decadenza dalla stessa;
+
+b) individua la documentazione che i soci fondatori sono tenuti a presentare unitamente alla richiesta di autorizzazione e al contenuto del progetto di atto costitutivo e di statuto.
+
+3. La Banca d'Italia attesta la conformita' del progetto di atto costitutivo e di statuto alle prescrizioni di legge e di regolamento e, con riferimento alle Sicav e alle Sicaf diverse dai FIA riservati, ai criteri generali dalla stessa predeterminati.
+
+4. I soci fondatori della Sicav o della Sicaf procedono alla costituzione della societa' ed ad effettuare i versamenti relativi al capitale iniziale sottoscritto entro trenta giorni dalla data di rilascio dell'autorizzazione. Il capitale iniziale deve essere interamente versato.
+
+5. La denominazione sociale della Sicav contiene l'indicazione di societa' di investimento per azioni a capitale variabile. La denominazione sociale della Sicaf contiene l'indicazione di societa' di investimento per azioni a capitale fisso. Tali denominazioni risultano in tutti i documenti delle societa'. Alla Sicav e alla Sicaf non si applicano gli articoli 2333, 2334, 2335 e 2336 del codice civile; per le Sicav non sono ammessi i conferimenti in natura.
+
+6. Nel caso di Sicav e Sicaf multicomparto, ciascun comparto costituisce patrimonio autonomo, distinto a tutti gli effetti da quello degli altri comparti. Il patrimonio di una medesima Sicav puo' essere suddiviso in comparti costituiti esclusivamente da FIA o da OICVM.

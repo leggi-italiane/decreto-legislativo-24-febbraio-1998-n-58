@@ -1,10 +1,10 @@
 ## Art. 98-quater. · Disposizioni di attuazione
 
-1. La Consob detta con regolamento disposizioni di attuazione della presente sezione anche differenziate in relazione alle caratteristiche degli OICR aperti, degli emittenti e dei mercati. In armonia con le disposizioni comunitarie, il regolamento stabilisce in particolare:
+1. La Consob detta con regolamento disposizioni di attuazione della presente sezione anche differenziate in relazione alle caratteristiche degli OICR aperti, degli emittenti e dei mercati. In armonia con le disposizioni dell'Unione europea, il regolamento stabilisce in particolare:
 
-a) il contenuto della comunicazione alla Consob e del prospetto, nonche' le modalita' e i termini di pubblicazione del documento contenente le informazioni chiave per gli investitori e del prospetto, il relativo regime di consegna ed il loro eventuale aggiornamento;
+a) il contenuto della comunicazione alla Consob e del prospetto relativo all'offerta di quote o azioni di OICVM italiani, nonche' le modalita' e i termini di pubblicazione del documento contenente le informazioni chiave per gli investitori e del prospetto, il relativo regime di consegna ed il loro eventuale aggiornamento;
 
-a-bis) il contenuto della documentazione d'offerta di quote o azioni di OICR italiani e comunitari non armonizzati ed extracomunitari, il relativo regime di consegna e di pubblicazione;
+a-bis) il contenuto della documentazione d'offerta di quote o azioni di FIA italiani, FIA UE e non UE, il relativo regime di consegna e di pubblicazione;
 
 a-ter) il regime linguistico del documento contenente le informazioni chiave per gli investitori e del prospetto;
 

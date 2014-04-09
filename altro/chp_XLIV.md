@@ -1,1 +1,1 @@
-## Sezione V-bis · Informazione finanziaria
+## Sezione I · Assetti proprietari
