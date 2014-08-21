@@ -252,6 +252,8 @@
 - [Art. 127-bis. · (Annullabilita' delle deliberazioni e diritto di recesso)](art-127-bis.md)
 - [Art. 127-ter. · (Diritto di porre domande prima dell'assemblea)](art-127-ter.md)
 - [Art. 127-quater. · (Maggiorazione del dividendo)](art-127-quater.md)
+- [Art. 127-quinquies. · Maggiorazione del voto.](art-127-quinquies.md)
+- [Art. 127-sexies. · (Azioni a voto plurimo).](art-127-sexies.md)
 - [Art. 130. · Informazione dei soci](art-130.md)
 - [Art. 132. · Acquisto di azioni proprie e della societa' controllante](art-132.md)
 - [Art. 133. · Esclusione su richiesta dalle negoziazioni](art-133.md)

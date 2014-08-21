@@ -2,9 +2,9 @@
 
 1. Fermo quanto previsto dall'articolo 123, comma 3, gli statuti delle societa' italiane quotate, diverse dalle societa' cooperative, possono prevedere che, quando sia promossa un'offerta pubblica di acquisto o di scambio avente ad oggetto i titoli da loro emessi si applichino le regole previste dai commi 2 e 3.
 
-2. Nel periodo di adesione all'offerta non hanno effetto nei confronti dell'offerente le limitazioni al trasferimento di titoli previste nello statuto ne' hanno effetto, nelle assemblee chiamate a decidere sugli atti e le operazioni previsti dall'articolo 104, le limitazioni al diritto di voto previste nello statuto o da patti parasociali.
+2. Nel periodo di adesione all'offerta non hanno effetto nei confronti dell'offerente le limitazioni al trasferimento di titoli previste nello statuto ne' hanno effetto, nelle assemblee chiamate a decidere sugli atti e le operazioni previsti dall'articolo 104, le limitazioni al diritto di voto previste nello statuto o da patti parasociali. Nelle medesime assemblee le azioni a voto plurimo conferiscono soltanto un voto e non si computano i diritti di voto assegnati ai sensi dell'articolo 127-quinquies.
 
-3. Quando, a seguito di un'offerta di cui al comma 1, l'offerente venga a detenere almeno il settantacinque per cento del capitale con diritto di voto nelle deliberazioni riguardanti la nomina o la revoca degli amministratori o dei componenti del consiglio di gestione o di sorveglianza, nella prima assemblea che segue la chiusura dell'offerta, convocata per modificare lo statuto o per revocare o nominare gli amministratori o i componenti del consiglio di gestione o di sorveglianza non hanno effetto:
+3. Quando, a seguito di un'offerta di cui al comma 1, l'offerente venga a detenere almeno il settantacinque per cento del capitale con diritto di voto nelle deliberazioni riguardanti la nomina o la revoca degli amministratori o dei componenti del consiglio di gestione o di sorveglianza, nella prima assemblea che segue la chiusura dell'offerta, convocata per modificare lo statuto o per revocare o nominare gli amministratori o i componenti del consiglio di gestione o di sorveglianza , le azioni a voto plurimo conferiscono soltanto un voto e non hanno effetto:
 
 a) le limitazioni al diritto di voto previste nello statuto o da patti parasociali;
 
