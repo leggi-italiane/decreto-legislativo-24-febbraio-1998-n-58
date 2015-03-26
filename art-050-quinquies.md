@@ -1,8 +1,10 @@
-## Art. 50-quinquies. · (Gestione di portali per la raccolta di capitali per start-up innovative).
+## Art. 50-quinquies.
 
-1. E' gestore di portali il soggetto che esercita professionalmente il servizio di gestione di portali per la raccolta di capitali per le start-up innovative ed e' iscritto nel registro di cui al comma 2.
+(Gestione di portali per la raccolta di capitali per start-up innovative e PMI innovative ).
 
-2. L'attivita' di gestione di portali per la raccolta di capitali per le start-up innovative e' riservata alle imprese di investimento e alle banche autorizzate ai relativi servizi di investimento nonche' ai soggetti iscritti in un apposito registro tenuto dalla Consob, a condizione che questi ultimi trasmettano gli ordini riguardanti la sottoscrizione e la compravendita di strumenti finanziari rappresentativi di capitale esclusivamente a banche e imprese di investimento. Ai soggetti iscritti in tale registro non si applicano le disposizioni della parte II, titolo II, capo II e dell'articolo 32.
+1. E' gestore di portali il soggetto che esercita professionalmente il servizio di gestione di portali per la raccolta di capitali per le start-up innovative , per le PMI innovative, per gli organismi di investimento collettivo del risparmio e per le societa' di capitali che investono prevalentemente in start-up innovative e in PMI innovative ed e' iscritto nel registro di cui al comma 2.
+
+2. L'attivita' di gestione di portali per la raccolta di capitali per le start-up innovative , per le PMI innovative, per gli organismi di investimento collettivo del risparmio e per le societa' di capitali che investono prevalentemente in start-up innovative e in PMI innovative e' riservata alle imprese di investimento e alle banche autorizzate ai relativi servizi di investimento nonche' ai soggetti iscritti in un apposito registro tenuto dalla Consob, a condizione che questi ultimi trasmettano gli ordini riguardanti la sottoscrizione e la compravendita di strumenti finanziari rappresentativi di capitale esclusivamente a banche e imprese di investimento. Ai soggetti iscritti in tale registro non si applicano le disposizioni della parte II, titolo II, capo II e dell'articolo 32.
 
 3. L'iscrizione nel registro di cui al comma 2 e' subordinata al ricorrere dei seguenti requisiti:
 
