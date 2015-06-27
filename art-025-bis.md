@@ -6,8 +6,10 @@
 
 3. Il collegio sindacale, il consiglio di sorveglianza o il comitato per il controllo sulla gestione delle imprese di assicurazione informa senza indugio la CONSOB di tutti gli atti o i fatti, di cui venga a conoscenza nell'esercizio dei propri compiti, che possano costituire una violazione delle norme di cui al presente capo ovvero delle disposizioni generali o particolari emanate dalla CONSOB ai sensi del comma 2.
 
-4. i soggetti incaricati della revisione legale dei conti delle imprese di assicurazione comunicano senza indugio alla CONSOB gli atti o i fatti, rilevati nello svolgimento dell'incarico, che possano costituire una grave violazione delle norme di cui al presente capo ovvero delle disposizioni generali o particolari emanate dalla CONSOB ai sensi del comma 2.
+4. I soggetti incaricati della revisione legale dei conti delle imprese di assicurazione comunicano senza indugio alla CONSOB gli atti o i fatti, rilevati nello svolgimento dell'incarico, che possano costituire una grave violazione delle norme di cui al presente capo ovvero delle disposizioni generali o particolari emanate dalla CONSOB ai sensi del comma 2.
 
 5. I commi 3 e 4 si applicano anche all'organo che svolge funzioni di controllo e ai soggetti incaricati della revisione legale dei conti presso le societa' che controllano l'impresa di assicurazione o che sono da queste controllate ai sensi dell'articolo 2359 del codice civile.
 
-6. L'ISVAP e la CONSOB si comunicano reciprocamente le ispezioni da ciascuna disposte sulle imprese di assicurazione. Ciascuna autorita' puo' chiedere all'altra di svolgere accertamenti su aspetti di propria competenza.
+6. L'Ivass e la CONSOB si comunicano reciprocamente le ispezioni da ciascuna disposte sulle imprese di assicurazione.
+
+Ciascuna autorita' puo' chiedere all'altra di svolgere accertamenti su aspetti di propria competenza.

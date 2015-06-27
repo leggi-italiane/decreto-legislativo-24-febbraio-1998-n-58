@@ -1,4 +1,4 @@
-## Art. 4-bis. · (Individuazione dell'autorita' competente e delle autorita' competenti settoriali ai fini del regolamento (CE) n. 1060/2009, e successive modificazioni, relativo alle agenzie di rating del credito).
+## Art. 4-bis. · (Individuazione dell'autorita' competente e delle autorita' competenti settoriali ai fini del regolamento (CE) n. 1060/2009, e successive modificazioni, relativo alle agenzie di rating del credito)
 
 1. La Consob e' l'autorita' competente ai sensi dell'articolo 22 del regolamento (CE) n. 1060/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, relativo alle agenzie di rating del credito, ed esercita i poteri previsti dal predetto regolamento.
 

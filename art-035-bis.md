@@ -8,9 +8,9 @@ b) la sede legale e la direzione generale della societa' sono situate nel territ
 
 c) il capitale sociale e' di ammontare non inferiore a quello determinato in via generale dalla Banca d'Italia;
 
-d) i soggetti che svolgono funzioni di amministrazione, direzione e controllo hanno i requisiti di professionalita', indipendenza e onorabilita' indicati dall'articolo 13;
+d) i soggetti che svolgono funzioni di amministrazione, direzione e controllo siano idonei secondo quanto previsto dall'articolo 13;
 
-e) i titolari delle partecipazioni indicate all'articolo 15, comma 1, hanno i requisiti di onorabilita' stabiliti dall'articolo 14 e non ricorrono le condizioni per il divieto previsto dall'articolo 15, comma 2;
+e) i titolari delle partecipazioni indicate all'articolo 15, comma 1, hanno i requisiti e soddisfano i criteri stabiliti ai sensi dell'articolo 14 e non ricorrono le condizioni per il divieto previsto dall'articolo 15, comma 2;
 
 f) per le Sicav lo statuto prevede come oggetto esclusivo l'investimento collettivo del patrimonio raccolto mediante offerta delle proprie azioni; per le Sicaf lo statuto prevede come oggetto esclusivo l'investimento collettivo del patrimonio raccolto mediante offerta delle proprie azioni e degli strumenti finanziari partecipativi indicati nello statuto stesso;
 
