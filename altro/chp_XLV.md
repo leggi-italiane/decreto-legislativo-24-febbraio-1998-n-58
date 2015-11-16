@@ -1,1 +1,1 @@
-## Sezione I-bis · Informazioni sull'adesione a codici di comportamento
+## CAPO II · DISCIPLINA DELLE SOCIETA' CON AZIONI QUOTATE

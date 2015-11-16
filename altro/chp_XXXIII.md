@@ -1,1 +1,1 @@
-## Sezione II · Gestione accentrata di strumenti finanziari cartolari
+## CAPO I · DISCIPLINA DELLE SOCIETA' DI GESTIONE ACCENTRATA

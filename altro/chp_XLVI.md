@@ -1,1 +1,1 @@
-## Sezione II · Diritti dei soci
+## Sezione I · Assetti proprietari
