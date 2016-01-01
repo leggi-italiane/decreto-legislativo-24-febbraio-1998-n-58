@@ -1,6 +1,6 @@
 ## Art. 187-quater. · (Sanzioni amministrative accessorie).
 
-1. L'applicazione delle sanzioni amministrative pecuniarie previste dal presente capo importa la perdita temporanea dei requisiti di onorabilita' per gli esponenti aziendali ed i partecipanti al capitale dei soggetti abilitati, delle societa' di gestione del mercato, nonche' per i revisori e i promotori finanziari e, per gli esponenti aziendali di societa' quotate, l'incapacita' temporanea ad assumere incarichi di amministrazione, direzione e controllo nell'ambito di societa' quotate e di societa' appartenenti al medesimo gruppo di societa' quotate.
+1. L'applicazione delle sanzioni amministrative pecuniarie previste dal presente capo importa la perdita temporanea dei requisiti di onorabilita' per gli esponenti aziendali ed i partecipanti al capitale dei soggetti abilitati, delle societa' di gestione del mercato, nonche' per i revisori e i consulenti finanziari abilitati all'offerta fuori sede e, per gli esponenti aziendali di societa' quotate, l'incapacita' temporanea ad assumere incarichi di amministrazione, direzione e controllo nell'ambito di societa' quotate e di societa' appartenenti al medesimo gruppo di societa' quotate.
 
 2. La sanzione amministrativa accessoria di cui al comma 1 ha una durata non inferiore a due mesi e non superiore a tre anni.
 

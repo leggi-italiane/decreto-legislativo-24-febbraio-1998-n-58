@@ -1,14 +1,14 @@
-## Art. 18-bis. · (Consulenti finanziari).
+## Art. 18-bis. · consulenti finanziari autonomi
 
 1. La riserva di attivita' di cui all'articolo 18 non pregiudica la possibilita' per le persone fisiche, in possesso dei requisiti di professionalita', onorabilita', indipendenza e patrimoniali stabiliti con regolamento adottato dal Ministro dell'economia e delle finanze, sentite la Banca d'Italia e la Consob, ed iscritte nell'albo di cui al comma 2, di prestare la consulenza in materia di investimenti, senza detenere somme di denaro o strumenti finanziari di pertinenza dei clienti. I requisiti di professionalita' per l'iscrizione nell'albo sono accertati sulla base di rigorosi criteri valutativi che tengano conto della pregressa esperienza professionale, validamente documentata, ovvero sulla base di prove valutative.
 
-2. E' istituito l'albo delle persone fisiche consulenti finanziari, alla cui tenuta, in conformita' alle disposizioni emanate ai sensi del comma 7, provvede un organismo composto da un presidente e quattro membri, di cui due in rappresentanza degli iscritti che li designano secondo le modalita' fissate nello statuto dell'organismo, nominati tutti con decreto del Ministro dell'economia e delle finanze. I membri dell'organismo sono individuati tra persone di comprovate professionalita' e competenza in materie finanziarie, giuridiche ed economiche.
+2. COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 208.
 
-3. L'organismo di cui al comma 2 ha personalita' giuridica ed e' dotato di autonomia organizzativa e finanziaria.
+3. COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 208.
 
-4. L'organismo cura la redazione del proprio statuto che contiene le regole sul funzionamento e sull'assetto organizzativo interno, nel rispetto dei principi e criteri determinati dalla Consob con il regolamento adottato ai sensi del comma 7 e dal Ministro dell'economia e delle finanze con il regolamento adottato ai sensi del comma 1. Lo statuto deve essere trasmesso al Ministro dell'economia e delle finanze per la successiva approvazione, sentite la Banca d'Italia e la Consob, e pubblicazione.
+4. COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 208.
 
-5. Nell'ambito della propria autonomia finanziaria, l'organismo determina e riscuote i contributi e le altre somme dovute dagli iscritti, dai richiedenti l'iscrizione nell'albo, nonche' da coloro i quali presentano domanda di partecipazione alle prove valutative volte all'accertamento del possesso dei requisiti di professionalita' per l'iscrizione nell'albo, nella misura necessaria per garantire lo svolgimento delle proprie attivita'. Il provvedimento con cui l'organismo ingiunge il pagamento dei contributi dovuti ha efficacia di titolo esecutivo. Decorso inutilmente il termine fissato per il pagamento, l'organismo procede alla esazione delle somme dovute in base alle norme previste per la riscossione, mediante ruolo, delle entrate dello Stato, degli enti territoriali, degli enti pubblici e previdenziali. Nel caso di mancato versamento dei contributi dovuti, l'organismo dispone la cancellazione dall'albo del soggetto inadempiente.
+5. COMMA ABROGATO DALLA L. 28 DICEMBRE 2015, N. 208.
 
 6. L'organismo di cui al comma 2:
 
