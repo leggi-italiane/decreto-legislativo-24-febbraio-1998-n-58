@@ -1,1 +1,1 @@
-## Sezione II · Offerte pubbliche di acquisto obbligatorie
+## CAPO II · OFFERTE PUBBLICHE DI ACQUISTO O DI SCAMBIO Sezione I Disposizioni generali

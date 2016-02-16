@@ -1,1 +1,1 @@
-## Sezione IV-bis · Organi di amministrazione
+## Sezione IV · Azioni di risparmio ed altre categorie di azioni
