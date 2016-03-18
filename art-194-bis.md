@@ -1,6 +1,6 @@
-## Art. 194-bis. · (Criteri per la determinazione delle sanzioni).
+## Art. 194-bis. · (Criteri per la determinazione delle sanzioni)
 
-1. Nella determinazione dell'ammontare delle sanzioni amministrative pecuniarie o della durata delle sanzioni accessorie previste dal presente decreto, la Banca d'Italia o la Consob considerano ogni circostanza rilevante e, in particolare, tenuto conto del fatto che il destinatario della sanzione sia persona fisica o giuridica, le seguenti, ove pertinenti:
+1. Nella determinazione del tipo e dell'ammontare delle sanzioni amministrative pecuniarie o della durata delle sanzioni accessorie previste dal presente decreto, la Banca d'Italia o la Consob considerano ogni circostanza rilevante e, in particolare, tenuto conto del fatto che il destinatario della sanzione sia persona fisica o giuridica, le seguenti, ove pertinenti:
 
 a) gravita' e durata della violazione;
 

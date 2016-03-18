@@ -2,29 +2,37 @@
 
 Relazioni finanziarie
 
-1. Fermo restando quanto previsto dagli articoli 2364, secondo comma, e 2364-bis, secondo comma, del codice civile, entro centoventi giorni dalla chiusura dell'esercizio, gli emittenti quotati aventi l'Italia come Stato membro d'origine mettono a disposizione del pubblico presso la sede sociale, sul sito Internet e con le altre modalita' previste dalla Consob con regolamento, la relazione finanziaria annuale, comprendente il progetto di bilancio di esercizio o, per le societa' che abbiano adottato il sistema di amministrazione e controllo dualistico, il bilancio di esercizio, nonche' il bilancio consolidato, ove redatto, la relazione sulla gestione e l'attestazione prevista all'articolo 154-bis, comma 5.
+1. Fermo restando quanto previsto dagli articoli 2364, secondo comma, e 2364-bis, secondo comma, del codice civile, entro quattro mesi dalla chiusura dell'esercizio, gli emittenti quotati aventi l'Italia come Stato membro d'origine mettono a disposizione del pubblico presso la sede sociale, sul sito Internet e con le altre modalita' previste dalla Consob con regolamento, la relazione finanziaria annuale, comprendente il progetto di bilancio di esercizio o, per le societa' che abbiano adottato il sistema di amministrazione e controllo dualistico, il bilancio di esercizio, nonche' il bilancio consolidato, ove redatto, la relazione sulla gestione e l'attestazione prevista all'articolo 154-bis, comma 5.
 
 Nelle ipotesi previste dall'articolo 2409-terdecies, secondo comma, del codice civile, in luogo del bilancio di esercizio, e' pubblicato, ai sensi del presente comma, il progetto di bilancio di esercizio. La relazione di revisione redatta dal revisore legale o dalla societa' di revisione legale nonche' la relazione indicata nell'articolo 153 sono messe integralmente a disposizione del pubblico entro il medesimo termine.
 
 1-bis. Tra la pubblicazione di cui al comma 1 e la data dell'assemblea convocata ai sensi degli articoli 2364, secondo comma, e 2364-bis, secondo comma, del codice civile, intercorrono non meno di ventuno giorni.
 
-1-ter. In deroga all'articolo 2429, primo comma, del codice civile il progetto di bilancio di esercizio e' comunicato dagli amministratori al collegio sindacale e alla societa' di revisione, con la relazione sulla gestione, almeno quindici giorni prima della pubblicazione di cui al comma 1.
+1-ter. In deroga all'articolo 2429, primo comma, del codice civile il progetto di bilancio di esercizio e' comunicato dagli amministratori al collegio sindacale , al revisore legale o alla societa' di revisione legale, con la relazione sulla gestione, almeno quindici giorni prima della pubblicazione di cui al comma 1.
 
-2. Entro sessanta giorni dalla chiusura del primo semestre dell'esercizio, gli emittenti quotati aventi l'Italia come Stato membro d'origine pubblicano una relazione finanziaria semestrale comprendente il bilancio semestrale abbreviato, la relazione intermedia sulla gestione e l'attestazione prevista dall'articolo 154-bis, comma 5. La relazione sul bilancio semestrale abbreviato del revisore legale o della societa' di revisione legale, ove redatta, e' pubblicata integralmente entro il medesimo termine.
+2. Gli emittenti quotati aventi l'Italia come Stato membro d'origine pubblicano , quanto prima possibile e comunque entro tre mesi dalla chiusura del primo semestre dell'esercizio, una relazione finanziaria semestrale comprendente il bilancio semestrale abbreviato, la relazione intermedia sulla gestione e l'attestazione prevista dall'articolo 154-bis, comma 5. La relazione sul bilancio semestrale abbreviato del revisore legale o della societa' di revisione legale, ove redatta, e' pubblicata integralmente entro il medesimo termine.
 
 3. Il bilancio semestrale abbreviato di cui al comma 2, e' redatto in conformita' ai principi contabili internazionali applicabili riconosciuti nella Comunita' europea ai sensi del regolamento (CE) n. 1606/2002. Tale bilancio e' redatto in forma consolidata se l'emittente quotato avente l'Italia come Stato membro d'origine e' obbligato a redigere il bilancio consolidato.
 
 4. La relazione intermedia sulla gestione contiene almeno riferimenti agli eventi importanti che si sono verificati nei primi sei mesi dell'esercizio e alla loro incidenza sul bilancio semestrale abbreviato, unitamente a una descrizione dei principali rischi e incertezze per i sei mesi restanti dell'esercizio. Per gli emittenti azioni quotate aventi l'Italia come Stato membro d'origine, la relazione intermedia sulla gestione contiene, altresi', informazioni sulle operazioni rilevanti con parti correlate.
 
-5. Gli emittenti azioni quotate aventi l'Italia come Stato membro d'origine pubblicano, entro quarantacinque giorni dalla chiusura del primo e del terzo trimestre di esercizio, un resoconto intermedio di gestione che fornisce:
+5. Con il regolamento di cui al comma 6, la Consob puo' disporre, nei confronti di emittenti aventi l'Italia come Stato membro d'origine, inclusi gli enti finanziari, l'obbligo di pubblicare informazioni finanziarie periodiche aggiuntive consistenti al piu' in:
 
 a) una descrizione generale della situazione patrimoniale e dell'andamento economico dell'emittente e delle sue imprese controllate nel periodo di riferimento;
 
-b) un'illustrazione degli eventi rilevanti e delle operazioni che hanno avuto luogo nel periodo di riferimento e la loro incidenza sulla situazione patrimoniale dell'emittente e delle sue imprese controllate.
+b) una illustrazione degli eventi rilevanti e delle operazioni che hanno avuto luogo nel periodo di riferimento e la loro incidenza sulla situazione patrimoniale dell'emittente e delle sue imprese controllate.
 
-6. La Consob, in conformita' alla disciplina comunitaria, stabilisce con regolamento:
+5-bis. Prima dell'eventuale introduzione degli obblighi di cui al comma 5, la Consob rende pubblica l'analisi di impatto effettuata ai sensi dell'articolo 14, comma 24-quater, della legge 28 novembre 2005, n. 246. Quest'ultima, in conformita' alla disciplina comunitaria di riferimento, esamina, anche in chiave comparatistica, la sussistenza delle seguenti condizioni:
 
-a) le modalita' di pubblicazione dei documenti di cui ai commi 1, 2 e 5;
+a) le informazioni finanziarie periodiche aggiuntive non comportano oneri sproporzionati, in particolare per i piccoli e medi emittenti interessati;
+
+b) il contenuto delle informazioni finanziarie periodiche aggiuntive richieste e' proporzionato ai fattori che contribuiscono alle decisioni di investimento assunte dagli investitori;
+
+c) le informazioni finanziarie periodiche aggiuntive richieste non favoriscono un'attenzione eccessiva ai risultati e al rendimento a breve termine degli emittenti e non incidono negativamente sulle possibilita' di accesso dei piccoli e medi emittenti ai mercati regolamentati.
+
+6. La Consob, in conformita' alla disciplina europea, stabilisce con regolamento:
+
+a) i termini e le modalita' di pubblicazione dei documenti di cui ai commi 1 e 2 e delle eventuali informazioni aggiuntive di cui al comma 5;
 
 b) i casi di esenzione dall'obbligo di pubblicazione delle relazioni finanziarie;
 
