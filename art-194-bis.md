@@ -16,4 +16,4 @@ f) livello di cooperazione del responsabile della violazione con la Banca d'Ital
 
 g) precedenti violazioni in materia bancaria o finanziaria commesse da parte del medesimo soggetto;
 
-h) potenziali conseguenze sistemiche della violazione.
+h) potenziali conseguenze sistemiche della violazione;
