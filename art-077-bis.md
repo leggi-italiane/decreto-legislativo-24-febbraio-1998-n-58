@@ -22,7 +22,7 @@ c) vigila, al momento dell'autorizzazione e in via continuativa, che le regole e
 
 3. Salvo quando cio' possa causare danni agli interessi degli investitori o all'ordinato funzionamento del mercato, la Consob richiede la sospensione o l'esclusione di uno strumento finanziario dalle negoziazioni in un sistema multilaterale di negoziazione nei casi in cui tale strumento finanziario sia ammesso alle negoziazioni in un mercato regolamentato e sia stato oggetto di provvedimento di sospensione o esclusione da parte di autorita' competenti di altri Stati membri.
 
-4. Agli accordi conclusi dai soggetti che gestiscono un sistema multilaterale di negoziazione con le controparti centrali o con le societa' che gestiscono servizi di liquidazione si applica l'articolo 70-ter, commi 1 e 2
+4. COMMA ABROGATO DAL D.LGS. 12 AGOSTO 2016, N. 176.
 
 5. Agli operatori ammessi alle negoziazioni in un sistema multilaterale di negoziazione, diversi dai soggetti abilitati, si applicano gli articoli 8, comma 1, e 10, comma 1.
 

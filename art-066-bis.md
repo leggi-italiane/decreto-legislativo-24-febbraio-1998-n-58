@@ -2,7 +2,7 @@
 
 1. Ai mercati regolamentati per la negoziazione di strumenti finanziari derivati sull'energia elettrica ed il gas e alle societa' che organizzano e gestiscono tali mercati si applicano le disposizioni del presente capo, fatto salvo quanto indicato ai successivi commi.
 
-2. I provvedimenti di cui agli articoli 61, commi 8 e 8-bis, 63, commi 1 e 2, 67, commi 2, 3, 5-bis e 5-ter, 70-bis, comma 2, lettera b), 70-ter, comma 2, 73, comma 4, e 75, commi 2 e 4, sono adottati dalla Consob, d'intesa con l'Autorita' per l'energia elettrica e il gas.
+2. I provvedimenti di cui agli articoli 61, commi 8 e 8-bis, 63, commi 1 e 2, 67, commi 2, 3, 5-bis e 5-ter, 73, comma 4, 75, commi 2 e 4, 90-quinquies, comma 2, lettera b) e 90-sexies, comma 2,, sono adottati dalla Consob, d'intesa con l'Autorita' per l'energia elettrica e il gas.
 
 3. Le disposizioni di cui all'articolo 62, comma 1-ter, sono adottate dalla Consob, sentita l'Autorita' per l'energia elettrica ed il gas.
 

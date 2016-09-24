@@ -1,1 +1,1 @@
-## Sezione I-bis · Informazioni sull'adesione a codici di comportamento
+## TITOLO II · APPELLO AL PUBBLICO RISPARMIO CAPO I OFFERTA AL PUBBLICO DI SOTTOSCRIZIONE E DI VENDITA

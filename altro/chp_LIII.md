@@ -1,1 +1,1 @@
-## Sezione IV · Azioni di risparmio ed altre categorie di azioni
+## Sezione II · Offerte pubbliche di acquisto obbligatorie

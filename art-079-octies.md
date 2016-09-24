@@ -1,0 +1,3 @@
+## Art. 79-octies. · (Individuazione delle autorita' nazionali competenti per l'esercizio di ulteriori poteri di vigilanza ai sensi del regolamento (UE) n. 648/2012).
+
+1. La Consob e' l'autorita' nazionale competente per il rispetto degli obblighi di cui all'articolo 4, paragrafo 3, del regolamento n. 648/2012 e delle relative norme tecniche di regolamentazione da parte dei soggetti che agiscono in qualita' di partecipanti alle controparti centrali o in qualita' di clienti di questi ultimi, come definiti dall'articolo 2, punto 15), del citato regolamento, nonche' degli obblighi di cui all'articolo 38, paragrafo 1, e all'articolo 39, paragrafi 4, 5, 6 e 7 del medesimo regolamento, da parte dei soggetti che agiscono in qualita' di partecipanti alle controparti centrali.

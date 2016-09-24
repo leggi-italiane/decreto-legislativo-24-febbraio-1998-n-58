@@ -1,1 +1,1 @@
-## Sezione VI · Revisione legale dei conti
+## Sezione I-bis · Informazioni sull'adesione a codici di comportamento

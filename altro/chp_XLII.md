@@ -1,1 +1,1 @@
-## Sezione III · Disposizioni comuni
+## Sezione I · Gestione accentrata in regime di dematerializzazione

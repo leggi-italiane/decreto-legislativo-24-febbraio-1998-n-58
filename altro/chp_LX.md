@@ -1,1 +1,1 @@
-## CAPO II · EMITTENTI
+## Sezione II-ter · Deleghe di voto

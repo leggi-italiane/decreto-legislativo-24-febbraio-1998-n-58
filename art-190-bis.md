@@ -1,6 +1,8 @@
-## Art. 190-bis. · (Responsabilita' degli esponenti aziendali e del personale per le violazioni in tema di disciplina degli intermediari, dei mercati e della gestione accentrata di strumenti finanziari)
+## Art. 190-bis.
 
-1. Fermo restando quanto previsto per le societa' e gli enti nei confronti dei quali sono accertate le violazioni, per l'inosservanza delle disposizioni richiamate dagli articoli 188, 189 e 190, si applica la sanzione amministrativa pecuniaria da euro cinquemila fino a cinque milioni di euro nei confronti dei soggetti che svolgono funzioni di amministrazione, di direzione o di controllo, nonche' nei confronti del personale, quando l'inosservanza e' conseguenza della violazione di doveri propri o dell'organo di appartenenza e ricorrono una o piu' delle seguenti condizioni:
+( Responsabilita' degli esponenti aziendali e del personale per le violazioni in tema di disciplina degli intermediari, dei mercati, dei depositari centrali e della gestione accentrata di strumenti finanziari ).
+
+1. Fermo restando quanto previsto per le societa' e gli enti nei confronti dei quali sono accertate le violazioni, per l'inosservanza delle disposizioni richiamate dagli articoli 188, 189, 190, 190.1 e 190.2, commi 1 e 2,, si applica la sanzione amministrativa pecuniaria da euro cinquemila fino a cinque milioni di euro nei confronti dei soggetti che svolgono funzioni di amministrazione, di direzione o di controllo, nonche' nei confronti del personale, quando l'inosservanza e' conseguenza della violazione di doveri propri o dell'organo di appartenenza e ricorrono una o piu' delle seguenti condizioni:
 
 a) la condotta ha inciso in modo rilevante sulla complessiva organizzazione o sui profili di rischio aziendali, ovvero ha provocato un grave pregiudizio per la tutela degli investitori o per l'integrita' ed il corretto funzionamento del mercato;
 

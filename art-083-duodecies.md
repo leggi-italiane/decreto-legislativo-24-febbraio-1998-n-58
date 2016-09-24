@@ -1,6 +1,6 @@
 ## Art. 83-duodecies. · (Identificazione degli azionisti)
 
-1. Ove previsto dallo statuto, le societa' italiane con azioni ammesse alla negoziazione con il consenso dell'emittente nei mercati regolamentati o nei sistemi multilaterali di negoziazione italiani o di altri Paesi dell'Unione europea possono chiedere, in qualsiasi momento e con oneri a proprio carico, agli intermediari, tramite una societa' di gestione accentrata, i dati identificativi degli azionisti che non abbiano espressamente vietato la comunicazione degli stessi, unitamente al numero di azioni registrate sui conti ad essi intestati.
+1. Ove previsto dallo statuto, le societa' italiane con azioni ammesse alla negoziazione con il consenso dell'emittente nei mercati regolamentati o nei sistemi multilaterali di negoziazione italiani o di altri Paesi dell'Unione europea possono chiedere, in qualsiasi momento e con oneri a proprio carico, agli intermediari, tramite un depositario centrale, i dati identificativi degli azionisti che non abbiano espressamente vietato la comunicazione degli stessi, unitamente al numero di azioni registrate sui conti ad essi intestati.
 
 2. Le segnalazioni indicate nel comma 1 pervengono all'emittente entro dieci giorni di mercato aperto dal giorno della richiesta, ovvero il diverso termine stabilito dalla Consob, d'intesa con la Banca d'Italia, con regolamento.
 

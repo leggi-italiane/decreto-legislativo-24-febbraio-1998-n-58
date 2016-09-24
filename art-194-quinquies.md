@@ -2,11 +2,13 @@
 
 1. Possono essere estinte mediante pagamento, nel termine di trenta giorni dalla notificazione della lettera di contestazione, di una somma pari al doppio del minimo della sanzione edittale, quando non sussistano le circostanze previste dal comma 2, le violazioni previste:
 
-a) dall'articolo 190, per la violazione degli articoli 45, comma 1, 46, comma 1, 65, 83-novies, comma 1, lettere c), d), e) ed f), 83-duodecies, e delle relative disposizioni attuative adottate dalla Consob;
+a) dall'articolo 190, per la violazione degli articoli 45, comma 1, 46, comma 1, 65, ... e delle relative disposizioni attuative adottate dalla Consob;
 
-b) dall'articolo 191, comma 2, per la violazione degli articoli 96 e 101, commi 1, 2 e 3;
+a-bis) dall'articolo 190.1, per la violazione degli articoli 83-novies, comma 1, lettere c), d), e) ed f), 83-duodecies, e delle relative disposizioni attuative;
 
-c) dall'articolo 193, commi 1, 1.1 e 1.2, per la violazione degli articoli 113-ter, comma 5, lettera b), 114, commi 2 e 7, e dall'articolo 193, commi 2, 2.1, 2.2 e 2.3,, per la violazione dell'articolo 120;
+b) dall'articolo 191, commi 2 e 4, per la violazione degli articoli 96 e 101, commi 1, 2 e 3;
+
+c) dall'articolo 193, commi 1, 1.1 e 1.2, per la violazione degli articoli 113-ter, comma 5, lettera b), 114, commi 2 e 7, e dall'articolo 193, commi 2, 2.1, 2.2 e 2.3, per la violazione dell'articolo 120;
 
 d) dall'articolo 194, comma 2, per la violazione dell'articolo 142, e dell'articolo 194, comma 2-bis.
 
