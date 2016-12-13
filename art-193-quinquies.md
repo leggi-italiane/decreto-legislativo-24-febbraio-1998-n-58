@@ -1,0 +1,11 @@
+## Art. 193-quinquies. · (Sanzioni amministrative pecuniarie relative alle violazioni delle disposizioni previste dal regolamento (UE) n. 1286/2014).
+
+1. La violazione delle disposizioni richiamate dall'articolo 24, paragrafo 1, del regolamento (UE) n. 1286/2014, ovvero la mancata osservanza delle misure adottate ai sensi dell'articolo 4-septies, comma 1, e' punita con la sanzione amministrativa pecuniaria da euro cinquemila fino a euro settecentomila con provvedimento adottato dalla Consob o dall'IVASS secondo le rispettive competenze definite ai sensi dell'articolo 4-sexies. Se la violazione e' commessa da una societa' o un ente, e' applicata la sanzione amministrativa pecuniaria da euro trentamila fino a euro cinque milioni, ovvero fino al tre per cento del relativo fatturato totale annuo determinato in conformita' all'articolo 24 del regolamento (UE) n. 1286/2014 quando tale importo e' superiore a euro cinque milioni.
+
+2. La violazione degli obblighi di notifica di cui all'articolo 4-decies e delle relative disposizioni attuative e' punita con le sanzioni previste dal comma 1.
+
+3. Le sanzioni previste ai commi 1 e 2 per le persone fisiche si applicano nei confronti degli esponenti aziendali e del personale della societa' o dell'ente nei casi previsti dall'articolo 190-bis, comma 1, lettera a).
+
+4. Se il profitto ottenuto dall'autore della violazione come conseguenza della violazione stessa o la perdita evitata grazie alla violazione sono superiori ai limiti massimi indicati nel comma 1, la sanzione amministrativa pecuniaria e' elevata fino al doppio dell'ammontare dei profitti ottenuti o delle perdite evitate, purche' tale ammontare sia determinabile.
+
+5. La Consob e l'IVASS possono imporre, secondo le rispettive competenze definite ai sensi dell'articolo 4-sexies, agli ideatori di PRIIP o ai soggetti che forniscono consulenza sui PRIIP o vendono tali prodotti, di trasmettere una comunicazione diretta all'investitore al dettaglio in PRIIP interessato, fornendogli informazioni circa le sanzioni adottate e comunicando le modalita' per la presentazione di eventuali reclami o domande di risarcimento anche mediante il ricorso ai meccanismi di risoluzione stragiudiziale delle controversie previsti dal decreto legislativo 8 ottobre 2007, n. 179.
