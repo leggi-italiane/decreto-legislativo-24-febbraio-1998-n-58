@@ -113,7 +113,7 @@
 - [Art. 49. · (Responsabilita' del depositario).](art-049.md)
 - [CAPO III-BIS · STRUTTURE MASTER-FEEDER CAPO ABROGATO DAL D.LGS. 4 MARZO 2014, N. 44](altro/chp_XXIII.md)
 - [XXIV](altro/chp_XXIV.md)
-- [CAPO III-QUATER · GESTIONE DI PORTALI PER LA RACCOLTA DI CAPITALI PER LE START-UP INNOVATIVE E LE PMI INNOVATIVE](altro/chp_XXV.md)
+- [CAPO III-QUATER · GESTIONE DI PORTALI PER LA RACCOLTA DI CAPITALI PER LE PMI](altro/chp_XXV.md)
 - [Art. 50-quinquies.](art-050-quinquies.md)
 - [TITOLO IV · PROVVEDIMENTI INGIUNTIVI E CRISI CAPO I DISCIPLINA DEI PROVVEDIMENTI INGIUNTIVI](altro/chp_XXVI.md)
 - [Art. 51. · Provvedimenti ingiuntivi nei confronti di intermediari nazionali e extracomunitari](art-051.md)
