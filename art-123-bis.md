@@ -32,10 +32,18 @@ b) le principali caratteristiche dei sistemi di gestione dei rischi e di control
 
 c) i meccanismi di funzionamento dell'assemblea degli azionisti, i suoi principali poteri, i diritti degli azionisti e le modalita' del loro esercizio, se diversi da quelli previsti dalle disposizioni legislative e regolamentari applicabili in via suppletiva;
 
-d) la composizione e il funzionamento degli organi di amministrazione e controllo e dei loro comitati.
+d) la composizione e il funzionamento degli organi di amministrazione e controllo e dei loro comitati;
 
 3. Le informazioni di cui ai commi 1 e 2 possono figurare in una relazione distinta dalla relazione sulla gestione, approvata dall'organo di amministrazione, e pubblicata congiuntamente alla relazione sulla gestione. In alternativa, la relazione sulla gestione puo' indicare la sezione del sito internet dell'emittente dove e' pubblicato tale documento.
 
-4. La societa' di revisione esprime il giudizio di cui all'articolo 156, comma 4-bis, lettera d), sulle informazioni di cui al comma 1, lettere c), d), f), l) e m), e al comma 2, lettera b), e verifica che sia stata elaborata una relazione sul governo societario e gli assetti proprietari.
+4. La societa' di revisione esprime il giudizio di cui all'articolo 14, comma 2, lettera e), del decreto legislativo 27 gennaio 2010, n. 39, sulle informazioni di cui al comma 1, lettere c), d), f), l) e m), e al comma 2, lettera b), e verifica che siano state fornite le informazioni di cui al comma 2, lettere a), c), d) e d-bis), del presente articolo.
 
 5. Le societa' che non emettono azioni ammesse alle negoziazioni in mercati regolamentati o in sistemi multilaterali di negoziazione, possono omettere la pubblicazione delle informazioni di cui ai commi 1 e 2, salvo quelle di cui al comma 2, lettera b).
+
+5-bis. Possono omettere la pubblicazione delle informazioni di cui al comma 2, lettera d-bis), le societa' che alla data di chiusura dell'esercizio di riferimento non superino almeno due dei seguenti parametri:
+
+a) totale dello stato patrimoniale: 20.000.000 di euro;
+
+b) totale dei ricavi netti delle vendite e delle prestazioni: 40.000.000 di euro;
+
+c) numero medio di dipendenti durante l'esercizio finanziario pari a duecentocinquanta.
