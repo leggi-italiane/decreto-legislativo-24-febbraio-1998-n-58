@@ -1,1 +1,1 @@
-## CAPO II · OFFERTE PUBBLICHE DI ACQUISTO O DI SCAMBIO Sezione I Disposizioni generali
+## Sezione I · Gestione accentrata in regime di dematerializzazione

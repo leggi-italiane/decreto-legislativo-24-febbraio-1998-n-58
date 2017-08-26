@@ -1,4 +1,4 @@
-## Art. 41-bis. · (Societa' di gestione UE).
+## Art. 41-bis. · (Societa' di gestione UE)
 
 1. Per l'esercizio delle attivita' per le quali sono autorizzate ai sensi delle disposizioni dell'Unione europea, le societa' di gestione UE possono stabilire succursali nel territorio della Repubblica. Il primo insediamento e' preceduto da una comunicazione alla Banca d'Italia e alla Consob da parte dell'autorita' competente dello Stato di origine. La succursale inizia l'attivita' decorsi due mesi dalla comunicazione.
 
@@ -16,4 +16,4 @@ c) la societa' di gestione UE abbia stipulato con il depositario un accordo che 
 
 5. La Banca d'Italia, sentita la Consob, disciplina con regolamento le condizioni e le procedure che le societa' di gestione UE devono rispettare per svolgere nel territorio della Repubblica le attivita' richiamate ai commi 1, 2 e 3 mediante stabilimento di succursali o in regime di libera prestazione di servizi, nonche' il contenuto dell'accordo tra la societa' di gestione UE e il depositario previsto nel comma 3, lettera c).
 
-6. Le societa' di gestione UE che svolgono le attivita' di cui ai commi 1 e 3 nel territorio della Repubblica, mediante stabilimento di succursali, sono tenute a rispettare le norme di condotta previste all'articolo 35-decies. Alle societa' di gestione UE si applica l'articolo 8, comma 1.
+6. Le societa' di gestione UE che svolgono le attivita' di cui ai commi 1 e 3 nel territorio della Repubblica, mediante stabilimento di succursali, sono tenute a rispettare le norme di condotta previste all'articolo 35-decies. La Banca d'Italia e la Consob possono chiedere, nell'ambito delle rispettive competenze, alle societa' di gestione UE la comunicazione di dati e notizie e la trasmissione di atti e documenti con le modalita' e nei termini dalle stesse stabiliti. La Banca d'Italia e la Consob, nell'ambito delle rispettive competenze, possono chiedere informazioni al personale delle societa' di gestione UE, anche per il tramite di queste ultime.

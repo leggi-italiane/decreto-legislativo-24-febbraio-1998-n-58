@@ -1,1 +1,1 @@
-## Sezione IV-bis · Organi di amministrazione
+## Sezione II · Offerte pubbliche di acquisto obbligatorie

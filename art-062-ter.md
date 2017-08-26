@@ -1,0 +1,9 @@
+## Art. 62-ter. · (Vigilanza sulle sedi di negoziazione all'ingrosso).
+
+1. Ferme restando le competenze e i poteri della Consob ai sensi del presente decreto, la Banca d'Italia vigila sulle sedi di negoziazione all'ingrosso di titoli di Stato e, fermi restando i poteri e le attribuzioni della Consob e della Banca d'Italia ai sensi della parte II del presente decreto, sui relativi gestori, avendo riguardo all'efficienza complessiva del mercato e all'ordinato svolgimento delle negoziazioni.
+
+2. La Banca d'Italia vigila affinche' la regolamentazione del mercato regolamentato all'ingrosso di titoli di Stato e le regole delle altre sedi di negoziazione all'ingrosso di titoli di Stato, adottate dai relativi gestori, siano idonee ad assicurare una negoziazione corretta e ordinata e un'esecuzione efficiente degli ordini e puo' richiedere ai gestori delle sedi di negoziazione le opportune modifiche idonee a eliminare le disfunzioni riscontrate.
+
+3. In caso di necessita' e urgenza, la Banca d'Italia adotta, nei confronti dei mercati regolamentati e per le finalita' indicate al comma 1, i provvedimenti necessari, anche sostituendosi al gestore del mercato regolamentato.
+
+4. La Banca d'Italia e la Consob, al fine di coordinare l'esercizio delle proprie funzioni di vigilanza e di ridurre al minimo gli oneri gravanti sulle sedi di negoziazione all'ingrosso, stipulano un protocollo d'intesa avente ad oggetto i compiti di ciascuna e le modalita' della cooperazione e dello scambio di informazioni nello svolgimento delle rispettive competenze, anche con riferimento all'operativita' in Italia di sedi di negoziazione di altri Stati membri che scambiano all'ingrosso titoli di Stato, nonche' alle irregolarita' rilevate e ai provvedimenti assunti nell'esercizio dell'attivita' di vigilanza. Il protocollo d'intesa e' reso pubblico dalla Banca d'Italia e dalla Consob con le modalita' da esse stabilite.

@@ -1,1 +1,1 @@
-## CAPO II · AUTORITA' NAZIONALI COMPETENTI PER L'ESERCIZIO DI ULTERIORI POTERI DI VIGILANZA
+## Sezione III · Ammissione, sospensione ed esclusione di strumenti finanziari dalla quotazione e dalle negoziazioni

@@ -1,1 +1,1 @@
-## Sezione II · Offerta al pubblico di quote o azioni di OICR aperti
+## Sezione II · Crisi dei depositari centrali

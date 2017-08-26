@@ -1,1 +1,1 @@
-## Sezione IV · Azioni di risparmio ed altre categorie di azioni
+## CAPO II · OFFERTE PUBBLICHE DI ACQUISTO O DI SCAMBIO Sezione I Disposizioni generali

@@ -1,17 +1,11 @@
-## Art. 66-bis. · (Mercati di strumenti finanziari derivati sull'energia e il gas).
+## Art. 66-bis. · (Condizioni per la quotazione di determinate societa').
 
-1. Ai mercati regolamentati per la negoziazione di strumenti finanziari derivati sull'energia elettrica ed il gas e alle societa' che organizzano e gestiscono tali mercati si applicano le disposizioni del presente capo, fatto salvo quanto indicato ai successivi commi.
+1. Il regolamento del mercato regolamentato puo' stabilire che le azioni di societa' controllanti, il cui attivo sia prevalentemente composto dalla partecipazione, diretta o indiretta, in una o piu' societa' con azioni quotate in mercati regolamentati, vengano negoziate in un segmento distinto del mercato.
 
-2. I provvedimenti di cui agli articoli 61, commi 8 e 8-bis, 63, commi 1 e 2, 67, commi 2, 3, 5-bis e 5-ter, 73, comma 4, 75, commi 2 e 4, 90-quinquies, comma 2, lettera b) e 90-sexies, comma 2,, sono adottati dalla Consob, d'intesa con l'Autorita' per l'energia elettrica e il gas.
+2. La Consob determina con proprio regolamento:
 
-3. Le disposizioni di cui all'articolo 62, comma 1-ter, sono adottate dalla Consob, sentita l'Autorita' per l'energia elettrica ed il gas.
+a) i criteri di trasparenza contabile e di adeguatezza della struttura organizzativa e del sistema dei controlli interni che le societa' controllate, costituite e regolate dalla legge di Stati non appartenenti all'Unione europea, devono rispettare affinche' le azioni della societa' controllante possano essere quotate in un mercato regolamentato italiano. Si applica la nozione di controllo di cui all'articolo 93;
 
-4. I provvedimenti di cui all'articolo 64, comma 1-bis, lettera c), sono adottati dalla Consob sentita l'Autorita' per l'energia elettrica e il gas.
+b) le condizioni in presenza delle quali non possono essere quotate le azioni di societa' controllate sottoposte all'attivita' di direzione e coordinamento di altra societa';
 
-5. I compiti di cui all'articolo 67, comma 2-bis, sono attribuiti alla Consob, sentita l'Autorita' per l'energia elettrica e il gas.
-
-6. L'Autorita' per l'energia elettrica ed il gas esercita le attribuzioni previste nel presente articolo in funzione delle generali esigenze di stabilita', economicita' e concorrenzialita' dei mercati dell'energia elettrica e del gas, nonche' di sicurezza e efficiente funzionamento delle reti nazionali di trasporto dell'energia elettrica e del gas.
-
-7. Nell'esercizio delle funzioni previste dal presente articolo, la Consob e l'Autorita' per l'energia elettrica e il gas si prestano reciproca assistenza e collaborano tra loro anche mediante scambio di informazioni, senza che sia opponibile il segreto d'ufficio. La Consob e l'Autorita' per l'energia elettrica e il gas agiscono in modo coordinato, a tale fine stipulando appositi protocolli di intesa.
-
-8. L'Autorita' per l'energia elettrica e il gas informa il Ministero dello sviluppo economico sull'attivita' di vigilanza svolta e sulle irregolarita' riscontrate che possono incidere sul funzionamento dei mercati fisici dei prodotti sottesi nonche' sulla sicurezza e sull'efficiente funzionamento delle reti nazionali di trasporto dell'energia elettrica e del gas.
+c) i criteri di trasparenza e i limiti per l'ammissione alla quotazione sul mercato mobiliare italiano delle societa' finanziarie, il cui patrimonio e' costituito esclusivamente da partecipazioni.

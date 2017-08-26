@@ -1,10 +1,10 @@
-## Art. 193-ter. · (Sanzioni amministrative pecuniarie relative alle violazioni delle prescrizioni di cui al regolamento (UE) n. 236/2012).
+## Art. 193-ter. · (Sanzioni amministrative pecuniarie relative alle violazioni delle prescrizioni di cui al regolamento (UE) n. 236/2012)
 
 1. Chiunque non osservi le disposizioni previste dagli articoli 5, 6, 7, 8, 9, 15, 17, 18 e 19 del regolamento (UE) n. 236/2012 e relative disposizioni attuative, e' soggetto alla sanzione amministrativa del pagamento di una somma da euro venticinquemila a euro duemilionicinquecentomila.
 
 2. La stessa sanzione del comma 1 e' applicabile a chi:
 
-a) violi le disposizioni di cui agli articoli 12, 13 e 14 del Regolamento indicato al comma 1 e relative disposizioni attuative;
+a) violi le disposizioni di cui agli articoli 12, 13 e 14 del regolamento indicato al comma 1 e relative disposizioni attuative;
 
 b) violi le misure adottate dall'autorita' competente di cui all'articolo 4-ter ai sensi degli articoli 20, 21 e 23 del medesimo regolamento.
 

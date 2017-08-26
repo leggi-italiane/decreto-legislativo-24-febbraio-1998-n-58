@@ -1,7 +1,13 @@
-## Art. 194-septies. · (Dichiarazione pubblica)
+## Art. 194-septies. · (Dichiarazione pubblica).
 
-1. Per le violazioni delle norme previste dagli articoli 6, 12, 21, commi 1 e 1-bis, 33, comma 4, 35-decies, 79-bis, 98-ter, commi 2 e 3, 115-bis, e delle relative disposizioni attuative, e per le violazioni delle disposizioni generali o particolari emanate dalla Consob ai sensi dell'articolo 98-quater, quando esse siano connotate da scarsa offensivita' o pericolosita' e l'infrazione contestata sia cessata, la Banca d'Italia o la Consob, secondo le rispettive competenze, possono applicare, in alternativa alle sanzioni amministrative pecuniarie, una sanzione consistente nella dichiarazione pubblica avente a oggetto la violazione commessa e il soggetto responsabile.
+1. Quando le violazioni sono connotate da scarsa offensivita' o pericolosita' e l'infrazione contestata sia cessata, puo' essere applicata, in alternativa alle sanzioni amministrative pecuniarie, una sanzione consistente nella dichiarazione pubblica avente ad oggetto la violazione commessa e il soggetto responsabile, nel caso di inosservanza:
 
-1-bis. Il comma 1 si applica anche alle violazioni delle norme richiamate dall'articolo 63, paragrafo 1, del regolamento (UE) n. 909/2014 e delle relative disposizioni attuative.
+a) delle norme previste dagli articoli 4-undecies; 6; 12; 21; 22; 24, comma 1-bis; 24-bis; 29; 33, comma 4; 35-decies; 67-ter; 68, commi 1 e 2; 68-quater, commi 2 e 3; 98-ter, commi 2 e 3; e 187-quinquiesdecies, comma 1, e delle relative disposizioni attuative;
 
-1-ter. Per le violazioni delle norme richiamate dall'articolo 24, paragrafo 1, del regolamento (UE) n. 1286/2014, dell'obbligo di notifica di cui all'articolo 4-decies e delle relative disposizioni attuative, nonche' per la mancata osservanza delle misure adottate ai sensi dell'articolo 4-septies, comma 1, quando esse siano connotate da scarsa offensivita' o pericolosita' e l'infrazione contestata sia cessata, l'IVASS o la Consob, secondo le rispettive competenze definite ai sensi dell'articolo 4-sexies, possono applicare, in alternativa alle sanzioni amministrative pecuniarie, una sanzione consistente nella dichiarazione pubblica avente ad oggetto la violazione commessa e il soggetto responsabile.
+b) delle disposizioni generali o particolari emanate dalla Consob ai sensi dell'articolo 98-quater;
+
+c) delle norme richiamate dall'articolo 63, paragrafo 1, del regolamento (UE) n. 909/2014 e delle relative disposizioni attuative;
+
+d) delle norme richiamate dall'articolo 24, paragrafo 1, del regolamento (UE) n. 1286/2014, dell'obbligo di notifica di cui all'articolo 4-decies e delle relative disposizioni attuative, nonche' per la mancata osservanza delle misure adottate ai sensi dell'articolo 4-septies, comma 1;
+
+e) delle norme del regolamento (UE) n. 600/2014 richiamate dall'articolo 70, paragrafo 3, lettera b), della direttiva 2014/65/UE e delle relative disposizioni attuative e delle misure adottate dalla Consob ai sensi dell'articolo 42 del medesimo regolamento.

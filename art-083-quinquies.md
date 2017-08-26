@@ -4,7 +4,7 @@
 
 2. Colui il quale ha ottenuto la registrazione in suo favore, in base a titolo idoneo e in buona fede, non e' soggetto a pretese o azioni da parte di precedenti titolari.
 
-3. Salvo quanto previsto all'articolo 83-sexies, la legittimazione all'esercizio dei diritti indicati nel comma 1 e' attestata dall'esibizione di certificazioni o da comunicazioni dell'emittente, rilasciate o effettuate dagli intermediari, in conformita' alla proprie scritture contabili, in favore del soggetto a cui spetta il diritto e recanti l'indicazione del diritto sociale esercitabile, secondo quanto previsto dal regolamento di cui all'articolo 82, comma 2
+3. Salvo quanto previsto all'articolo 83-sexies, la legittimazione all'esercizio dei diritti indicati nel comma 1 e' attestata dall'esibizione di certificazioni o da comunicazioni all'emittente, rilasciate o effettuate dagli intermediari, in conformita' alla proprie scritture contabili, in favore del soggetto a cui spetta il diritto e recanti l'indicazione del diritto sociale esercitabile, secondo quanto previsto dal regolamento di cui all'articolo 82, comma 2.
 
 4. Le certificazioni e le comunicazioni non conferiscono altri diritti oltre alla legittimazione sopra indicata. Sono nulli gli atti di disposizione aventi a oggetto le certificazioni suddette.
 

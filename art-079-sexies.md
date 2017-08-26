@@ -1,4 +1,4 @@
-## Art. 79-sexies. · (Autorizzazione e vigilanza delle controparti centrali).
+## Art. 79-sexies. · (Autorizzazione e vigilanza delle controparti centrali)
 
 1. La Banca d'Italia autorizza lo svolgimento dei servizi di compensazione in qualita' di controparte centrale da parte di persone giuridiche stabilite nel territorio nazionale, ai sensi degli articoli 14 e 15 e secondo la procedura prevista dall'articolo 17 del regolamento (UE) n. 648/2012. La medesima autorita' revoca l'autorizzazione allo svolgimento di servizi da parte di una controparte centrale quando ricorrono i presupposti di cui all'articolo 20 del medesimo regolamento. Si applicano l'articolo 79-octiesdecies e l'articolo 79-bisdecies.
 
@@ -33,6 +33,8 @@ Essa e' dichiarata dal consiglio di amministrazione, dal consiglio di sorveglian
 10. In caso di inosservanza del divieto di cui al comma precedente, la deliberazione o il diverso atto, adottati con il voto o, comunque, il contributo determinanti delle partecipazioni di cui al medesimo comma, sono impugnabili secondo le previsioni del codice civile. Le partecipazioni per le quali non puo' essere esercitato il diritto di voto sono computate ai fini della regolare costituzione della relativa assemblea.
 
 11. L'impugnazione puo' essere proposta anche dalla Banca d'Italia o dalla Consob entro centottanta giorni dalla data della deliberazione ovvero, se questa e' soggetta a iscrizione nel registro delle imprese, entro centottanta giorni dall'iscrizione o, se e' soggetta solo a deposito presso l'ufficio del registro delle imprese, entro centottanta giorni dalla data di questo.
+
+11-bis. La Banca d'Italia puo' adottare, d'intesa con la Consob, le disposizioni previste dall'articolo 4-undecies, comma 4.
 
 12. Ove non diversamente specificato dal presente decreto, le competenze previste dal regolamento di cui al comma 1 in materia di vigilanza delle controparti centrali sono esercitate dalla Banca d'Italia e dalla Consob, ciascuna nell'ambito delle rispettive attribuzioni.
 

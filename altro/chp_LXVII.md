@@ -1,1 +1,1 @@
-## Sezione VI-bis · Rapporti con societa' estere aventi sede legale in Stati che non garantiscono la trasparenza societaria
+## Sezione I-bis · Informazioni sull'adesione a codici di comportamento

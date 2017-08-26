@@ -4,8 +4,8 @@
 
 2. COMMA ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 72.
 
-2-bis. La sanzione prevista al comma 1 si applica anche nei confronti degli esponenti aziendali e del personale della societa' o dell'ente nei casi previsti dall'articolo 190-bis, comma 1, lettera a).
+2-bis. La sanzione prevista al comma 1 si applica ... nei confronti degli esponenti aziendali e del personale della societa' o dell'ente nei casi previsti dall'articolo 190-bis, comma 1, lettera a).
 
 3. COMMA ABROGATO DAL D.LGS. 12 MAGGIO 2015, N. 72.
 
-3-bis. Si applica l'articolo 188, commi 2 e 2-bis.
+3-bis. Si applica l'articolo 187-quinquiesdecies, comma 1-quater.
