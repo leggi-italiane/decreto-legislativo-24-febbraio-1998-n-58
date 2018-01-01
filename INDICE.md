@@ -161,6 +161,7 @@
 - [Art. 60-bis.2. · (Piani di risoluzione).](art-060-bis.2.md)
 - [Art. 60-bis.3. · (Risolvibilita').](art-060-bis.3.md)
 - [Art. 60-bis.4. · (Risoluzione e altre procedure di gestione delle crisi).](art-060-bis.4.md)
+- [Art. 60-bis.4-bis. · (Strumenti di debito chirografario di secondo livello).](art-060-bis.4-bis.md)
 - [Art. 60-ter. · (Principi di regolamentazione).](art-060-ter.md)
 - [PARTE III · DISCIPLINA DEI MERCATI TITOLO I DISPOSIZIONI COMUNI](altro/chp_XXX.md)
 - [Art. 61. · (Definizioni).](art-061.md)
