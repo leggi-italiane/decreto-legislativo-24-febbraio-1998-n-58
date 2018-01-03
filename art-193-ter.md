@@ -12,4 +12,4 @@ b) violi le misure adottate dall'autorita' competente di cui all'articolo 4-ter 
 
 4. L'applicazione delle sanzioni amministrative pecuniarie previste dal presente articolo comporta sempre la confisca del prodotto o del profitto dell'illecito. Qualora non sia possibile eseguire la confisca, la stessa puo' avere ad oggetto somme di denaro, beni o altre utilita' di valore equivalente.
 
-5. Alle sanzioni amministrative pecuniarie previste dal presente articolo non si applica l'articolo 16 della legge 24 novembre 1981, n. 689.
+5. COMMA ABROGATO DAL D.LGS. 3 AGOSTO 2017, N. 129.

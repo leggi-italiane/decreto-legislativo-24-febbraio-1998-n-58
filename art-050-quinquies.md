@@ -16,6 +16,8 @@ d) possesso da parte di coloro che detengono il controllo e dei soggetti che svo
 
 e) possesso da parte dei soggetti che svolgono funzioni di amministrazione, direzione e controllo, di requisiti di professionalita' stabiliti dalla Consob.
 
+e-bis) adesione a un sistema di indennizzo a tutela degli investitori o stipula di un'assicurazione di responsabilita' professionale che garantisca una protezione equivalente alla clientela, secondo i criteri stabiliti dalla Consob con regolamento.
+
 4. I soggetti iscritti nel registro di cui al comma 2 non possono detenere somme di denaro o strumenti finanziari di pertinenza di terzi.
 
 5. La Consob determina, con regolamento, i principi e i criteri relativi:
@@ -32,4 +34,4 @@ d) alle regole di condotta che i gestori di portali devono rispettare nel rappor
 
 6-bis. La Consob adotta le disposizioni attuative dell'articolo 4-undecies.
 
-7. I gestori di portali che violano le norme del presente articolo o le disposizioni emanate dalla Consob in forza di esso, sono puniti, in base alla gravita' della violazione e tenuto conto dell'eventuale recidiva, con una sanzione amministrativa pecuniaria da euro cinquecento a euro venticinquemila. Per i soggetti iscritti nel registro di cui al comma 2, puo' altresi' essere disposta la sospensione da uno a quattro mesi o la radiazione dal registro. Si applicano i commi 2 e 3 dell'articolo 196. Resta fermo quanto previsto dalle disposizioni della parte II, titolo IV, capo I, applicabili alle imprese di investimento, alle banche, alle SGR e alle societa' di gestione armonizzate.
+7. COMMA ABROGATO DAL D.LGS. 3 AGOSTO 2017, N. 129.

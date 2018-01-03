@@ -4,7 +4,7 @@
 
 2. Il Ministro dell'economia e delle finanze, sentita la Consob, stabilisce con regolamento i requisiti di professionalita', onorabilita' e indipendenza che gli esponenti aziendali devono possedere.
 
-3. Nell'albo di cui all'articolo 18-bis, comma 2, e' istituita una sezione dedicata alle societa' di consulenza finanziaria per la quale si applicano i commi 3, 4, 5, 6, 7 e 8 del medesimo articolo.
+3. COMMA ABROGATO DAL D.LGS. 3 AGOSTO 2017, N. 129.
 
 3-bis. Alle societa' di consulenza finanziaria si applicano le disposizioni stabilite dalla Consob con il regolamento di cui all'articolo 31, comma 6.
 
