@@ -16,7 +16,7 @@
 - [Art. 4-decies. · (Obbligo di notifica preventiva del documento contenente le informazioni chiave sui PRIIP).](art-004-decies.md)
 - [Art. 4-undecies. · (Sistemi interni di segnalazione delle violazioni).](art-004-undecies.md)
 - [Art. 4-duodecies. · (Procedura di segnalazione alle Autorita' di Vigilanza).](art-004-duodecies.md)
-- [Art. 4-terdecies. · (Esenzioni).](art-004-terdecies.md)
+- [Art. 4-terdecies. · (Esenzioni)](art-004-terdecies.md)
 - [PARTE II · DISCIPLINA DEGLI INTERMEDIARI TITOLO I DISPOSIZIONI GENERALI E POTERI DI VIGILANZA CAPO I VIGILANZA](altro/chp_II.md)
 - [Art. 5. · Finalita' e destinatari della vigilanza](art-005.md)
 - [Art. 6. · Poteri regolamentari](art-006.md)

@@ -1,4 +1,4 @@
-## Art. 4-terdecies. · (Esenzioni).
+## Art. 4-terdecies. · (Esenzioni)
 
 1. Le disposizioni contenute nella parte II non si applicano:
 
@@ -20,7 +20,7 @@ d) ai soggetti che negoziano per conto proprio in strumenti finanziari diversi d
 
 I gestori di Oicr, le Sicav, le Sicaf e i relativi depositari, le controparti centrali e i soggetti esentati a norma delle lettere a), h), i) e l), non sono tenuti, ai fini dell'esenzione, a soddisfare le condizioni enunciate nella presente lettera.
 
-e) agli operatori soggetti agli obblighi previsti dal decreto legislativo 30 maggio 2005, n. 142, che, quando trattano quote di emissione, non eseguono ordini di clienti e non prestano servizi o attivita' di investimento diversi dalla negoziazione per conto proprio, a condizione che non applichino tecniche di negoziazione algoritmica ad alta frequenza;
+e) agli operatori soggetti agli obblighi previsti dalla direttiva 2003/87/CE, che, quando trattano quote di emissione, non eseguono ordini di clienti e non prestano servizi o attivita' di investimento diversi dalla negoziazione per conto proprio, a condizione che non applichino tecniche di negoziazione algoritmica ad alta frequenza;
 
 f) ai soggetti che prestano servizi di investimento consistenti esclusivamente nella gestione di sistemi di partecipazione dei lavoratori;
 
