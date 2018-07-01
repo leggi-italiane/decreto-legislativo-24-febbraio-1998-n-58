@@ -1,6 +1,6 @@
-## Art. 4-undecies. · (Sistemi interni di segnalazione delle violazioni).
+## Art. 4-undecies. · (Sistemi interni di segnalazione delle violazioni)
 
-1. I soggetti di cui alle parti II e III e le imprese di assicurazione adottano procedure specifiche per la segnalazione al proprio interno, da parte del personale, di atti o fatti che possano costituire violazioni delle norme disciplinanti l'attivita' svolta, nonche' del regolamento (UE) n. 596/2014.
+1. I soggetti di cui alle parti II e III ... adottano procedure specifiche per la segnalazione al proprio interno, da parte del personale, di atti o fatti che possano costituire violazioni delle norme disciplinanti l'attivita' svolta, nonche' del regolamento (UE) n. 596/2014.
 
 2. Le procedure previste al comma 1 sono idonee a garantire:
 

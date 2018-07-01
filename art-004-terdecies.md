@@ -2,7 +2,7 @@
 
 1. Le disposizioni contenute nella parte II non si applicano:
 
-a) alle imprese di assicurazione ne' alle imprese che svolgono le attivita' di riassicurazione e di retrocessione di cui al decreto legislativo 7 settembre 2005, n. 209, ad eccezione dell'articolo 25-ter;
+a) alle imprese di assicurazione ne' alle imprese che svolgono le attivita' di riassicurazione e di retrocessione di cui al decreto legislativo 7 settembre 2005, n. 209 ...;
 
 b) ai soggetti che prestano servizi di investimento esclusivamente nei confronti di soggetti controllanti, controllati o sottoposti a comune controllo;
 
