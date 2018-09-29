@@ -1,20 +1,22 @@
 ## Art. 187-octies. · (Poteri della CONSOB).
 
-1. La CONSOB vigila sulla osservanza delle disposizioni di cui al presente titolo e di tutte le altre disposizioni emanate in attuazione della direttiva 2003/6/CE.
+1. La Consob e' l'autorita' nazionale competente ai sensi dell'articolo 22 del regolamento (UE) n. 596/2014, relativo agli abusi di mercato.
 
-2. La CONSOB compie tutti gli atti necessari all'accertamento delle violazioni delle disposizioni di cui al presente titolo, utilizzando i poteri ad essa attribuiti dal presente decreto.
+2. La CONSOB compie tutti gli atti necessari all'accertamento delle violazioni delle disposizioni contenute nel regolamento (UE) n. 596/2014 e nel presente titolo, utilizzando i poteri ad essa attribuiti dal presente decreto.
 
 3. La CONSOB puo' nei confronti di chiunque possa essere informato sui fatti:
 
 a) richiedere notizie, dati o documenti sotto qualsiasi forma stabilendo il termine per la relativa comunicazione;
 
-b) richiedere le registrazioni telefoniche esistenti stabilendo il termine per la relativa comunicazione;
+b) richiedere le registrazioni esistenti relative a conversazioni telefoniche, a comunicazioni elettroniche e allo scambio di dati, stabilendo il termine per la relativa trasmissione;
 
 c) procedere ad audizione personale;
 
+c-bis) in relazione a strumenti derivati su merci, richiedere dati sulle operazioni e accedere direttamente ai sistemi dei partecipanti al mercato;
+
 d) procedere al sequestro dei beni che possono formare oggetto di confisca ai sensi dell' articolo 187-sexies;
 
-e) procedere ad ispezioni;
+e) procedere ad ispezioni , anche mediante autorizzazione di revisori legali o societa' di revisione legale a procedere a verifiche o ispezioni per suo conto quando sussistono particolari necessita' e non sia possibile provvedere con risorse proprie; il soggetto autorizzato a procedere alle predette verifiche ed ispezioni agisce in veste di pubblico ufficiale;
 
 f) procedere a perquisizioni nei modi previsti dall'articolo 33 del decreto del Presidente della Repubblica 29 settembre 1973, n. 600, e dall'articolo 52 del decreto del Presidente della Repubblica 26 ottobre 1972, n. 633.
 
@@ -22,7 +24,9 @@ f) procedere a perquisizioni nei modi previsti dall'articolo 33 del decreto del 
 
 a) avvalersi della collaborazione delle pubbliche amministrazioni, richiedendo la comunicazione di dati ed informazioni anche in deroga ai divieti di cui all'articolo 25, comma 1, del decreto legislativo 30 giugno 2003, n. 196, ed accedere al sistema informativo dell'anagrafe tributaria secondo le modalita' previste dagli articoli 2 e 3, comma 1, del decreto legislativo 12 luglio 1991, n. 212;
 
-b) chiedere l'acquisizione presso il fornitore dei dati relativi al traffico di cui al decreto legislativo 30 giugno 2003, n. 196;
+a-bis) accedere direttamente, mediante apposita connessione telematica, ai dati contenuti negli elenchi di cui all'articolo 55, comma 7, del decreto legislativo 1° agosto 2003, n. 259;
+
+b) chiedere l'acquisizione presso il fornitore dei dati relativi al traffico di cui al decreto legislativo 30 giugno 2003, n. 196 , o acquisire direttamente tali dati mediante connessione telematica;
 
 c) richiedere la comunicazione di dati personali anche in deroga ai divieti di cui all'articolo 25, comma 1, del decreto legislativo 30 giugno 2003, n. 196;
 
@@ -32,9 +36,13 @@ e) accedere direttamente, mediante apposita connessione telematica, ai dati cont
 
 e-bis) avvalersi, ove necessario, anche mediante connessione telematica, dei dati contenuti nell'apposita sezione dell'anagrafe tributaria di cui all'articolo 7, sesto comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 605.
 
-5. I poteri di cui al comma 3, lettere d) e f), e al comma 4, lettera b), sono esercitati previa autorizzazione del procuratore della Repubblica. Detta autorizzazione e' necessaria anche in caso di esercizio dei poteri di cui al comma 3, lettere b) ed e), e al comma 4, lettera c), nei confronti di soggetti diversi dai soggetti abilitati, dai soggetti indicati nell'articolo 114, commi 1, 2 e 8, e dagli altri soggetti vigilati ai sensi del presente decreto.
+5. I poteri di cui al comma 3, lettere d) e f), e al comma 4, lettera b), sono esercitati previa autorizzazione del procuratore della Repubblica. Detta autorizzazione e' necessaria anche in caso di esercizio dei poteri di cui al comma 3, lettere b) ed e), e al comma 4, lettera c), nei confronti di soggetti diversi dai soggetti abilitati e dagli altri soggetti vigilati ai sensi del regolamento (UE) n. 596/2014 e del presente decreto.
 
-6. Qualora sussistano elementi che facciano presumere l'esistenza di violazioni delle norme del presente titolo, la CONSOB puo' in via cautelare ordinare di porre termine alle relative condotte.
+6. Qualora sussistano elementi che facciano presumere l'esistenza di violazioni delle norme del regolamento (UE) n. 596/2014 e del presente titolo, la Consob puo' anche in via cautelare:
+
+a) ordinare la cessazione temporanea o permanente di qualunque pratica o condotta;
+
+b) salvo quanto previsto dall'articolo 114, comma 5, adottare tutte le misure necessarie a garantire che il pubblico sia correttamente informato con riguardo, tra l'altro, alla correzione di informazioni false o fuorvianti precedentemente divulgate, anche imponendo ai soggetti interessati di pubblicare una dichiarazione di rettifica.
 
 7. E' fatta salva l'applicazione delle disposizioni degli articoli 199, 200, 201, 202 e 203 del codice di procedura penale, in quanto compatibili.
 
@@ -50,7 +58,7 @@ a) e' deceduto l'autore della violazione;
 
 b) viene provato che gli aventi diritto sono terzi estranei all'illecito;
 
-c) l'atto di contestazione degli addebiti non e' notificato nei termini prescritti dall'articolo 14 della legge 24 novembre 1981, n. 689;
+c) l'atto di contestazione degli addebiti non e' notificato nei termini prescritti dall'articolo 187-septies, comma 1;
 
 d) la sanzione amministrativa pecuniaria non e' stata applicata entro il termine di due anni dall'accertamento della violazione.
 

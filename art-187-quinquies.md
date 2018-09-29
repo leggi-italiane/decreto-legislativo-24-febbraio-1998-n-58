@@ -1,6 +1,6 @@
 ## Art. 187-quinquies. · (Responsabilita' dell'ente).
 
-1. L'ente e' responsabile del pagamento di una somma pari all'importo della sanzione amministrativa irrogata per gli illeciti di cui al presente capo commessi nel suo interesse o a suo vantaggio:
+1. L'ente e' punito con la sanzione amministrativa pecuniaria da ventimila euro fino a quindici milioni di euro, ovvero fino al quindici per cento del fatturato, quando tale importo e' superiore a quindici milioni di euro e il fatturato e' determinabile ai sensi dell'articolo 195, comma 1-bis, nel caso in cui sia commessa nel suo interesse o a suo vantaggio una violazione del divieto di cui all'articolo 14 o del divieto di cui all'articolo 15 del regolamento (UE) n. 596/2014:
 
 a) da persone che rivestono funzioni di rappresentanza, di amministrazione o di direzione dell'ente o di una sua unita' organizzativa dotata di autonomia finanziaria o funzionale nonche' da persone che esercitano, anche di fatto, la gestione e il controllo dello stesso;
 

@@ -1,8 +1,8 @@
 ## Art. 113-ter. · Disposizioni generali in materia di informazioni regolamentate
 
-1. Per informazioni regolamentate si intendono quelle che devono essere pubblicate dagli emittenti quotati, dagli emittenti quotati aventi l'Italia come Stato membro d'origine o dai soggetti che li controllano, ai sensi delle disposizioni contenute nel presente Titolo, Capo I e Capo II, Sezioni I, I-bis . . . e V-bis, e nei relativi regolamenti di attuazione ovvero delle disposizioni previste da Paesi extracomunitari ritenute equivalenti dalla Consob.
+1. Per informazioni regolamentate si intendono quelle che devono essere pubblicate dagli emittenti quotati, dagli emittenti quotati aventi l'Italia come Stato membro d'origine o dai soggetti che li controllano, ai sensi delle disposizioni contenute nel Capo 3 del regolamento (UE) n. 596/2014, nel presente Titolo, Capo I e Capo II, Sezioni I, I-bis e V-bis, e nei relativi regolamenti di attuazione ovvero delle disposizioni previste da Paesi extracomunitari ritenute equivalenti dalla Consob.
 
-2. Le informazioni regolamentate sono depositate presso la Consob e la societa' di gestione del mercato per il quale l'emittente ha richiesto o ha approvato l'ammissione alla negoziazione dei propri valori mobiliari o quote di fondi chiusi, al fine di assicurare l'esercizio delle funzioni attribuite a detta societa' ai sensi dell'articolo 64, comma 1.
+2. Le informazioni regolamentate sono depositate presso la Consob e il gestore del mercato per il quale l'emittente ha richiesto o ha approvato l'ammissione alla negoziazione dei propri valori mobiliari o quote di fondi chiusi, al fine di assicurare l'esercizio delle funzioni attribuite a detto gestore ai sensi della Parte III, Titolo I-bis, del presente decreto.
 
 3. La Consob, nell'esercizio dei poteri ad essa attribuiti dal presente Titolo, stabilisce modalita' e termini di diffusione al pubblico delle informazioni regolamentate, ferma restando la necessita' di pubblicazione tramite mezzi di informazione su giornali quotidiani nazionali, tenuto conto della natura di tali informazioni, al fine di assicurarne un accesso rapido, non discriminatorio e ragionevolmente idoneo a garantirne l'effettiva diffusione in tutta la Comunita' europea.
 
@@ -32,7 +32,7 @@ e) eventuali esenzioni dagli obblighi di deposito, diffusione e stoccaggio in co
 
 8. La Consob puo' rendere pubblico il fatto che i soggetti tenuti alla comunicazione delle informazioni regolamentate non ottemperano ai loro obblighi.
 
-9. Fermo restando quanto previsto dall'articolo 64, comma 1-bis, la Consob puo':
+9. Fermo restando quanto previsto dall'articolo 66-quater, comma 1, la Consob puo':
 
 a) sospendere o richiedere che il mercato regolamentato interessato sospenda la negoziazione dei valori mobiliari o quote di fondi chiusi per un massimo di dieci giorni per volta, se ha motivi ragionevoli di sospettare che le disposizioni relative alle informazioni regolamentate siano state violate dal soggetto obbligato, ai sensi del presente articolo, alla comunicazione delle informazioni regolamentate;
 

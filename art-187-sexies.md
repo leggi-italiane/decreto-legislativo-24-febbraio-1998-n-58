@@ -1,6 +1,6 @@
 ## Art. 187-sexies. · (Confisca).
 
-1. L'applicazione delle sanzioni amministrative pecuniarie previste dal presente capo importa sempre la confisca del prodotto o del profitto dell'illecito e dei beni utilizzati per commetterlo.
+1. L'applicazione delle sanzioni amministrative pecuniarie previste dal presente capo importa la confisca del prodotto o del profitto dell'illecito.
 
 2. Qualora non sia possibile eseguire la confisca a norma del comma 1, la stessa puo' avere ad oggetto somme di denaro, beni o altre utilita' di valore equivalente.
 
