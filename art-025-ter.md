@@ -8,10 +8,10 @@
 
 2-ter. La Consob e l'IVASS si accordano sulle modalita' di esercizio dei poteri di vigilanza, secondo le rispettive competenze, in modo da ridurre gli oneri a carico dei soggetti vigilati.
 
-3. Il collegio sindacale, il consiglio di sorveglianza o il comitato per il controllo sulla gestione delle imprese di assicurazione informa senza indugio la Consob di tutti gli atti o i fatti, di cui venga a conoscenza nell'esercizio dei propri compiti, che possano costituire una violazione delle norme di cui al presente capo ovvero delle disposizioni generali o particolari emanate dalla Consob ai sensi del comma 2.
+3. COMMA ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68.
 
-4. I soggetti incaricati della revisione legale dei conti delle imprese di assicurazione comunicano senza indugio alla Consob gli atti o i fatti, rilevati nello svolgimento dell'incarico, che possano costituire una grave violazione delle norme di cui al presente capo ovvero delle disposizioni generali o particolari emanate dalla Consob ai sensi del comma 2.
+4. COMMA ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68.
 
-5. I commi 3 e 4 si applicano anche all'organo che svolge funzioni di controllo e ai soggetti incaricati della revisione legale dei conti presso le societa' che controllano l'impresa di assicurazione o che sono da queste controllate ai sensi dell'articolo 2359 del codice civile.
+5. COMMA ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68.
 
-6. L'IVASS e la Consob si comunicano reciprocamente le ispezioni da ciascuna disposte sulle imprese di assicurazione. Ciascuna autorita' puo' chiedere all'altra di svolgere accertamenti su aspetti di propria competenza.
+6. COMMA ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68.
