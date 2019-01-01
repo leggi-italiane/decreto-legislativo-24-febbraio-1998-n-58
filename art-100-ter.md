@@ -4,6 +4,8 @@
 
 1-bis. In deroga a quanto previsto dall'articolo 2468, primo comma, del codice civile, le quote di partecipazione in piccole e medie imprese costituite in forma di societa' a responsabilita' limitata possono costituire oggetto di offerta al pubblico di prodotti finanziari, anche attraverso i portali per la raccolta di capitali, nei limiti previsti dal presente decreto.
 
+1-ter. La sottoscrizione di obbligazioni o di titoli di debito e' riservata, nei limiti stabiliti dal codice civile, agli investitori professionali e a particolari categorie di investitori eventualmente individuate dalla Consob ed e' effettuata in una sezione del portale diversa da quella in cui si svolge la raccolta del capitale di rischio
+
 2. La Consob determina la disciplina applicabile alle offerte di cui al comma 1, al fine di assicurare la sottoscrizione da parte di investitori professionali o particolari categorie di investitori dalla stessa individuate di una quota degli strumenti finanziari offerti, quando l'offerta non sia riservata esclusivamente a clienti professionali, e di tutelare gli investitori diversi dai clienti professionali nel caso in cui i soci di controllo della piccola e media impresa o dell'impresa sociale cedano le proprie partecipazioni a terzi successivamente all'offerta.
 
 2-bis. In alternativa a quanto stabilito dall'articolo 2470, secondo comma, del codice civile e dall'articolo 36, comma 1-bis, del decreto-legge 25 giugno 2008, n. 112, convertito, con modificazioni, dalla legge 6 agosto 2008, n. 133, e successive modificazioni, per la sottoscrizione e per la successiva alienazione di quote rappresentative del capitale di piccole e medie imprese e di imprese sociali costituite in forma di societa' a responsabilita' limitata:
