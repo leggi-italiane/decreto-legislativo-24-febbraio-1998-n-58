@@ -1,4 +1,4 @@
-## Art. 67-ter. · (Negoziazione algoritmica, accesso elettronico diretto, partecipazione a controparti centrali).
+## Art. 67-ter. · (Negoziazione algoritmica, accesso elettronico diretto, partecipazione a controparti centrali)
 
 1. Le Sim e le banche italiane che svolgono negoziazione algoritmica:
 
@@ -42,7 +42,7 @@ d) gli obblighi delle Sim e delle banche italiane che effettuano negoziazione al
 
 a) ai membri o partecipanti di mercati regolamentati e sistemi multilaterali di negoziazione che non sono tenuti a essere autorizzati a norma dell'articolo 4-terdecies, comma 1, lettere a), e), g), i) e l) o che sono gestori di Oicr, Sicav o Sicaf;
 
-b) alle imprese di paesi terzi autorizzate all'esercizio dei servizi o attivita' di negoziazione per conto proprio o di esecuzione di ordini per conto dei clienti ai sensi degli articoli 28 e 29-ter.
+b) alle imprese di paesi terzi autorizzate all'esercizio dei servizi o attivita' di negoziazione per conto proprio o di esecuzione di ordini per conto dei clienti ai sensi degli articoli 28 e 29-ter , nonche' agli operatori del paese non UE che accedono alla sede di negoziazione che ha ottenuto l'autorizzazione o il nulla-osta ai sensi degli articoli 26, comma 6, 29, comma 3, o 70, comma 2..
 
 8-bis. La Consob detta con regolamento i requisiti di cui al comma 6 applicabili ai soggetti di cui al comma 8 quando effettuano negoziazione algoritmica e/o forniscono accesso elettronico diretto a una sede di negoziazione.
 
