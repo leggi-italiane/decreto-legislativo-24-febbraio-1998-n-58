@@ -16,4 +16,8 @@ f) livello di cooperazione del responsabile della violazione con la Banca d'Ital
 
 g) precedenti violazioni in materia bancaria o finanziaria commesse da parte del medesimo soggetto;
 
+g-bis) la criticita' dell'indice di riferimento per la stabilita' finanziaria;
+
 h) potenziali conseguenze sistemiche della violazione;
+
+h-bis) misure adottate dal responsabile della violazione, successivamente alla violazione stessa, al fine di evitare, in futuro, il suo ripetersi.

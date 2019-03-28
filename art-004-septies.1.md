@@ -1,0 +1,11 @@
+## Art. 4-septies.1. · (Individuazione delle autorita' nazionali competenti ai sensi del regolamento (UE) 2016/1011 sugli indici usati come parametri di riferimento negli strumenti finanziari e nei contratti finanziari o per misurare la performance di fondi di investimento).
+
+1. Ai sensi dell'articolo 40, paragrafo 1, del regolamento (UE) 2016/1011, la Consob e' l'autorita' competente sugli amministratori di indici di riferimento e sui contributori di dati sottoposti a vigilanza, come definiti dall'articolo 3, paragrafo 1, punto 10), del citato regolamento, stabiliti nel territorio della Repubblica.
+
+2. Fermo restando quanto previsto al comma 1, la Banca d'Italia e' autorita' competente sui contributori di dati sottoposti alla propria vigilanza, ai fini della partecipazione ai collegi prevista dall'articolo 46, paragrafi 2 e 3, del regolamento (UE) 2016/1011, e collabora con l'autorita' competente sugli amministratori di indici di riferimento come previsto dall'articolo 23 del medesimo regolamento. Per assolvere a questi compiti la Consob e la Banca d'Italia stabiliscono, mediante un protocollo d'intesa, le modalita' della collaborazione e del reciproco scambio di informazioni.
+
+3. Ai sensi dell'articolo 40, paragrafo 1, del regolamento (UE) 2016/1011, la Consob, la Banca d'Italia, l'IVASS e la COVIP sono le autorita' competenti, secondo le rispettive attribuzioni di vigilanza, sui soggetti dalle medesime vigilati che fanno uso di un indice di riferimento, secondo quanto disposto dall'articolo 3, paragrafo 1, punto 7), del regolamento citato.
+
+4. Ai sensi dell'articolo 40, paragrafo 2, del regolamento (UE) 2016/1011, la Consob e' l'autorita' competente responsabile del coordinamento, della cooperazione, dello scambio di informazioni con la Commissione dell'Unione europea, l'AESFEM e le autorita' competenti degli altri Stati membri.
+
+5. Ai fini dello svolgimento dei compiti previsti dal regolamento (UE) 2016/1011, la Consob, la Banca d'Italia, l'IVASS e la COVIP esercitano i poteri di vigilanza e di indagine loro rispettivamente attribuiti dalla normativa di settore. La Consob puo' esercitare, altresi', gli ulteriori poteri previsti dall'articolo 187-octies, secondo le modalita' ivi stabilite.
