@@ -1,3 +1,9 @@
 ## Art. 35-undecies. · (Deroghe per i GEFIA italiani).
 
 1. Per le finalita' indicate dall'articolo 6, comma 01, la Banca d'Italia e la Consob, nell'ambito delle rispettive competenze, possono esentare i gestori autorizzati che gestiscono FIA italiani riservati il cui valore totale dei beni gestiti non supera 100 milioni di euro ovvero 500 milioni se gli Oicr gestiti non fanno ricorso alla leva finanziaria e non consentono agli investitori di esercitare il diritto di rimborso per 5 anni dopo l'investimento iniziale, dall'applicazione delle disposizioni attuative dell'articolo 6, commi 1, 2 e 2-bis.
+
+1-bis. Le SiS non applicano le disposizioni attuative dell'articolo 6, commi 1, 2 e 2-bis). Il sistema di governo e controllo e' adeguato per assicurare la sana e prudente gestione delle SiS e l'osservanza delle disposizioni loro applicabili. Le SiS stipulano un'assicurazione sulla responsabilita' civile professionale adeguata ai rischi derivanti dall'attivita' svolta. Le SiS applicano le disposizioni dettate dalla Consob in materia di commercializzazione di OICR.
+
+1-ter. In deroga all'articolo 35-bis, comma 1, lettera e), i titolari di partecipazioni indicati all'articolo 15, comma 1, rispettano i soli requisiti di onorabilita' previsti dall'articolo 14. In deroga all'articolo 35-bis, comma 5, la denominazione sociale della SiS contiene l'indicazione di societa' di investimento semplice per azioni a capitale fisso.
+
+1-quater. I soggetti che controllano una SiS, i soggetti da questi direttamente o indirettamente controllati o controllanti, ovvero sottoposti a comune controllo anche in virtu' di patti parasociali o vincoli contrattuali ai sensi dell'articolo 2359 del codice civile, nonche' i soggetti che svolgono funzioni di amministrazione, direzione e controllo presso una o piu' SiS possono procedere alla costituzione di una o piu' SiS, nel rispetto del limite complessivo di euro 25 milioni.

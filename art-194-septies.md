@@ -12,4 +12,6 @@ d) delle norme richiamate dall'articolo 24, paragrafo 1, del regolamento (UE) n.
 
 e) delle norme del regolamento (UE) n. 600/2014 richiamate dall'articolo 70, paragrafo 3, lettera b), della direttiva 2014/65/UE e delle relative disposizioni attuative e delle misure adottate dalla Consob ai sensi dell'articolo 42 del medesimo regolamento.
 
-e-bis) delle norme del regolamento (UE) n. 648/2012 e del regolamento (UE) 2015/2365 richiamate dall'articolo 193-quater, commi 1, 1-bis e 1-ter;
+e-ter) delle norme del regolamento (UE) n. 648/2012 e del regolamento (UE) 2015/2365 richiamate dall'articolo 193-quater, commi 1, 1-bis e 1-ter;
+
+e-quater) delle norme del regolamento (UE) 2016/1011 richiamate dall'articolo 190-bis.1, commi 1 e 3.
