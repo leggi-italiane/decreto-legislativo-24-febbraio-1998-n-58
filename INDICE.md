@@ -192,7 +192,7 @@
 - [art. 66-quater](art-066-quater.md)
 - [Art. 66-quinquies. · (Negoziazione di strumenti finanziari emessi dal gestore del mercato regolamentato).](art-066-quinquies.md)
 - [Sezione IV · Accesso alle sedi di negoziazione](altro/chp_XXXVI.md)
-- [Art. 67. · (Criteri generali di accesso degli operatori).](art-067.md)
+- [Art. 67. · (Criteri generali di accesso degli operatori)](art-067.md)
 - [Art. 67-bis. · (Ammissione, sospensione ed esclusione degli operatori da un mercato regolamentato).](art-067-bis.md)
 - [Art. 67-ter. · (Negoziazione algoritmica, accesso elettronico diretto, partecipazione a controparti centrali)](art-067-ter.md)
 - [Sezione V · Limiti di posizione e controlli sulla gestione delle posizioni in strumenti derivati su merci](altro/chp_XXXVII.md)
