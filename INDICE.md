@@ -51,6 +51,7 @@
 - [Art. 19. · Autorizzazione](art-019.md)
 - [Art. 20. · Albo](art-020.md)
 - [Art. 20-bis. · (Revoca dell'autorizzazione).](art-020-bis.md)
+- [art. 20-ter](art-020-ter.md)
 - [CAPO II · SVOLGIMENTO DEI SERVIZI E DELLE ATTIVITA'](altro/chp_V.md)
 - [Art. 21. · Criteri generali](art-021.md)
 - [Art. 22. · Separazione patrimoniale](art-022.md)
