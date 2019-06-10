@@ -2,9 +2,15 @@
 
 1. Possono essere estinte mediante pagamento, nel termine di trenta giorni dalla notificazione della lettera di contestazione, di una somma pari al doppio del minimo della sanzione edittale, quando non sussistano le circostanze previste dal comma 2, le violazioni previste:
 
-a) dall'articolo 190, per la violazione degli articoli 45, comma 1, 46, comma 1, 65, e delle relative disposizioni attuative ...;
+a) dall'articolo 190, per la violazione degli articoli 45, comma 1, 46, comma 1, 65, e delle relative disposizioni attuative;
 
 a-bis) dall'articolo 190.1, per la violazione degli articoli 83-novies, comma 1, lettere c), d), e) ed f), 83-duodecies, e delle relative disposizioni attuative;
+
+a-bis.1) dall'articolo 190.1-bis, per la violazione degli articoli 83-novies, comma 1, lettere g) e g-bis), 83-novies.1, e delle relative disposizioni attuative;
+
+a-ter) dall'articolo 190.3, per la violazione degli articoli 64-ter, commi 2, 3 e 4, e 79-ter.1, e delle relative disposizioni attuative;
+
+a-quater) dall'articolo 190.4, per la violazione dell'articolo 3, paragrafo 1; dell'articolo 6, paragrafo 1; dell'articolo 8, paragrafo 1; dell'articolo 10, paragrafo 1; dell'articolo 12, paragrafo 1; dell'articolo 15, paragrafo 1, primo comma, paragrafo 2 e paragrafo 4, seconda frase; dell'articolo 18, paragrafo 6, primo comma; dell'articolo 20, paragrafi 1 e 2, prima frase; dell'articolo 21, paragrafi 1, 2 e 3; dell'articolo 26, paragrafo 1, primo comma, paragrafi da 2 a 5 e 6, primo comma, e paragrafo 7, commi dal primo al terzo, del regolamento (UE) n. 600/2014, e delle relative disposizioni attuative;
 
 b) dall'articolo 191, commi 2 e 4, per la violazione degli articoli 96 e 101, commi 1, 2 e 3 e delle relative disposizioni attuative;
 

@@ -9,3 +9,5 @@ b) entro il termine di pubblicazione dell'avviso di convocazione, i moduli utili
 c) entro il termine di pubblicazione dell'avviso di convocazione, informazioni sull'ammontare del capitale sociale con l'indicazione del numero e delle categorie di azioni in cui e' suddiviso.
 
 2. Un rendiconto sintetico delle votazioni contenente il numero di azioni rappresentate in assemblea e delle azioni per le quali e' stato espresso il voto, la percentuale di capitale che tali azioni rappresentano, nonche' il numero di voti favorevoli e contrari alla delibera e il numero di astensioni, e' reso disponibile sul sito Internet della societa' entro cinque giorni dalla data dell'assemblea. Il verbale dell'assemblea di cui all'articolo 2375 del codice civile e' comunque reso disponibile sul sito Internet entro trenta giorni dalla data dell'assemblea.
+
+2-bis. La societa' trasmette ai depositari centrali, con le modalita' indicate nel regolamento adottato ai sensi dell'articolo 82, comma 4-bis, le informazioni previste dal comma 1 e le altre informazioni individuate con le disposizioni adottate ai sensi dell'articolo 92, comma 3.

@@ -1,1 +1,1 @@
-## Sezione III · Sollecitazione di deleghe
+## Sezione II-ter · Deleghe di voto

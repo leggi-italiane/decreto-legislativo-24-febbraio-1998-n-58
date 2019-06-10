@@ -10,8 +10,12 @@ c) delle norme richiamate dall'articolo 63, paragrafo 1, del regolamento (UE) n.
 
 c-bis) delle norme del regolamento (UE) n. 600/2014 richiamate dall'articolo 70, paragrafo 3, lettera b), della direttiva 2014/65/UE e delle relative disposizioni attuative.
 
+c-ter) dell'articolo 59, paragrafi 2, 3 e 5, del regolamento (UE) n. 1031/2010 e delle relative disposizioni di attuazione, richiamate dall'articolo 190, comma 2-quater;
+
 c-quater) delle norme del regolamento (UE) n. 648/2012 e del regolamento (UE) 2015/2365 richiamate dall'articolo 193-quater, commi 1, 1-bis e 1-ter;
 
 c-quinquies) delle norme del regolamento (UE) 2016/1011 richiamate dall'articolo 190-bis.1, commi 1 e 3.
+
+c-sexies) delle norme previste dagli articoli 124-quinquies, 124-sexies, 124-septies, 124-octies e delle relative disposizioni attuative.
 
 2. Per l'inosservanza dell'ordine entro il termine stabilito si applica la sanzione amministrativa pecuniaria prevista per la violazione originariamente contestata aumentata fino ad un terzo.

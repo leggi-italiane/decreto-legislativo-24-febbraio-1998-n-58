@@ -12,7 +12,7 @@ d) segnala all'emittente i dati identificativi dei soggetti che hanno richiesto 
 
 e) segnala altresi' all'emittente, a richiesta dell'interessato ovvero quando previsto dalle disposizioni vigenti i dati identificativi degli aventi diritti sugli strumenti finanziari ai fini degli adempimenti a carico dell'emittente;
 
-f) nei casi in cui siano diversi dai soggetti richiedenti le certificazioni o a cui favore siano state effettuate le comunicazioni ..., segnala all'emittente i dati identificativi degli aventi diritti sugli strumenti finanziari ai fini degli adempimenti a carico dell'emittente;
+f) nei casi in cui siano diversi dai soggetti richiedenti le certificazioni o a cui favore siano state effettuate le comunicazioni, segnala all'emittente i dati identificativi degli aventi diritti sugli strumenti finanziari ai fini degli adempimenti a carico dell'emittente;
 
 g) nei casi in cui effettua le comunicazioni di cui alle lettere b) e c) e le segnalazioni di cui alle lettere d), e) ed f), segnala all'emittente i vincoli sugli strumenti finanziari iscritti ai sensi dell'articolo 83-octies.
 
