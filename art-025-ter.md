@@ -8,6 +8,10 @@
 
 2-ter. La Consob e l'IVASS si accordano sulle modalita' di esercizio dei poteri di vigilanza, secondo le rispettive competenze, in modo da ridurre gli oneri a carico dei soggetti vigilati.
 
+2-quater. L'Organismo di vigilanza e tenuta dell'albo unico dei consulenti finanziari esercita i poteri di cui all'articolo 31, comma 4, nei confronti dei consulenti finanziari abilitati all'offerta fuori sede, iscritti nella sezione e) del registro unico degli intermediari assicurativi previsto dall'articolo 109 del decreto legislativo 7 settembre 2005, n. 209, che distribuiscono prodotti di investimento assicurativi per conto dei soggetti abilitati alla distribuzione assicurativa.
+
+2-quinquies. L'IVASS, l'Organismo per la registrazione degli intermediari di cui all'articolo 108-bis del decreto legislativo 7 settembre 2005, n. 209 e l'Organismo di vigilanza e tenuta dell'albo unico dei consulenti finanziari collaborano tra loro, anche mediante scambio di informazioni, al fine di agevolare lo svolgimento delle rispettive funzioni.
+
 3. COMMA ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68.
 
 4. COMMA ABROGATO DAL D.LGS. 21 MAGGIO 2018, N. 68.

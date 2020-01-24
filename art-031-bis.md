@@ -1,4 +1,4 @@
-## Art. 31-bis. · (Vigilanza della Consob sull'Organismoi).
+## Art. 31-bis. · Vigilanza della Consob sull'Organismo
 
 1. La Consob vigila sull'Organismo secondo modalita', dalla stessa stabilite, improntate a criteri di proporzionalita' ed economicita' dell'azione di controllo e con la finalita' di verificare l'adeguatezza delle procedure interne adottate dall'Organismo per lo svolgimento dei compiti a questo affidati.
 
@@ -6,7 +6,7 @@
 
 3. L'Organismo informa tempestivamente la Consob degli atti e degli eventi di maggior rilievo relativi all'esercizio delle proprie funzioni e trasmette, entro il 31 gennaio di ogni anno, una relazione dettagliata sull'attivita' svolta nell'anno precedente e sul piano delle attivita' predisposto per l'anno in corso.
 
-4. La Consob e l'Organismo collaborano tra loro, anche mediante scambio di informazioni, al fine di agevolare lo svolgimento delle rispettive funzioni.
+4. La Consob , le altre autorita' di cui all'articolo 4, comma 1 e l'Organismo collaborano tra loro, anche mediante scambio di informazioni, al fine di agevolare lo svolgimento delle rispettive funzioni.
 
 5. Tutte le notizie, le informazioni e i dati in possesso dell'Organismo in ragione della sua attivita' di vigilanza sono coperti dal segreto d'ufficio. Sono fatti salvi i casi previsti dalla legge per le indagini relative a violazioni sanzionate penalmente.
 

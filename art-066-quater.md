@@ -1,8 +1,8 @@
-## Art. 66-quater. · (Provvedimenti di sospensione ed esclusione di strumenti finanziari dalle negoziazioni su iniziativa della Consob).
+## Art. 66-quater. · (Provvedimenti di sospensione ed esclusione di strumenti finanziari dalle negoziazioni su iniziativa della Consob)
 
-1. La Consob puo' sospendere o escludere uno strumento finanziario dalle negoziazioni o richiedere che vi provveda il gestore di una sede di negoziazione. A tal fine la Consob puo' chiedere al gestore medesimo tutte le informazioni che ritenga utili.
+1. La Consob puo' sospendere o escludere uno strumento finanziario dalle negoziazioni o richiedere che vi provveda il gestore di una sede di negoziazione. A tal fine la Consob puo' chiedere al gestore medesimo tutte le informazioni che ritenga utili. Per le sedi di negoziazione all'ingrosso di titoli di Stato, i poteri di cui al presente comma sono esercitati dalla Banca d'Italia, che ne da' tempestiva comunicazione alla Consob, ai fini dell'esercizio da parte della Consob delle funzioni di punto di contatto ai sensi dell'articolo 4 del presente decreto.
 
-Per le sedi di negoziazione all'ingrosso di titoli di Stato, i poteri di cui al presente comma sono esercitati dalla Banca d'Italia, che ne da' tempestiva comunicazione alla Consob, ai fini delle comunicazioni previste dal comma 3.
+1-bis. La Consob puo' esercitare i poteri di cui al comma 1 anche nei confronti degli internalizzatori sistematici.
 
 2. Nel caso in cui un gestore di una sede di negoziazione sospenda o escluda, ai sensi dell'articolo 66-ter, commi 1 e 2, uno strumento finanziario dalle negoziazioni, la Consob prescrive che le altre sedi di negoziazione e gli internalizzatori sistematici che negoziano lo stesso strumento finanziario o gli strumenti finanziari derivati di cui all'Allegato I, Sezione C, punti da 4 a 10, relativi o riferiti a detto strumento finanziario, sospendano o escludano anch'essi tale strumento finanziario o tali strumenti derivati dalla negoziazione, se la sospensione o l'esclusione e' dovuta a presunti abusi di mercato, a un'offerta pubblica di acquisto o alla mancata divulgazione di informazioni privilegiate riguardanti l'emittente o lo strumento finanziario in violazione degli articoli 7 e 17 del regolamento (UE) n. 596/2014, tranne qualora tale sospensione o esclusione possa causare un danno rilevante agli interessi dell'investitore o all'ordinato funzionamento del mercato.
 
@@ -12,4 +12,4 @@ Per le sedi di negoziazione all'ingrosso di titoli di Stato, i poteri di cui al 
 
 5. I commi 2, 3 e 4 si applicano anche in caso di revoca della sospensione dalla negoziazione di uno strumento finanziario o degli strumenti finanziari derivati di cui all'Allegato I, Sezione C, punti da 4 a 10, relativi o riferiti a detto strumento finanziario.
 
-6. La procedura di notifica di cui al presente articolo si applica anche nel caso in cui la decisione di sospendere o escludere dalla negoziazione lo strumento finanziario o gli strumenti finanziari derivati di cui all'Allegato I, Sezione C, punti da 4 a 10 relativi o riferiti a detto strumento finanziario sia adottata dalla Consob ai sensi del comma 1.
+6. COMMA ABROGATO DAL D.LGS. 25 NOVEMBRE 2019, N. 165.

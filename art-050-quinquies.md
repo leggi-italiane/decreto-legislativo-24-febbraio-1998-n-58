@@ -16,7 +16,7 @@ d) possesso da parte di coloro che detengono il controllo e dei soggetti che svo
 
 e) possesso da parte dei soggetti che svolgono funzioni di amministrazione, direzione e controllo, di requisiti di professionalita' stabiliti dalla Consob.
 
-e-bis) adesione a un sistema di indennizzo a tutela degli investitori o stipula di un'assicurazione di responsabilita' professionale che garantisca una protezione equivalente alla clientela, secondo i criteri stabiliti dalla Consob con regolamento.
+e-bis) stipula di un'assicurazione di responsabilita' professionale che garantisca un'adeguata protezione alla clientela, secondo i criteri stabiliti dalla Consob con regolamento.
 
 4. I soggetti iscritti nel registro di cui al comma 2 non possono detenere somme di denaro o strumenti finanziari di pertinenza di terzi.
 

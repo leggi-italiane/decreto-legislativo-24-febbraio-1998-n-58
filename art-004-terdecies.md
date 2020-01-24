@@ -2,7 +2,7 @@
 
 1. Le disposizioni contenute nella parte II non si applicano:
 
-a) alle imprese di assicurazione ne' alle imprese che svolgono le attivita' di riassicurazione e di retrocessione di cui al decreto legislativo 7 settembre 2005, n. 209 ...;
+a) alle imprese di assicurazione ne' alle imprese che svolgono le attivita' di riassicurazione e di retrocessione di cui al decreto legislativo 7 settembre 2005, n. 209;
 
 b) ai soggetti che prestano servizi di investimento esclusivamente nei confronti di soggetti controllanti, controllati o sottoposti a comune controllo;
 
@@ -42,9 +42,9 @@ purche':
 
 2) tali soggetti non applichino una tecnica di negoziazione algoritmica ad alta frequenza; e
 
-3) detti soggetti comunichino formalmente, entro il 31 dicembre di ogni anno alla Consob, se si servono di tale esenzione e, su richiesta della Consob, su quale base ritengono che la loro attivita' ai sensi dei punti i) e ii) sia accessoria all'attivita' principale.
+3) detti soggetti comunichino formalmente, con cadenza annuale alla Consob, se si servono di tale esenzione e, su richiesta della Consob, su quale base ritengono che la loro attivita' ai sensi dei punti i) e ii) sia accessoria all'attivita' principale.
 
-La data di avvenuta perdita dei requisiti previsti per l'esenzione di cui alla presente lettera deve essere comunicata senza indugio alla Consob dai soggetti interessati che possono continuare ad esercitare l'attivita' di negoziazione per conto proprio di strumenti derivati su merci o di quote di emissione o di derivati dalle stesse purche', entro sei mesi dalla suddetta data, presentino domanda di autorizzazione secondo le norme previste dal presente decreto;
+L'avvenuta perdita dei requisiti previsti per l'esenzione di cui alla presente lettera deve essere comunicata senza indugio alla Consob dai soggetti interessati che possono continuare ad esercitare le attivita' indicate sub i) e ii) purche', entro sei mesi dalla suddetta comunicazione, presentino domanda di autorizzazione secondo le norme previste dal presente decreto;
 
 m) ai soggetti che forniscono consulenza in materia di investimenti nell'esercizio di un'altra attivita' professionale non contemplata dalla direttiva 2014/65/UE, purche' tale consulenza non sia specificamente remunerata;
 
