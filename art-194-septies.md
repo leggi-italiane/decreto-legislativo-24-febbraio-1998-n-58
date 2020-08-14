@@ -8,7 +8,7 @@ b) delle disposizioni generali o particolari emanate dalla Consob ai sensi dell'
 
 c) delle norme richiamate dall'articolo 63, paragrafo 1, del regolamento (UE) n. 909/2014 e delle relative disposizioni attuative;
 
-d) delle norme richiamate dall'articolo 24, paragrafo 1, del regolamento (UE) n. 1286/2014, ... nonche' per la mancata osservanza delle misure adottate ai sensi dell'articolo 4-sexies, comma 5, e dell'articolo 4-septies, comma 1;
+d) delle norme richiamate dall'articolo 24, paragrafo 1, del regolamento (UE) n. 1286/2014, nonche' per la mancata osservanza delle misure adottate ai sensi dell'articolo 4-sexies, comma 5, e dell'articolo 4-septies, comma 1;
 
 e) delle norme del regolamento (UE) n. 600/2014 richiamate dall'articolo 70, paragrafo 3, lettera b), della direttiva 2014/65/UE e delle relative disposizioni attuative e delle misure adottate dalla Consob ai sensi dell'articolo 42 del medesimo regolamento.
 

@@ -1,6 +1,6 @@
 ## Art. 4-septies. · Poteri d'intervento relativi alla violazione delle disposizioni previste dal regolamento (UE) n. 1286/2014).
 
-1. Fermi restando le attribuzioni e i poteri di cui agli articoli 15, paragrafo 2, 17 e 18, paragrafo 3, del regolamento (UE) n. 1286/2014, in caso di violazione delle disposizioni previste dall'articolo 5, paragrafo 1, dagli articoli 6 e 7, dall'articolo 8, paragrafi da 1 a 3, dall'articolo 9 e dall'articolo 10, paragrafo 1, del regolamento (UE) n. 1286/2014, ... la Consob puo', tenuto conto, in quanto compatibili, dei criteri stabiliti dall'articolo 194-bis:
+1. Fermi restando le attribuzioni e i poteri di cui agli articoli 15, paragrafo 2, 17 e 18, paragrafo 3, del regolamento (UE) n. 1286/2014, in caso di violazione delle disposizioni previste dall'articolo 5, paragrafo 1, dagli articoli 6 e 7, dall'articolo 8, paragrafi da 1 a 3, dall'articolo 9 e dall'articolo 10, paragrafo 1, del regolamento (UE) n. 1286/2014, la Consob puo', tenuto conto, in quanto compatibili, dei criteri stabiliti dall'articolo 194-bis:
 
 a) sospendere, per un periodo non superiore a 60 giorni per ciascuna volta, la commercializzazione di un PRIIP;
 

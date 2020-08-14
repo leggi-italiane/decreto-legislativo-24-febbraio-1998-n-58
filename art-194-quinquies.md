@@ -4,9 +4,9 @@
 
 a) dall'articolo 190, per la violazione degli articoli 45, comma 1, 46, comma 1, 65, e delle relative disposizioni attuative;
 
-a-bis) dall'articolo 190.1, per la violazione degli articoli 83-novies, comma 1, lettere c), d), e) ed f), 83-duodecies, e delle relative disposizioni attuative;
+a-bis) dall'articolo 190.1, per la violazione degli articoli 83-quater, comma 3, 83-novies, comma 1, 83-novies.1, comma 1,, 83-duodecies, e delle relative disposizioni attuative;
 
-a-bis.1) dall'articolo 190.1-bis, per la violazione degli articoli 83-novies, comma 1, lettere g) e g-bis), 83-novies.1, e delle relative disposizioni attuative;
+a-bis.1) LETTERA ABROGATA DAL D.LGS. 14 LUGLIO 2020, N. 84;
 
 a-ter) dall'articolo 190.3, per la violazione degli articoli 64-ter, commi 2, 3 e 4, e 79-ter.1, e delle relative disposizioni attuative;
 

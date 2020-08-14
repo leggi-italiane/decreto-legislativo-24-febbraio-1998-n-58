@@ -4,7 +4,7 @@
 
 2. Ai fini di cui al comma 1, la Consob e' l'autorita' competente:
 
-a) ad assicurare l'osservanza degli obblighi imposti dal regolamento (UE) n. 1286/2014 agli ideatori di un PRIIP e alle persone che forniscono consulenza sui PRIIP o vendono i PRIIP, fatto salvo quanto disposto al comma 3, lettera a) ...;
+a) ad assicurare l'osservanza degli obblighi imposti dal regolamento (UE) n. 1286/2014 agli ideatori di un PRIIP e alle persone che forniscono consulenza sui PRIIP o vendono i PRIIP, fatto salvo quanto disposto al comma 3, lettera a);
 
 b) a esercitare, con riferimento ai prodotti di investimento assicurativo commercializzati, distribuiti o venduti in Italia, oppure a partire dall'Italia, l'attivita' di monitoraggio e i poteri di cui agli articoli 15, paragrafo 2, 17 e 18, paragrafo 3, del regolamento (UE) n. 1286/2014, per quanto riguarda la tutela degli investitori o l'integrita' e l'ordinato funzionamento dei mercati, fatto salvo quanto disposto al comma 3, lettera b), per i soggetti ivi indicati;
 
@@ -14,7 +14,9 @@ c) LETTERA ABROGATA DAL D.LGS. 25 NOVEMBRE 2019, N. 165.
 
 3. Ai fini di cui al comma 1, l'IVASS e' l'autorita' competente:
 
-a) ad assicurare l'osservanza degli obblighi imposti dal regolamento (UE) n. 1286/2014 alle persone che forniscono consulenza sui prodotti d'investimento assicurativo, o vendono tali prodotti, con riguardo alle imprese di assicurazione e agli intermediari assicurativi di cui all'articolo 109, comma 2, lettere a) e b) del decreto legislativo 7 settembre 2005, n. 209, agli altri soggetti di cui questi intermediari assicurativi eventualmente si avvalgono iscritti nella sezione del registro di cui alla lettera e) dell'articolo 109, comma 2, del decreto legislativo n. 209 del 2005, e ai soggetti iscritti nella sezione del registro di cui alla lettera c) dell'articolo 109, comma 2, del decreto legislativo n. 209 del 2005;
+a) ad assicurare l'osservanza degli obblighi imposti dal regolamento (UE) n. 1286/2014 alle persone che forniscono consulenza sui prodotti d'investimento assicurativo, o vendono tali prodotti, con riguardo alle imprese di assicurazione e agli intermediari assicurativi di cui all'articolo 109, comma 2, lettere a) e
+
+b) del decreto legislativo 7 settembre 2005, n. 209, agli altri soggetti di cui questi intermediari assicurativi eventualmente si avvalgono iscritti nella sezione del registro di cui alla lettera e) dell'articolo 109, comma 2, del decreto legislativo n. 209 del 2005, e ai soggetti iscritti nella sezione del registro di cui alla lettera c) dell'articolo 109, comma 2, del decreto legislativo n. 209 del 2005;
 
 b) a esercitare, con riferimento ai prodotti di investimento assicurativo commercializzati, distribuiti o venduti in Italia, oppure a partire dall'Italia, l'attivita' di monitoraggio e i poteri di cui agli articoli 15, paragrafo 2, 17 e 18, paragrafo 3, del regolamento (UE) n. 1286/2014 nel caso di prodotti distribuiti dalle imprese di assicurazione e dagli intermediari assicurativi di cui all'articolo 109, comma 2, lettere a) e b), del decreto legislativo 7 settembre 2005, n. 209, dagli altri soggetti di cui questi intermediari assicurativi eventualmente si avvalgono iscritti nella sezione del registro di cui alla lettera e) dell'articolo 109, comma 2, del decreto legislativo 7 settembre 2005, n. 209, e dai soggetti iscritti nella sezione del registro di cui alla lettera c) dell'articolo 109, comma 2, del decreto legislativo 7 settembre 2005, n. 209;
 

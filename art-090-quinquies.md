@@ -10,4 +10,4 @@ b) il riconoscimento da parte della Consob che le condizioni tecniche di regolam
 
 3. I gestori dei mercati comunicano alla Consob le designazioni effettuate dai partecipanti al mercato ai sensi del comma 2. Tali comunicazioni sono effettuate alla Banca d'Italia nel caso dei mercati all'ingrosso dei titoli di Stato.
 
-4. Il riconoscimento di cui al comma 2, lettera b), e' effettuato sentita la Banca d'Italia, nei casi di gestori di mercati regolamentati all'ingrosso di titoli obbligazionari privati e pubblici, diversi da titoli di Stato, nonche' di gestori di mercati regolamentati di strumenti previsti dall'articolo 1, comma 2, lettera d), e di strumenti finanziari derivati su titoli pubblici, su tassi di interesse e su valute.
+4. Il riconoscimento di cui al comma 2, lettera b), e' effettuato sentita la Banca d'Italia, nei casi di gestori di mercati regolamentati all'ingrosso di titoli obbligazionari privati e pubblici, diversi da titoli di Stato, nonche' di gestori di mercati regolamentati di strumenti del mercato monetario e di strumenti finanziari derivati su titoli pubblici, su tassi di interesse e su valute.
