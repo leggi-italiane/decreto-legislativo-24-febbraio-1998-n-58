@@ -1,25 +1,19 @@
 ## Art. 93-bis. · Definizioni
 
-1. Nel presente Capo si intendono per:
+1. Nel presente Capo e nel Capo I del Titolo III si intendono per:
 
-a) "strumenti finanziari comunitari": i valuti mobiliari e le quote di Oicr chiusi;
+a) "regolamento prospetto": regolamento (UE) 2017/1129 del Parlamento europeo e del Consiglio, del 14 giugno 2017;
 
-b) "titoli di capitale": le azioni e altri strumenti negoziabili equivalenti ad azioni di societa' nonche' qualsiasi altro tipo di strumento finanziario comunitario negoziabile che attribuisca il diritto di acquisire i summenzionati strumenti mediante conversione o esercizio di diritti che essi conferiscono, purche' gli strumenti di quest'ultimo tipo siano emessi dall'emittente delle azioni sottostanti o da un'entita' appartenente al gruppo di detto emittente;
+b) "disposizioni attuative": gli atti delegati adottati dalla Commissione europea ai sensi dell'articolo 44 del regolamento prospetto e le relative norme tecniche di regolamentazione e di attuazione adottate dalla Commissione europea ai sensi degli articoli 10 e 15 del regolamento (UE) n. 1095/2010 del Parlamento europeo e del Consiglio, del 24 novembre 2010;
 
-c) "strumenti diversi dai titoli di capitale": tutti gli strumenti finanziari comunitari che non sono titoli di capitale;
+c) "titoli": i valori mobiliari individuati dall'articolo 2, paragrafo 1, lettera a), del regolamento prospetto, ivi incluse le quote o azioni di Oicr chiusi;
 
-d) LETTERA ABROGATA DAL D.LGS. 4 MARZO 2014, N. 44;
+d) "responsabile del collocamento": il soggetto che organizza e costituisce il consorzio di collocamento, il coordinatore del collocamento o il collocatore unico;
 
-e) "responsabile del collocamento": il soggetto che organizza e costituisce il consorzio di collocamento, il coordinatore del collocamento o il collocatore unico;
+e) "Stato membro d'origine":
 
-f) "Stato membro d'origine":
+1) in relazione all'offerta di titoli, lo Stato membro d'origine di cui all'articolo 2, paragrafo 1, lettera m), del regolamento prospetto;
 
-1) per tutti gli emittenti comunitari di strumenti finanziari comunitari che non sono menzionati nel successivo punto 2), lo Stato membro della UE in cui l'emittente ha la sua sede sociale;
+2) in relazione all'offerta di quote o azioni di Oicr armonizzati, lo Stato membro della UE in cui l'Oicr e' stato costituito;
 
-2) per l'emissione di strumenti finanziari comunitari diversi dai titoli di capitale il cui valore nominale unitario e' di almeno 1.000 euro e per l'emissione di strumenti finanziari comunitari diversi dai titoli di capitale che conferiscono il diritto di acquisire titoli negoziabili o di ricevere un importo in contanti mediante conversione o esercizio dei diritti che essi conferiscono, purche' l'emittente degli strumenti finanziari comunitari diversi dai titoli di capitale non sia l'emittente degli strumenti finanziari comunitari sottostanti o un'entita' appartenente al gruppo di quest'ultimo emittente, lo Stato membro della UE in cui l'emittente ha la sua sede sociale, o nel quale gli strumenti finanziari comunitari sono stati o sono destinati ad essere ammessi alla negoziazione in un mercato regolamentato o nel quale gli strumenti finanziari comunitari sono offerti al pubblico, a scelta dell'emittente, dell'offerente o della persona che chiede l'ammissione, secondo il caso. Lo stesso regime e' applicabile a strumenti finanziari comunitari diversi dai titoli di capitale in una valuta diversa dall'euro, a condizione che il valore di una tale denominazione minima sia pressoche' equivalente a 1.000 euro;
-
-3) per tutti gli emittenti di strumenti finanziari comunitari che non sono menzionati nel punto 2) aventi sede in un paese terzo, lo Stato membro della UE nel quale gli strumenti finanziari comunitari sono destinati ad essere offerti al pubblico per la prima volta dopo la data di entrata in vigore della direttiva 2013/50/UE o nel quale e' stata presentata la prima domanda di ammissione alla negoziazione in un mercato regolamentato a scelta dell'emittente, dell'offerente o della persona che chiede l'ammissione, secondo il caso, salvo scelta successiva da parte degli emittenti aventi sede in un paese terzo, nelle seguenti circostanze: 3.1 qualora lo Stato membro d'origine non fosse stato determinato da una loro scelta, o 3.2 ai sensi dell'articolo 2, paragrafo 1, lettera i), punto iii), della direttiva 2004/109/CE
-
-3-bis) in relazione all'offerta di quote o azioni di OICR armonizzati, lo Stato membro della UE in cui l'OICR e' stato costituito.
-
-g) "Stato membro ospitante": lo Stato membro della UE in cui viene effettuata un'offerta al pubblico o viene richiesta l'ammissione alla negoziazione di strumenti finanziari comunitari, qualora sia diverso dallo Stato membro d'origine.
+f) "Stato membro ospitante": lo Stato membro della UE in cui viene effettuata l'offerta o viene chiesta l'ammissione alla negoziazione in un mercato regolamentato, qualora sia diverso dallo Stato membro d'origine.

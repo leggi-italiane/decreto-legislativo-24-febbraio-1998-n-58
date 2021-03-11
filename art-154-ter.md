@@ -8,9 +8,9 @@ Nelle ipotesi previste dall'articolo 2409-terdecies, secondo comma, del codice c
 
 1-bis. Tra la pubblicazione di cui al comma 1 e la data dell'assemblea convocata ai sensi degli articoli 2364, secondo comma, e 2364-bis, secondo comma, del codice civile, intercorrono non meno di ventuno giorni.
 
-1-ter. In deroga all'articolo 2429, primo comma, del codice civile il progetto di bilancio di esercizio e' comunicato dagli amministratori al collegio sindacale , al revisore legale o alla societa' di revisione legale, con la relazione sulla gestione, almeno quindici giorni prima della pubblicazione di cui al comma 1.
+1-ter. In deroga all'articolo 2429, primo comma, del codice civile il progetto di bilancio di esercizio e' comunicato dagli amministratori al collegio sindacale, al revisore legale o alla societa' di revisione legale, con la relazione sulla gestione, almeno quindici giorni prima della pubblicazione di cui al comma 1.
 
-2. Gli emittenti quotati aventi l'Italia come Stato membro d'origine pubblicano , quanto prima possibile e comunque entro tre mesi dalla chiusura del primo semestre dell'esercizio, una relazione finanziaria semestrale comprendente il bilancio semestrale abbreviato, la relazione intermedia sulla gestione e l'attestazione prevista dall'articolo 154-bis, comma 5. La relazione sul bilancio semestrale abbreviato del revisore legale o della societa' di revisione legale, ove redatta, e' pubblicata integralmente entro il medesimo termine.
+2. Gli emittenti quotati aventi l'Italia come Stato membro d'origine pubblicano, quanto prima possibile e comunque entro tre mesi dalla chiusura del primo semestre dell'esercizio, una relazione finanziaria semestrale comprendente il bilancio semestrale abbreviato, la relazione intermedia sulla gestione e l'attestazione prevista dall'articolo 154-bis, comma 5. La relazione sul bilancio semestrale abbreviato del revisore legale o della societa' di revisione legale, ove redatta, e' pubblicata integralmente entro il medesimo termine.
 
 3. Il bilancio semestrale abbreviato di cui al comma 2, e' redatto in conformita' ai principi contabili internazionali applicabili riconosciuti nella Comunita' europea ai sensi del regolamento (CE) n. 1606/2002. Tale bilancio e' redatto in forma consolidata se l'emittente quotato avente l'Italia come Stato membro d'origine e' obbligato a redigere il bilancio consolidato.
 
@@ -32,7 +32,7 @@ c) le informazioni finanziarie periodiche aggiuntive richieste non favoriscono u
 
 6. La Consob, in conformita' alla disciplina europea, stabilisce con regolamento:
 
-a) i termini e le modalita' di pubblicazione dei documenti di cui ai commi 1 e 2 e delle eventuali informazioni aggiuntive di cui al comma 5;
+a) i termini e le modalita' di pubblicazione dei documenti di cui ai commi 1 e 2 e delle eventuali informazioni aggiuntive di cui al comma 5 , nonche' del documento di registrazione universale ai sensi dell'articolo 9, paragrafo 12, del regolamento prospetto;
 
 b) i casi di esenzione dall'obbligo di pubblicazione delle relazioni finanziarie;
 

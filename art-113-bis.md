@@ -1,6 +1,6 @@
 ## Art. 113-bis. · Ammissione alle negoziazioni di quote o azioni di OICR aperti
 
-1. Prima della data stabilita per l'inizio delle negoziazioni delle quote o azioni di OICR aperti in un mercato regolamentato l'emittente pubblica un prospetto contenente le informazioni indicate nell'articolo 98-ter, comma 2.
+1. Prima della data stabilita per l'inizio delle negoziazioni delle quote o azioni di OICR aperti in un mercato regolamentato l'emittente pubblica un prospetto contenente le informazioni indicate nell'articolo 98-ter ....
 
 2. La Consob:
 

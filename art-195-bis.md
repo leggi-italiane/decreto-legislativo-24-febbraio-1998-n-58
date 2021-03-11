@@ -4,7 +4,7 @@
 
 2. Nel provvedimento di applicazione della sanzione, la Banca d'Italia o la Consob dispongono la pubblicazione in forma anonima del provvedimento sanzionatorio quando quella ordinaria:
 
-a) abbia ad oggetto dati personali ai sensi del decreto legislativo 30 giugno 2003, n. 196, la cui pubblicazione appaia sproporzionata rispetto alla violazione sanzionata;
+a) abbia ad oggetto dati personali ai sensi del regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio, del 27 aprile 2016, la cui pubblicazione appaia sproporzionata rispetto alla violazione sanzionata;
 
 b) possa comportare rischi per la stabilita' dei mercati finanziari o pregiudicare lo svolgimento di un'indagine penale in corso;
 
@@ -16,4 +16,4 @@ c) possa causare un danno sproporzionato ai soggetti coinvolti, purche' tale dan
 
 a) che la stabilita' dei mercati finanziari non sia messa a rischio;
 
-b) la proporzionalita' della pubblicazione delle decisioni rispetto all'irrogazione della sanzione prevista dall'articolo 194-quater..
+b) la proporzionalita' della pubblicazione delle decisioni rispetto all'irrogazione della sanzione prevista dall'articolo 194-quater.
