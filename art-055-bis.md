@@ -1,10 +1,10 @@
-## Art. 55-bis. · (Ambito di applicazione).
+## Art. 55-bis. · (Ambito di applicazione)
 
 1. Il presente Capo si applica alle Sim aventi sede legale in Italia che prestano uno o piu' dei seguenti servizi o attivita' di investimento:
 
 a) negoziazione per conto proprio;
 
-b) sottoscrizione e/o collocamento con assunzione a fermo o assunzione di garanzia nei confronti dell'emittente;
+b) assunzione a fermo di strumenti finanziari e, in aggiunta o in alternativa, collocamento di strumenti finanziari sulla base di un impegno irrevocabile nei confronti dell'emittente;
 
 c) gestione di sistemi multilaterali di negoziazione.
 
