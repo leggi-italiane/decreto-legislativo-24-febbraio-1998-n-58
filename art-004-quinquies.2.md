@@ -22,7 +22,7 @@ f) adottare le misure specifiche previste dal regolamento (UE) 2017/1131 nell'ar
 
 4. La Consob e' l'autorita' competente a:
 
-a) adempiere agli obblighi informativi verso l'ESMA previsti dagli articoli 4, paragrafo 6, 28, paragrafo 6, e 37, paragrafo 5, del regolamento (UE) 2017/1131;
+a) adempiere agli obblighi informativi verso l'AESFEM previsti dagli articoli 4, paragrafo 6, 28, paragrafo 6, e 37, paragrafo 5, del regolamento (UE) 2017/1131;
 
 b) adottare le misure specifiche previste dal regolamento (UE) 2017/1131 nell'articolo 41, paragrafo 2, lettera a), nei casi previsti dall'articolo 41, paragrafo 1, lettera f), per la violazione dell'articolo 36 del medesimo regolamento. In presenza di tali violazioni, la Consob puo' altresi' proporre alla Banca d'Italia, ai sensi dell'articolo 41, paragrafo 2, lettera b), la revoca dell'autorizzazione rilasciata ai sensi del comma 2.
 

@@ -8,7 +8,7 @@ a-bis) il contenuto della documentazione d'offerta di quote o azioni di FIA ital
 
 a-ter) il regime linguistico del documento contenente le informazioni chiave per gli investitori e del prospetto;
 
-b) le modalita' da osservare per diffondere notizie, svolgere indagini di mercato ovvero raccogliere intenzioni di acquisto o di sottoscrizione;
+b) le modalita' da osservare per diffondere notizie, svolgere indagini di mercato ovvero raccogliere intenzioni di acquisto o di sottoscrizione , fermo restando quanto previsto dall'articolo 42-bis;
 
 c) le modalita' di svolgimento dell'offerta anche al fine di assicurare la parita' di trattamento tra i destinatari.
 

@@ -16,7 +16,7 @@ b) ricevere dalla Sgr e dalla Sicaf che gestiscono l'ELTIF la notifica prevista 
 
 c) ricevere dall'autorita' dello Stato membro di origine del gestore dell'ELTIF la notifica prevista dall'articolo 31, paragrafo 2, del regolamento (UE) n. 2015/760 per la commercializzazione in Italia delle quote o delle azioni dell'ELTIF agli investitori professionali e agli investitori al dettaglio;
 
-d) adempiere agli obblighi informativi verso l'ESMA previsti dall'articolo 3, paragrafo 3, del regolamento (UE) n. 2015/760;
+d) adempiere agli obblighi informativi verso l'AESFEM previsti dall'articolo 3, paragrafo 3, del regolamento (UE) n. 2015/760;
 
 e) ricevere il prospetto, e le relative modifiche, di cui all'articolo 24, paragrafo 1, del regolamento (UE) n. 2015/760 con le modalita' e nei termini stabiliti con proprio regolamento.
 
