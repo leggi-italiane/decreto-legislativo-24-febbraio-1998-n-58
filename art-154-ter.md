@@ -6,6 +6,10 @@ Relazioni finanziarie
 
 Nelle ipotesi previste dall'articolo 2409-terdecies, secondo comma, del codice civile, in luogo del bilancio di esercizio, e' pubblicato, ai sensi del presente comma, il progetto di bilancio di esercizio. La relazione di revisione redatta dal revisore legale o dalla societa' di revisione legale nonche' la relazione indicata nell'articolo 153 sono messe integralmente a disposizione del pubblico entro il medesimo termine.
 
+1.1. Gli amministratori curano l'applicazione delle disposizioni del regolamento delegato (UE) 2019/815 della Commissione, del 17 dicembre 2018, alle relazioni finanziarie annuali che gli emittenti quotati aventi l'Italia come Stato membro d'origine pubblicano conformemente al comma 1.
+
+1.2. Il revisore legale o la societa' di revisione legale, nella relazione di revisione di cui all'articolo 14 del decreto legislativo 27 gennaio 2010, n. 39, esprime altresi' un giudizio sulla conformita' del progetto di bilancio d'esercizio e del bilancio consolidato, compresi nella relazione finanziaria annuale, alle disposizioni del regolamento delegato di cui al comma 1.1 del presente articolo, sulla base di un principio di revisione elaborato, a tale fine, ai sensi dell'articolo 11, comma 2, del citato decreto legislativo n. 39 del 2010.
+
 1-bis. Tra la pubblicazione di cui al comma 1 e la data dell'assemblea convocata ai sensi degli articoli 2364, secondo comma, e 2364-bis, secondo comma, del codice civile, intercorrono non meno di ventuno giorni.
 
 1-ter. In deroga all'articolo 2429, primo comma, del codice civile il progetto di bilancio di esercizio e' comunicato dagli amministratori al collegio sindacale, al revisore legale o alla societa' di revisione legale, con la relazione sulla gestione, almeno quindici giorni prima della pubblicazione di cui al comma 1.
@@ -32,7 +36,7 @@ c) le informazioni finanziarie periodiche aggiuntive richieste non favoriscono u
 
 6. La Consob, in conformita' alla disciplina europea, stabilisce con regolamento:
 
-a) i termini e le modalita' di pubblicazione dei documenti di cui ai commi 1 e 2 e delle eventuali informazioni aggiuntive di cui al comma 5 , nonche' del documento di registrazione universale ai sensi dell'articolo 9, paragrafo 12, del regolamento prospetto;
+a) i termini e le modalita' di pubblicazione dei documenti di cui ai commi 1 e 2 e delle eventuali informazioni aggiuntive di cui al comma 5, nonche' del documento di registrazione universale ai sensi dell'articolo 9, paragrafo 12, del regolamento prospetto;
 
 b) i casi di esenzione dall'obbligo di pubblicazione delle relazioni finanziarie;
 
