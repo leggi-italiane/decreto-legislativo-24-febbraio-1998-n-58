@@ -8,9 +8,9 @@ a-bis) dall'articolo 190.1, per la violazione degli articoli 83-quater, comma 3,
 
 a-bis.1) LETTERA ABROGATA DAL D.LGS. 14 LUGLIO 2020, N. 84;
 
-a-ter) dall'articolo 190.3, per la violazione degli articoli 64-ter, commi 2, 3 e 4, e 79-ter.1, e delle relative disposizioni attuative;
+a-ter) dall'articolo 190.3, per la violazione degli articoli 64-ter, commi 2, 3 e 4, ... e delle relative disposizioni attuative;
 
-a-quater) dall'articolo 190.4, per la violazione dell'articolo 3, paragrafo 1; dell'articolo 6, paragrafo 1; dell'articolo 8, paragrafo 1; dell'articolo 10, paragrafo 1; dell'articolo 12, paragrafo 1; dell'articolo 15, paragrafo 1, primo comma, paragrafo 2 e paragrafo 4, seconda frase; dell'articolo 18, paragrafo 6, primo comma; dell'articolo 20, paragrafi 1 e 2, prima frase; dell'articolo 21, paragrafi 1, 2 e 3; dell'articolo 26, paragrafo 1, primo comma, paragrafi da 2 a 5 e 6, primo comma, e paragrafo 7, commi dal primo al terzo, del regolamento (UE) n. 600/2014, e delle relative disposizioni attuative;
+a-quater) dall'articolo 190.4, per la violazione dell'articolo 3, paragrafo 1; dell'articolo 6, paragrafo 1; dell'articolo 8, paragrafo 1; dell'articolo 10, paragrafo 1; dell'articolo 12, paragrafo 1; dell'articolo 15, paragrafo 1, primo comma, paragrafo 2 e paragrafo 4, seconda frase; dell'articolo 18, paragrafo 6, primo comma; dell'articolo 20, paragrafi 1 e 2, prima frase; dell'articolo 21, paragrafi 1, 2 e 3; dell'articolo 26, paragrafo 1, primo comma, paragrafi da 2 a 5 e 6, primo comma, e paragrafo 7, commi dal primo al terzo, del regolamento (UE) n. 600/2014, e delle relative disposizioni attuative e, in caso di APA o di ARM, degli articoli 27-octies, paragrafi da 1 a 5, e 27-decies, paragrafi da 1 a 4, del medesimo regolamento;
 
 b) dall'articolo 191, comma 5, per la violazione degli articoli 96 e 101, commi 2 e 3, e relative disposizioni attuative e dall'articolo 191-ter, comma 2, per la violazione dell'articolo 101, commi 2 e 3, e relative disposizioni attuative;
 
