@@ -20,6 +20,8 @@ e-quater) delle norme del regolamento (UE) 2016/1011 richiamate dall'articolo 19
 
 e-quinquies) delle norme previste dagli articoli 124-quinquies, 124-sexies, 124-septies, 124-octies e delle relative disposizioni attuative.
 
-e-sexies) delle disposizioni richiamate dall'articolo 191, commi 1, 4 e 5 ;
+e-sexies) delle disposizioni richiamate dall'articolo 191, commi 1, 4 e 5;
 
 e-septies) delle norme del regolamento (UE) 2019/2033 richiamate dall'articolo 194-ter.1 e delle relative disposizioni attuative;
+
+e-octies) delle norme del regolamento (UE) n. 575/2013 richiamate dall'articolo 194-ter e delle relative disposizioni attuative.

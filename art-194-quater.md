@@ -18,10 +18,12 @@ c-quinquies) delle norme del regolamento (UE) 2016/1011 richiamate dall'articolo
 
 c-sexies) delle norme previste dagli articoli 124-quinquies, 124-sexies, 124-septies, 124-octies e delle relative disposizioni attuative.
 
-c-septies) delle disposizioni richiamate dall'articolo 191, commi 1, 4 e 5 ;
+c-septies) delle disposizioni richiamate dall'articolo 191, commi 1, 4 e 5;
 
 c-octies) delle norme del regolamento (UE) 2019/2033 richiamate dall'articolo 194-ter.1 e delle relative disposizioni attuative;
 
 c-novies) delle norme del regolamento (UE) n. 575/2013 richiamate dall'articolo 194-ter e delle relative disposizioni attuative.
+
+c-decies) delle norme del regolamento (UE) 2017/2402 richiamate dall'articolo 190-bis.2, comma 1.
 
 2. Per l'inosservanza dell'ordine entro il termine stabilito si applica la sanzione amministrativa pecuniaria prevista per la violazione originariamente contestata aumentata fino ad un terzo.
