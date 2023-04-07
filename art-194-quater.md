@@ -2,7 +2,7 @@
 
 1. Quando le violazioni sono connotate da scarsa offensivita' o pericolosita', nei confronti delle societa' o degli enti interessati, puo' essere applicata, in alternativa alle sanzioni amministrative pecuniarie, una sanzione consistente nell'ordine di eliminare le infrazioni contestate, anche indicando le misure da adottare e il termine per l'adempimento, nel caso di inosservanza:
 
-a) delle norme previste dagli articoli 4-undecies; 6; 12; 21; 33, comma 4; 35-decies; 67-ter; 68, commi 1 e 2; 68-quater, commi 2 e 3; 98-ter, commi 2 e 3, e delle relative disposizioni attuative;
+a) delle norme previste dagli articoli 4-undecies; 6; 12; 21; 33, comma 4; 35-decies; 67-ter; 68, commi 1 e 2; 68-quater, commi 2 e 3; 98-ter, comma 3; 98-ter.1, commi 3 e 4, e delle relative disposizioni attuative;
 
 b) delle disposizioni generali o particolari emanate dalla Consob ai sensi dell'articolo 98-quater;
 

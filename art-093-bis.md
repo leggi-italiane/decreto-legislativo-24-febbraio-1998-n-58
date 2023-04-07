@@ -19,3 +19,7 @@ e) "Stato membro d'origine":
 2) in relazione all'offerta di quote o azioni di Oicr armonizzati, lo Stato membro della UE in cui l'Oicr e' stato costituito;
 
 f) "Stato membro ospitante": lo Stato membro della UE in cui viene effettuata l'offerta o viene chiesta l'ammissione alla negoziazione in un mercato regolamentato, qualora sia diverso dallo Stato membro d'origine.
+
+f-bis) «KIID»: il documento previsto dall'articolo 78 della direttiva 2009/65/CE recante le informazioni-chiave sulle caratteristiche essenziali dell'OICVM, da fornire agli investitori in modo che essi possano ragionevolmente comprendere la natura e i rischi dell'investimento proposto e assumere, di conseguenza, decisioni di investimento informate, e redatto in conformita' al regolamento (UE) n. 583/2010 e alle relative disposizioni di attuazione dell'Unione europea;
+
+f-ter) «KID»: il documento contenente le informazioni chiave per i prodotti d'investimento al dettaglio e assicurativi preassemblati previsto dall'articolo 5 del regolamento (UE) n. 1286/2014.
