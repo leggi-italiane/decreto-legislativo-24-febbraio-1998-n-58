@@ -1,4 +1,4 @@
-## Art. 4-septies.2. · (Individuazione delle autorita' nazionali competenti ai sensi del regolamento (UE) 2017/2402 che stabilisce un quadro generale per la cartolarizzazione, instaura un quadro specifico per cartolarizzazioni semplici, trasparenti e standardizzate).
+## Art. 4-septies.2. · (Individuazione delle autorita' nazionali competenti ai sensi del regolamento (UE) 2017/2402 che stabilisce un quadro generale per la cartolarizzazione, instaura un quadro specifico per cartolarizzazioni semplici, trasparenti e standardizzate)
 
 1. La Banca d'Italia, la CONSOB, l'IVASS e la COVIP sono le autorita' nazionali competenti ai sensi del regolamento (UE) 2017/2402, secondo le rispettive attribuzioni e conformemente a quanto disposto dal presente articolo.
 
@@ -36,7 +36,7 @@ b) vigilare sull'adempimento degli obblighi stabiliti agli articoli 6, 7, 8 e 9 
 
 5. Ai fini del comma 1, la COVIP e' l'autorita' competente a:
 
-a) vigilare sul rispetto degli obblighi stabiliti all'articolo 5 del regolamento (UE) 2017/240 per gli enti pensionistici aziendali o professionali;
+a) vigilare sul rispetto degli obblighi stabiliti all'articolo 5 del regolamento (UE) 2017/2402 per gli enti pensionistici aziendali o professionali;
 
 b) vigilare sull'adempimento degli obblighi stabiliti agli articoli 6, 7, 8 e 9 del regolamento (UE) 2017/2402 nelle cartolarizzazioni in cui il cedente sia un ente pensionistico aziendale o professionale.
 
@@ -48,7 +48,7 @@ b) vigilare sull'adempimento degli obblighi stabiliti agli articoli 6, 7, 8 e 9 
 
 c) vigilare sulla conformita' da parte di cedenti, promotori e SSPE agli articoli da 18 a 27 del regolamento (UE) 2017/2402;
 
-d) autorizzare il verificatore terzo di cui all'articolo 27, comma 2, del regolamento (UE). 2017/2402 secondo quanto previsto dall'articolo 28 del medesimo regolamento, vigilare sulla conformita' di questo soggetto all'articolo 28 del medesimo regolamento, nonche' revocare la citata autorizzazione.
+d) autorizzare il verificatore terzo di cui all'articolo 27, paragrafo 2, del regolamento (UE). 2017/2402 secondo quanto previsto dall'articolo 28 del medesimo regolamento, vigilare sulla conformita' di questo soggetto all'articolo 28 del medesimo regolamento, nonche' revocare la citata autorizzazione.
 
 7. Nei confronti dei cedenti, dei prestatori originari, dei promotori e delle SSPE, anche quando siano soggetti non vigilati, la Banca d'Italia, la CONSOB, l'IVASS e la COVIP esercitano i poteri di vigilanza e di indagine previsti dall'articolo 30 del regolamento (UE) 2017/2402 e dalla normativa di settore, ivi inclusi quelli previsti dall'art. 6-bis, secondo le rispettive attribuzioni indicate nei commi precedenti. La CONSOB puo' esercitare, altresi', nei confronti di chiunque gli ulteriori poteri previsti dall'articolo 187-octies, secondo le modalita' ivi stabilite e puo' dettare disposizioni inerenti alla procedura di autorizzazione dei verificatori terzi di cui all'articolo 27, paragrafo 2, del regolamento (UE) 2017/2402 e di eventuale revoca. Le predette autorita' adempiono agli obblighi informativi verso l'AESFEM previsti dall'articolo 37, paragrafo 6, del regolamento (UE) 2017/2402 secondo le rispettive attribuzioni.
 

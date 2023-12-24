@@ -482,7 +482,7 @@
 - [art. 190.5](art-190.5.md)
 - [Art. 190-bis.](art-190-bis.md)
 - [Art. 190-bis.1. · (Sanzioni amministrative relative alle violazioni delle disposizioni del regolamento (UE) 2016/1011).](art-190-bis.1.md)
-- [Art. 190-bis.2. · (Sanzioni amministrative relative alle violazioni delle disposizioni del regolamento (UE) 2017/2402).](art-190-bis.2.md)
+- [Art. 190-bis.2. · Sanzioni amministrative relative alle violazioni delle disposizioni del regolamento (UE) 2017/2402).](art-190-bis.2.md)
 - [Art. 190-quater. · (Sanzioni amministrative in tema di servizi di crowdfunding).](art-190-quater.md)
 - [art. 191](art-191.md)
 - [Art. 191-bis. · (Sanzioni accessorie).](art-191-bis.md)
