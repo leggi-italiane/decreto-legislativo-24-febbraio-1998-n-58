@@ -1,4 +1,4 @@
-## Art. 4-septies.1. · (Individuazione delle autorita' nazionali competenti ai sensi del regolamento (UE) 2016/1011 sugli indici usati come parametri di riferimento negli strumenti finanziari e nei contratti finanziari o per misurare la performance di fondi di investimento).
+## Art. 4-septies.1. · Individuazione delle autorita' nazionali competenti ai sensi del regolamento (UE) 2016/1011 sugli indici usati come parametri di riferimento negli strumenti finanziari e nei contratti finanziari o per misurare la performance di fondi di investimento).
 
 1. Ai sensi dell'articolo 40, paragrafo 1, del regolamento (UE) 2016/1011, la Consob e' l'autorita' competente sugli amministratori di indici di riferimento e sui contributori di dati sottoposti a vigilanza, come definiti dall'articolo 3, paragrafo 1, punto 10), del citato regolamento, stabiliti nel territorio della Repubblica.
 
@@ -9,3 +9,5 @@
 4. Ai sensi dell'articolo 40, paragrafo 2, del regolamento (UE) 2016/1011, la Consob e' l'autorita' competente responsabile del coordinamento, della cooperazione, dello scambio di informazioni con la Commissione dell'Unione europea, l'AESFEM e le autorita' competenti degli altri Stati membri.
 
 5. Ai fini dello svolgimento dei compiti previsti dal regolamento (UE) 2016/1011, la Consob, la Banca d'Italia, l'IVASS e la COVIP esercitano i poteri di vigilanza e di indagine loro rispettivamente attribuiti dalla normativa di settore. La Consob puo' esercitare, altresi', gli ulteriori poteri previsti dall'articolo 187-octies, secondo le modalita' ivi stabilite.
+
+5-bis. Ai sensi dell'articolo 23-ter, paragrafo 7, del regolamento (UE) 2016/1011, il Comitato per le politiche macroprudenziali, di seguito anche Comitato, e' l'autorita' competente a valutare se una clausola di riserva di uno specifico tipo di accordo originariamente convenuta non rispecchi piu', oppure rispecchi con differenze significative, il mercato o la realta' economica che l'indice di riferimento in via di cessazione intendeva misurare e se l'applicazione di tale clausola possa costituire una minaccia per la stabilita' finanziaria. Il Comitato rende pubblici gli elementi considerati alla base della valutazione di cui al primo periodo. Il Comitato si dota delle procedure necessarie per l'effettuazione della valutazione di cui al presente comma.
