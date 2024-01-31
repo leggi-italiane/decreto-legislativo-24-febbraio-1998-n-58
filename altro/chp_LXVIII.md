@@ -1,1 +1,1 @@
-## Sezione I-ter · Trasparenza degli investitori istituzionali, dei gestori di attivi e dei consulenti in materia di voto
+## Sezione I-bis · Informazioni sull'adesione a codici di comportamento

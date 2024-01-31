@@ -1,1 +1,1 @@
-## Sezione II-bis · Societa' cooperative
+## Sezione II · Diritti dei soci

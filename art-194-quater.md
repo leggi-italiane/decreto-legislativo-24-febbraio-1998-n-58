@@ -12,7 +12,7 @@ c-bis) delle norme del regolamento (UE) n. 600/2014 richiamate dall'articolo 70,
 
 c-ter) dell'articolo 59, paragrafi 2, 3 e 5, del regolamento (UE) n. 1031/2010 e delle relative disposizioni di attuazione, richiamate dall'articolo 190, comma 2-quater;
 
-c-quater) delle norme del regolamento (UE) n. 648/2012 e del regolamento (UE) 2015/2365 richiamate dall'articolo 193-quater, commi 1, 1-bis e 1-ter;
+c-quater) delle norme del regolamento (UE) n. 648/2012, del regolamento (UE) 2015/2365 e del regolamento (UE) 2021/23 richiamate dall'articolo 193-quater, commi 1, 1-bis, 1-ter e 1-quater.
 
 c-quinquies) delle norme del regolamento (UE) 2016/1011 richiamate dall'articolo 190-bis.1, commi 1 e 3.
 
