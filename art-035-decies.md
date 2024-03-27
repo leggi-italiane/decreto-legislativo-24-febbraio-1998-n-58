@@ -1,6 +1,6 @@
 ## Art. 35-decies. · (Regole di comportamento e diritto di voto).
 
-1. Le Sgr, le Sicav e le Sicaf che gestiscono i propri patrimoni:
+1. Le Sgr, le Sicav e le Sicaf ...:
 
 a) operano con diligenza, correttezza e trasparenza nel miglior interesse degli Oicr gestiti, dei relativi partecipanti e dell'integrita' del mercato;
 

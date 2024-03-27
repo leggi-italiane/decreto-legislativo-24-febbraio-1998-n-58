@@ -1,8 +1,8 @@
-## Art. 100-ter. · (Offerte di crowdfunding).
+## Art. 100-ter. · (Offerte di crowdfunding)
 
 1. In deroga a quanto previsto dall'articolo 2468, primo comma, del codice civile, le quote di partecipazione in societa' a responsabilita' limitata possono costituire oggetto di offerta al pubblico di prodotti finanziari, anche attraverso le piattaforme di crowdfunding, nei limiti previsti dal regolamento (UE) 2020/1503.
 
-2. In alternativa a quanto stabilito dall'articolo 2470, secondo comma, del codice civile e dall'articolo 36, comma 1-bis, del decreto-legge 25 giugno 2008, n. 112, convertito, con modificazioni, dalla legge 6 agosto 2008, n. 133, per la sottoscrizione e per la successiva alienazione di quote rappresentative del capitale di societa' a responsabilita' limitata:
+2. In alternativa a quanto stabilito dall'articolo 2470, secondo comma, del codice civile e dall'articolo 36, comma 1-bis, del decreto-legge 25 giugno 2008, n. 112, convertito, con modificazioni, dalla legge 6 agosto 2008, n. 133, nonche', limitatamente alle quote rappresentative del capitale di piccole e medie imprese, dall'articolo 26, comma 2-bis, del decreto-legge 18 ottobre 2012, n. 179, convertito, con modificazioni, dalla legge 17 dicembre 2012, n. 221, per la sottoscrizione e per la successiva alienazione di quote rappresentative del capitale di societa' a responsabilita' limitata:
 
 a) la sottoscrizione puo' essere effettuata per il tramite di intermediari abilitati alla prestazione di uno o piu' dei servizi di investimento previsti dall'articolo 1, comma 5, lettere a), b), c), c-bis), ed e); gli intermediari abilitati effettuano la sottoscrizione delle quote in nome proprio e per conto dei sottoscrittori o degli acquirenti che abbiano aderito all'offerta di crowdfunding;
 

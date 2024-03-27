@@ -1,6 +1,6 @@
 ## Art. 165-ter. · (Ambito di applicazione).
 
-1. Sono soggette alle disposizioni contenute nella presente sezione le societa' italiane con azioni quotate in mercati regolamentati, di cui all'articolo 119, e le societa' italiane emittenti strumenti finanziari diffusi fra il pubblico in misura rilevante, ai sensi dell'articolo 116, le quali controllino societa' aventi sede legale in Stati i cui ordinamenti non garantiscono la trasparenza della costituzione, della situazione patrimoniale e finanziaria e della gestione delle societa', nonche' le societa' italiane con azioni quotate in mercati regolamentati o emittenti strumenti finanziari diffusi fra il pubblico in misura rilevante, le quali siano collegate alle suddette societa' estere o siano da queste controllate.
+1. Sono soggette alle disposizioni contenute nella presente sezione le societa' italiane con azioni quotate in mercati regolamentati, di cui all'articolo 119, le quali controllino societa' aventi sede legale in Stati i cui ordinamenti non garantiscono la trasparenza della costituzione, della situazione patrimoniale e finanziaria e della gestione delle societa', nonche' le societa' italiane con azioni quotate in mercati regolamentati le quali siano collegate alle suddette societa' estere o siano da queste controllate
 
 2. Si applicano le nozioni di controllo previste dall'articolo 93 e quelle di collegamento previste dall'articolo 2359, terzo comma, del codice civile.
 
@@ -42,8 +42,6 @@ g) mancanza di adeguate sanzioni penali nei confronti degli esponenti aziendali 
 
 5. I decreti di cui al comma 3 possono individuare Stati i cui ordinamenti presentino carenze particolarmente gravi con riguardo ai profili indicati alle lettere b), c) e g) del medesimo comma 3.
 
-6. Con proprio regolamento la CONSOB detta criteri in base ai quali e' consentito alle societa' italiane di cui all'articolo 119 e alle societa' italiane emittenti strumenti finanziari diffusi tra il pubblico in misura rilevante ai sensi dell'articolo 116 di controllare imprese aventi sede in uno degli Stati di cui al comma 5.
-
-A tal fine sono prese in considerazione le ragioni di carattere imprenditoriale che motivano il controllo e l'esigenza di assicurare la completa e corretta informazione societaria.
+6. Con proprio regolamento la CONSOB detta criteri in base ai quali e' consentito alle societa' italiane di cui all'articolo 119 ... di controllare imprese aventi sede in uno degli Stati di cui al comma 5. A tal fine sono prese in considerazione le ragioni di carattere imprenditoriale che motivano il controllo e l'esigenza di assicurare la completa e corretta informazione societaria.
 
 7. In caso di inottemperanza alle disposizioni emanate ai sensi dei commi 5 e 6, la CONSOB puo' denunziare i fatti al tribunale ai fini dell'adozione delle misure previste dall'articolo 2409 del codice civile.

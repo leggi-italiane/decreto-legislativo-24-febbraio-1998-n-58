@@ -18,6 +18,6 @@ d) la possibilita' di emettere frazioni di azioni, fermo restando che l'attribuz
 
 e) nel caso di Sicaf riservata e fermo restando quanto previsto dall'articolo 35-bis, comma 4, la possibilita' di effettuare i versamenti relativi alle azioni sottoscritte in piu' soluzioni, a seguito dell'impegno dell'azionista a effettuare il versamento a richiesta della Sicaf stessa in base alle esigenze di investimento.
 
-5. Alle Sicaf non si applicano gli articoli 2349, 2350, commi secondo e terzo, e 2353 del codice civile. Alle Sicaf non riservate a investitori professionali e alle categorie di investitori individuate dal regolamento di cui all'articolo 39 non si applica, altresi', l'articolo 2356 del codice civile.
+5. Alle Sicaf non si applicano gli articoli 2349, 2350, commi secondo e terzo, 2351, secondo comma, ultimo periodo, e 2353 del codice civile. Alle Sicaf non riservate a investitori professionali e alle categorie di investitori individuate dal regolamento di cui all'articolo 39 non si applica, altresi', l'articolo 2356 del codice civile.
 
 6. Le Sicaf non possono emettere obbligazioni.
