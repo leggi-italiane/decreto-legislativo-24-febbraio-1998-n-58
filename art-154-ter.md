@@ -14,6 +14,8 @@ Nelle ipotesi previste dall'articolo 2409-terdecies, secondo comma, del codice c
 
 1-ter. In deroga all'articolo 2429, primo comma, del codice civile il progetto di bilancio di esercizio e' comunicato dagli amministratori al collegio sindacale, al revisore legale o alla societa' di revisione legale, con la relazione sulla gestione, almeno quindici giorni prima della pubblicazione di cui al comma 1.
 
+1-quater. Gli emittenti quotati aventi l'Italia come Stato membro d'origine che non siano microimprese come definite all'articolo 1, comma 1, lettera l), del decreto legislativo adottato in attuazione dell'articolo 13 della legge 21 febbraio 2024, n. 15, includono, in un'apposita sezione come tale contrassegnata, nella relazione sulla gestione di cui al comma 1, le informazioni richieste dagli articoli 3 e 4 del decreto legislativo adottato in attuazione dell'articolo 13 della legge 21 febbraio 2024, n. 15, e le specifiche adottate a norma dell'articolo 8, paragrafo 4, del regolamento (UE) 2020/852 del Parlamento europeo e del Consiglio, del 18 giugno 2020. In tal caso la relazione di attestazione della conformita' della rendicontazione di sostenibilita' prevista dall'articolo 14-bis del decreto legislativo 27 gennaio 2010, n. 39, e' messa a disposizione del pubblico entro il termine di pubblicazione della relazione finanziaria annuale di cui al comma 1
+
 2. Gli emittenti quotati aventi l'Italia come Stato membro d'origine pubblicano, quanto prima possibile e comunque entro tre mesi dalla chiusura del primo semestre dell'esercizio, una relazione finanziaria semestrale comprendente il bilancio semestrale abbreviato, la relazione intermedia sulla gestione e l'attestazione prevista dall'articolo 154-bis, comma 5. La relazione sul bilancio semestrale abbreviato del revisore legale o della societa' di revisione legale, ove redatta, e' pubblicata integralmente entro il medesimo termine.
 
 3. Il bilancio semestrale abbreviato di cui al comma 2, e' redatto in conformita' ai principi contabili internazionali applicabili riconosciuti nella Comunita' europea ai sensi del regolamento (CE) n. 1606/2002. Tale bilancio e' redatto in forma consolidata se l'emittente quotato avente l'Italia come Stato membro d'origine e' obbligato a redigere il bilancio consolidato.
@@ -38,6 +40,8 @@ c) le informazioni finanziarie periodiche aggiuntive richieste non favoriscono u
 
 a) i termini e le modalita' di pubblicazione dei documenti di cui ai commi 1 e 2 e delle eventuali informazioni aggiuntive di cui al comma 5, nonche' del documento di registrazione universale ai sensi dell'articolo 9, paragrafo 12, del regolamento prospetto;
 
+a-bis) le eventuali disposizioni di attuazione del comma 1.1;
+
 b) i casi di esenzione dall'obbligo di pubblicazione delle relazioni finanziarie;
 
 c) il contenuto delle informazioni sulle operazioni rilevanti con parti correlate di cui al comma 4;
@@ -45,3 +49,5 @@ c) il contenuto delle informazioni sulle operazioni rilevanti con parti correlat
 d) le modalita' di applicazione del presente articolo per gli emittenti quote di fondi chiusi.
 
 7. Fermi restando i poteri previsti dall'articolo 157, comma 2, la Consob, nel caso in cui abbia accertato che i documenti che compongono le relazioni finanziarie di cui al presente articolo non sono conformi alle norme che ne disciplinano la redazione, puo' chiedere all'emittente di rendere pubblica tale circostanza e di provvedere alla pubblicazione delle informazioni supplementari necessarie a ripristinare una corretta informazione del mercato.
+
+7-bis. La Consob, nel caso in cui abbia accertato che le informazioni di cui al comma 1-quater non sono conformi alle norme che ne disciplinano la redazione, puo' esercitare i poteri di cui al comma 7.
