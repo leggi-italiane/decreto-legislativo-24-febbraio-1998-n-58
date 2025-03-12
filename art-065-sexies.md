@@ -1,14 +1,14 @@
-## Art. 65-sexies. · (Requisiti operativi delle sedi di negoziazione).
+## Art. 65-sexies. · (Requisiti operativi delle sedi di negoziazione)
 
-1. I mercati regolamentati e i gestori di un sistema multilaterale di negoziazione o di un sistema organizzato di negoziazione dispongono di sistemi, procedure e meccanismi efficaci atti ad assicurare che i sistemi di negoziazione:
+1. I mercati regolamentati e i gestori di un sistema multilaterale di negoziazione o di un sistema organizzato di negoziazione istituiscono e mantengono la loro resilienza operativa, conformemente agli obblighi stabiliti al capo II del regolamento (UE) 2022/2554 del Parlamento europeo e del Consiglio, del 14 dicembre 2022, per assicurare che i loro sistemi di negoziazione:
 
-a) siano resilienti e abbiano capacita' sufficiente a gestire i picchi di volume di ordini e messaggi;
+a) siano resilienti e abbiano capacita' sufficiente per gestire i picchi di volume di ordini e messaggi;
 
 b) siano in grado di garantire negoziazioni ordinate in condizioni di mercato critiche;
 
 c) siano pienamente testati per garantire il rispetto delle condizioni di cui alle lettere a) e b);
 
-d) siano soggetti a efficaci disposizioni in materia di continuita' operativa per garantire la continuita' dei servizi in caso di malfunzionamento.
+d) siano soggetti a efficaci disposizioni in materia di continuita' operativa, compresi politica e piani di continuita' operativa delle tecnologie dell'informazione e della comunicazione e piani di risposta e di ripristino relativi alle tecnologie dell'informazione e della comunicazione istituiti ai sensi dell'articolo 11 del regolamento (UE) 2022/2554, per assicurare la continuita' dei servizi in caso di malfunzionamento dei loro sistemi di negoziazione.
 
 2. I mercati regolamentati e i gestori di un sistema multilaterale di negoziazione o di un sistema organizzato di negoziazione dispongono di sistemi, procedure e meccanismi efficaci:
 
