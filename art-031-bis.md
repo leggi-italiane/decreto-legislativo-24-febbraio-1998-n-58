@@ -6,7 +6,7 @@
 
 3. L'Organismo informa tempestivamente la Consob degli atti e degli eventi di maggior rilievo relativi all'esercizio delle proprie funzioni e trasmette, entro il 31 gennaio di ogni anno, una relazione dettagliata sull'attivita' svolta nell'anno precedente e sul piano delle attivita' predisposto per l'anno in corso.
 
-4. La Consob , le altre autorita' di cui all'articolo 4, comma 1 e l'Organismo collaborano tra loro, anche mediante scambio di informazioni, al fine di agevolare lo svolgimento delle rispettive funzioni.
+4. La Consob, le altre autorita' di cui all'articolo 4, comma 1 e l'Organismo collaborano tra loro, anche mediante scambio di informazioni, al fine di agevolare lo svolgimento delle rispettive funzioni. La trasmissione di informazioni all'Organismo per le predette finalita' non costituisce, anche ai sensi delle altre leggi speciali di settore, violazione del segreto d'ufficio da parte delle predette autorita'. Le informazioni ricevute dalla Consob ai sensi del presente comma non possono essere trasmesse a terzi ne' ad altre autorita' italiane, ivi incluso il Ministero dell'economia e delle finanze, senza il consenso dell'autorita' che le ha fornite.
 
 5. Tutte le notizie, le informazioni e i dati in possesso dell'Organismo in ragione della sua attivita' di vigilanza sono coperti dal segreto d'ufficio. Sono fatti salvi i casi previsti dalla legge per le indagini relative a violazioni sanzionate penalmente.
 
