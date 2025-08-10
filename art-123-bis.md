@@ -34,9 +34,11 @@ c) i meccanismi di funzionamento dell'assemblea degli azionisti, i suoi principa
 
 d) la composizione e il funzionamento degli organi di amministrazione e controllo e dei loro comitati;
 
+d-bis) una descrizione delle politiche in materia di diversita' applicate in relazione alla composizione degli organi di amministrazione e controllo relativamente ad aspetti quali l'eta', la composizione di genere, le disabilita' o il percorso formativo e professionale, nonche' una descrizione degli obiettivi, delle modalita' di attuazione e dei risultati di tali politiche. Nel caso in cui nessuna politica sia applicata, la societa' motiva in maniera chiara e articolata le ragioni di tale scelta. Se tali informazioni sono incluse nella rendicontazione di sostenibilita' di cui agli articoli 3 e 4 del decreto legislativo adottato in attuazione dell'articolo 13 della legge 21 febbraio 2024, n. 15, gli obblighi di cui alla presente lettera si considerano assolti a condizione che un riferimento a tale rendicontazione sia inserito nella relazione sul governo societario.
+
 3. Le informazioni di cui ai commi 1 e 2 possono figurare in una relazione distinta dalla relazione sulla gestione, approvata dall'organo di amministrazione, e pubblicata congiuntamente alla relazione sulla gestione. In alternativa, la relazione sulla gestione puo' indicare la sezione del sito internet dell'emittente dove e' pubblicato tale documento.
 
-4. La societa' di revisione esprime il giudizio di cui all'articolo 14, comma 2, lettera e), del decreto legislativo 27 gennaio 2010, n. 39, sulle informazioni di cui al comma 1, lettere c), d), f), l) e m), e al comma 2, lettera b), e verifica che siano state fornite le informazioni di cui al comma 2, lettere a), c), d) e d-bis), del presente articolo.
+4. Il revisore o la societa' di revisione esprime il giudizio e rilascia la dichiarazione di cui all'articolo 14, comma 2, lettere e), e-bis) ed e-ter), del decreto legislativo 27 gennaio 2010, n. 39, sulle informazioni di cui al comma 1, lettere c), d), f), l) e m), e al comma 2, lettera b), e verifica che siano state fornite le informazioni di cui al comma 2, lettere a), c), d) e d-bis), del presente articolo.
 
 5. Le societa' che non emettono azioni ammesse alle negoziazioni in mercati regolamentati o in sistemi multilaterali di negoziazione, possono omettere la pubblicazione delle informazioni di cui ai commi 1 e 2, salvo quelle di cui al comma 2, lettera b).
 
