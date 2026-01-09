@@ -1,4 +1,4 @@
-## Art. 4-sexies.1. · (Individuazione delle autorita' nazionali competenti ai sensi del regolamento (UE) 2020/1503, relativo ai fornitori europei di servizi di crowdfunding per le imprese, e che modifica il regolamento (UE) 2017/1129 e la direttiva (UE) 2019/1937).
+## Art. 4-sexies.1. · (Individuazione delle autorita' nazionali competenti ai sensi del regolamento (UE) 2020/1503, relativo ai fornitori europei di servizi di crowdfunding per le imprese, e che modifica il regolamento (UE) 2017/1129 e la direttiva (UE) 2019/1937)
 
 1. Ai fini della disciplina sui fornitori di servizi di crowdfunding si applicano le definizioni contenute nell'articolo 2 del regolamento (UE) 2020/1503.
 
@@ -34,7 +34,7 @@ d) requisiti dei partecipanti al capitale del fornitore di servizi di crowdfundi
 
 e) verifiche nei confronti dei titolari di progetti, indicate dall'articolo 5 del regolamento (UE) 2020/1503;
 
-f) requisiti degli esponenti aziendali del fornitore di servizi di crowdfunding. Si applica, per quanto compatibile, la disciplina di cui all'articolo 13, commi 5 e 6, del presente decreto, nonche' con riferimento ai requisiti di cui all'articolo 12, paragrafo 3, lettera a), del regolamento (UE) 2020/1503 quanto disposto nel decreto adottato in attuazione dell'articolo 26, comma 3, del testo unico bancario.
+f) requisiti degli esponenti aziendali del fornitore di servizi di crowdfunding. Si applica, per quanto compatibile, la disciplina di cui all'articolo 13, commi 5, 5-bis, 6 e 6-bis,, nonche' con riferimento ai requisiti di cui all'articolo 12, paragrafo 3, lettera a), del regolamento (UE) 2020/1503 quanto disposto nel decreto adottato in attuazione dell'articolo 26, comma 3, del testo unico bancario.
 
 7. La Banca d'Italia e la Consob, per l'esercizio delle competenze e dei poteri loro attribuiti ai sensi del presente articolo, operano in modo coordinato anche al fine di ridurre al minimo gli oneri gravanti sui fornitori di servizi di crowdfunding. A tal fine, stipulano protocolli d'intesa o modificano quelli esistenti e si danno reciproca comunicazione dei provvedimenti assunti e delle irregolarita' rilevate nell'esercizio dell'attivita' di vigilanza. I protocolli d'intesa sono resi pubblici e hanno, in particolare, ad oggetto:
 
