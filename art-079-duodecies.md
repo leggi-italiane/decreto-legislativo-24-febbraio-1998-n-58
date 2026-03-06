@@ -1,4 +1,4 @@
-## Art. 79-duodecies. · (Individuazione delle autorita' nazionali competenti a svolgere le ulteriori funzioni previste dal regolamento (UE) n. 909/2014).
+## Art. 79-duodecies. · (Individuazione delle autorita' nazionali competenti a svolgere le ulteriori funzioni previste dal regolamento (UE) n. 909/2014)
 
 1. Le autorita' competenti a vigilare sull'applicazione della disciplina in materia di scritture contabili, prevista dall'articolo 3 del regolamento (UE) n. 909/2014, sono:
 
@@ -16,14 +16,16 @@ c) la Consob, per quanto riguarda gli obblighi a carico delle altre sedi di nego
 
 3. La Consob e' l'autorita' competente a vigilare sull'adempimento degli obblighi previsti dall'articolo 6, paragrafo 2, del regolamento di cui al comma 1 da parte delle Sim e delle banche italiane autorizzate all'esercizio dei servizi o delle attivita' di investimento.
 
-4. Le autorita' competenti a vigilare sull'applicazione della disciplina degli acquisti forzosi, prevista dall'articolo 7 del regolamento di cui al comma 1, sono:
+4. Le autorita' competenti a vigilare sull'applicazione della disciplina degli acquisti forzosi, prevista dall'articolo 7-bis del regolamento di cui al comma 1, sono:
 
-a) la Banca d'Italia e la Consob, per gli obblighi relativi alle operazioni compensate mediante controparte centrale, di cui all'articolo 7, paragrafo 10, lettera a), del regolamento di cui al comma 1;
+a) la Banca d'Italia e la Consob, per gli obblighi relativi alle operazioni compensate mediante controparte centrale, di cui all'articolo 7-bis, paragrafo 11, lettera a), del regolamento di cui al comma 1;
 
-b) la Banca d'Italia, per gli obblighi relativi alle operazioni non compensate mediante controparte centrale ma eseguite in una sede di negoziazione all'ingrosso di titoli di Stato, e la Consob, per le operazioni eseguite nelle altre sedi di negoziazione, di cui all'articolo 7, paragrafo 10, lettera b), del regolamento di cui al comma 1;
+b) la Banca d'Italia, per gli obblighi relativi alle operazioni non compensate mediante controparte centrale ma eseguite in una sede di negoziazione all'ingrosso di titoli di Stato, e la Consob, per le operazioni eseguite nelle altre sedi di negoziazione, di cui all'articolo 7-bis, paragrafo 11, lettera b), del regolamento di cui al comma 1;
 
-c) la Banca d'Italia, per gli obblighi relativi alle operazioni su titoli di Stato non compensate mediante controparte centrale ed eseguite al di fuori di una sede di negoziazione, e la Consob, per gli obblighi relativi alle operazioni eseguite su altri strumenti finanziari, di cui all'articolo 7, paragrafo 10, lettera c), del regolamento di cui al comma 1.
+c) la Banca d'Italia, per gli obblighi relativi alle operazioni su titoli di Stato non compensate mediante controparte centrale ed eseguite al di fuori di una sede di negoziazione, e la Consob, per gli obblighi relativi alle operazioni eseguite su altri strumenti finanziari, di cui all'articolo 7-bis, paragrafo 11, lettera c), del regolamento di cui al comma 1.
 
 5. La Consob e la Banca d'Italia ricevono i dati trasmessi dagli internalizzatori di regolamento ai sensi dell'articolo 9, paragrafo 1, primo comma, del regolamento di cui al comma 1.
 
 6. La Consob e' l'autorita' competente per vigilare sull'adempimento degli obblighi previsti dall'articolo 38, paragrafi 5 e 6, del regolamento di cui al comma 1 da parte dei partecipanti a un sistema di regolamento titoli.
+
+6-bis. La Consob e' l'autorita' competente all'assolvimento degli obblighi di comunicazione all'ESMA ai sensi dell'articolo 49, paragrafo 1, comma 3, del regolamento di cui al comma 1.

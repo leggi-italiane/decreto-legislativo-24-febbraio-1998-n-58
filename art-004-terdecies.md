@@ -12,7 +12,7 @@ d) ai soggetti che negoziano per conto proprio in strumenti finanziari diversi d
 
 1) siano market maker,
 
-2) siano membri o partecipanti di un mercato regolamentato o sistema multilaterale di negoziazione o abbiano accesso elettronico diretto a una sede di negoziazione, secondo quanto previsto dal regolamento delegato (UE) 2017/565, ad eccezione dei soggetti non finanziari che eseguono in una sede di negoziazione operazioni di cui e' oggettivamente possibile misurare la capacita' di ridurre i rischi direttamente connessi all'attivita' commerciale o all'attivita' di finanziamento della tesoreria propria o del gruppo di appartenenza;
+2) siano membri o partecipanti di un mercato regolamentato o di un sistema multilaterale di negoziazione, ad eccezione delle entita' non finanziarie che eseguono in una sede di negoziazione operazioni che siano parte della gestione della liquidita' o che siano oggettivamente misurabili in base alla capacita' di ridurre i rischi direttamente connessi all'attivita' commerciale o all'attivita' di finanziamento della tesoreria o del gruppo di appartenenza;
 
 3) applichino una tecnica di negoziazione algoritmica ad alta frequenza, o
 
@@ -38,7 +38,7 @@ ii) che prestano servizi di investimento diversi dalla negoziazione per conto pr
 
 purche':
 
-1) per ciascuno di tali casi, considerati sia singolarmente che in forma aggregata, si tratti di un'attivita' accessoria alla loro attivita' principale considerata nell'ambito del gruppo, ...;
+1) per ciascuno di tali casi, considerati sia singolarmente che in forma aggregata, si tratti di un'attivita' accessoria alla loro attivita' principale considerata nell'ambito del gruppo;
 
 1-bis) tali soggetti non siano parte di un gruppo la cui attivita' principale sia la prestazione di servizi di investimento ai sensi del presente decreto, l'esercizio di qualsiasi attivita' di cui all'allegato I della direttiva 2013/36/UE o l'attivita' di market making in relazione agli strumenti derivati su merci;
 

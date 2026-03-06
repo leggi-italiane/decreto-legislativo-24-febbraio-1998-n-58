@@ -18,11 +18,15 @@ b) per identificare, attraverso la segnalazione di membri o partecipanti o clien
 
 c) per rifiutare gli ordini che eccedono soglie predeterminate di prezzo e volume o sono chiaramente errati;
 
-d) per sospendere o limitare temporaneamente le negoziazioni qualora si registri un'oscillazione significativa nel prezzo di uno strumento finanziario nel mercato gestito o in un mercato correlato in un breve lasso di tempo;
+d) per sospendere o limitare temporaneamente le negoziazioni in situazioni di emergenza o qualora si registri un'oscillazione significativa nel prezzo di uno strumento finanziario nel mercato gestito o in un mercato correlato in un breve lasso di tempo;
 
 e) in casi eccezionali, per cancellare, modificare o correggere qualsiasi operazione;
 
 f) per controllare gli ordini inseriti, incluse le cancellazioni e le operazioni eseguite dai loro membri o partecipanti o clienti, per identificare le violazioni delle regole del sistema, le condizioni di negoziazione anormali o gli atti che possono indicare comportamenti vietati dal regolamento (UE) n. 596/2014 o le disfunzioni del sistema in relazione a uno strumento finanziario.
+
+2-bis. Il gestore di un mercato regolamentato, di un sistema multilaterale di negoziazione o di un sistema organizzato di negoziazione pubblica sul proprio sito web le informazioni relative alle circostanze che portano alla sospensione o alla limitazione delle negoziazioni e ai principi per stabilire i principali parametri tecnici utilizzati a tal fine.
+
+2-ter. Qualora il gestore di un mercato regolamentato, di un sistema multilaterale di negoziazione o di un sistema organizzato di negoziazione non sospenda o limiti le negoziazioni ai sensi del comma 2, lettera d), nonostante una significativa variazione dei prezzi che incide su uno strumento finanziario o su strumenti finanziari correlati abbia determinato condizioni di negoziazione anormali su una o piu' sedi di negoziazione, la Consob e la Banca d'Italia relativamente alle sedi di negoziazione all'ingrosso di titoli di Stato, possono adottare misure adeguate per ristabilire il normale funzionamento delle sedi di negoziazione, anche utilizzando i poteri di vigilanza di cui agli articoli 66-quater, commi 1 e 4, e 68-quinquies, comma 1, lettere b) e c).
 
 3. I mercati regolamentati e i gestori di un sistema multilaterale di negoziazione o di un sistema organizzato di negoziazione sottoscrivono accordi scritti vincolanti con i membri o partecipanti o clienti che perseguono strategie di market making sul sistema, e si adoperano affinche' un numero sufficiente di soggetti aderisca a tali accordi, in virtu' dei quali sono tenuti a trasmettere quotazioni irrevocabili a prezzi concorrenziali, con il risultato di fornire liquidita' al mercato su base regolare e prevedibile, qualora tale requisito sia adeguato alla natura e alle dimensioni delle negoziazioni nelle sedi di negoziazione in questione.
 
@@ -30,7 +34,7 @@ f) per controllare gli ordini inseriti, incluse le cancellazioni e le operazioni
 
 5. I mercati regolamentati e i gestori di un sistema multilaterale di negoziazione o di un sistema organizzato di negoziazione:
 
-a) sincronizzano, unitamente ai loro membri o partecipanti o clienti, gli orologi utilizzati per registrare la data e l'ora degli eventi che possono essere oggetto di negoziazione;
+a) LETTERA ABROGATA DAL D.LGS. 9 FEBBRAIO 2026, N. 28;
 
 b) adottano regole trasparenti, eque e non discriminatorie in materia di servizi di co-ubicazione;
 
