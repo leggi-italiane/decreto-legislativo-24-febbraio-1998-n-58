@@ -1,12 +1,6 @@
 ## Art. 46-ter. · FIA UE che investono in crediti in Italia
 
-1. I FIA UE possono investire in crediti, a valere sul proprio patrimonio, a favore di soggetti diversi da consumatori, in Italia nel rispetto delle seguenti condizioni:
-
-a) il FIA UE e' autorizzato dall'autorita' competente dello stato membro d'origine a investire in crediti, inclusi quelli erogati a valere sul proprio patrimonio, nel paese di origine;
-
-b) il FIA UE ha forma chiusa e lo schema di funzionamento dello stesso, in particolare per quanto riguarda le modalita' di partecipazione, e' analogo a quello dei FIA italiani che investono in crediti;
-
-c) le norme del paese d'origine del FIA UE in materia di contenimento e di frazionamento del rischio, inclusi i limiti di leva finanziaria, sono equivalenti alle norme stabilite per i FIA italiani che investono in crediti. L'equivalenza rispetto alle norme italiane puo' essere verificata con riferimento anche alle sole disposizioni statutarie o regolamentari del FIA UE, a condizione che l'autorita' competente dello stato membro di origine ne assicuri l'osservanza.
+1. COMMA ABROGATO DAL D.LGS. 13 MARZO 2026, N. 39.
 
 2. I gestori che gestiscono FIA UE che intendono investire in crediti a valere sul proprio patrimonio in Italia informano la Banca d'Italia all'avvio di tale operativita'.
 
@@ -14,4 +8,4 @@ c) le norme del paese d'origine del FIA UE in materia di contenimento e di frazi
 
 4. Restano ferme le disposizioni italiane applicabili ai FIA UE sulla commercializzazione di azioni o quote e in ogni altra materia non espressamente regolata dal presente articolo.
 
-5. La Banca d'Italia detta le disposizioni attuative del presente articolo.
+5. COMMA ABROGATO DAL D.LGS. 13 MARZO 2026, N. 39.
