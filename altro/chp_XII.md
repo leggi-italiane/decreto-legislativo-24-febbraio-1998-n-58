@@ -1,1 +1,1 @@
-## Sezione III · Disposizioni comuni e deroghe
+## Sezione II-bis · Societa' di partenariato in gestione interna autorizzata

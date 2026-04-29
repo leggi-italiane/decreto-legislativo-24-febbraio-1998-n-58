@@ -1,4 +1,4 @@
-## Art. 79-quaterdecies. · (Finalita' e poteri di vigilanza).
+## Art. 79-quaterdecies. · (Finalita' e poteri di vigilanza)
 
 1. La vigilanza sui depositari centrali e' esercitata dalla Consob, avendo riguardo alla trasparenza, all'ordinata prestazione dei servizi svolti dai depositari centrali, all'integrita' dei mercati e alla tutela degli investitori, e dalla Banca d'Italia, avendo riguardo alla stabilita' e al contenimento del rischio sistemico.
 
@@ -24,4 +24,6 @@ d) richiedere l'esibizione di documenti e il compimento degli atti ritenuti nece
 
 8. La Consob e la Banca d'Italia possono dettare disposizioni inerenti alle modalita' di esercizio dei poteri di vigilanza.
 
-9. Al fine di coordinare l'esercizio delle funzioni di cui al presente titolo, la Consob e la Banca d'Italia stabiliscono, mediante un protocollo di intesa, le modalita' della cooperazione e del reciproco scambio delle informazioni rilevanti, tenuto conto dell'esigenza di ridurre al minimo gli oneri gravanti sui soggetti vigilati e di assicurare l'economicita' dell'azione delle autorita' di vigilanza. Il protocollo d'intesa e' reso pubblico dalla Consob e dalla Banca d'Italia con le modalita' da esse stabilite.
+8-bis. Si applica l'articolo 79-sexies, commi 7 e 8.
+
+9. Al fine di coordinare l'esercizio delle attribuzioni previste dal regolamento di cui al comma 2 e dal presente titolo, la Consob e la Banca d'Italia stabiliscono, mediante un protocollo di intesa, le modalita' della cooperazione e del reciproco scambio delle informazioni rilevanti, tenuto conto dell'esigenza di ridurre al minimo gli oneri gravanti sui soggetti vigilati e di assicurare l'economicita' dell'azione delle autorita' di vigilanza. Il protocollo d'intesa e' reso pubblico dalla Consob e dalla Banca d'Italia con le modalita' da esse stabilite.

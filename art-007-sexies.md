@@ -1,4 +1,4 @@
-## Art. 7-sexies. · (Sospensione degli organi amministrativi).
+## Art. 7-sexies. · (Sospensione degli organi amministrativi)
 
 1. Il Presidente della Consob dispone, in via d'urgenza, ove ricorrano situazioni di pericolo per i clienti o per i mercati, la sospensione degli organi di amministrazione delle Sim e la nomina di un commissario che ne assume la gestione quando risultino gravi irregolarita' nell'amministrazione ovvero gravi violazioni delle disposizioni legislative, amministrative o statutarie. Il provvedimento assunto dal Presidente della Consob e' sottoposto all'approvazione della Commissione.
 
@@ -10,4 +10,4 @@
 
 5. Il presente articolo si applica anche alle succursali italiane di imprese di paesi terzi diverse dalle banche. Il commissario assume nei confronti delle succursali i poteri degli organi di amministrazione dell'impresa.
 
-6. Il presente articolo si applica anche alle societa' di gestione del risparmio e alle Sicav. Il Presidente della Consob dispone il provvedimento, sentito il Governatore della Banca d'Italia.
+6. Il presente articolo si applica anche ai gestori autorizzati. Il Presidente della Consob dispone il provvedimento, sentito il Governatore della Banca d'Italia.

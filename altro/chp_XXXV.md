@@ -1,1 +1,1 @@
-## Sezione III · Ammissione, sospensione ed esclusione di strumenti finanziari dalla quotazione e dalle negoziazioni
+## Sezione I · Autorizzazione del mercato regolamentato e requisiti del gestore

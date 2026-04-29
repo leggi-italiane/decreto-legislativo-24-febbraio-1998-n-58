@@ -1,1 +1,1 @@
-## Sezione VI · Mercati di crescita per le piccole e medie imprese
+## Sezione IV · Accesso alle sedi di negoziazione

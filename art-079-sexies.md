@@ -22,6 +22,8 @@ Nel caso previsto alla lettera b) del presente comma, la Banca d'Italia e la Con
 
 6. Ai sensi dell'articolo 32, paragrafo 4, del regolamento di cui al comma 1, la Banca d'Italia e la Consob individuano e rendono pubblico l'elenco delle informazioni necessarie per effettuare la valutazione prevista dal medesimo articolo.
 
+6-bis. In conformita' al regolamento di cui al comma 1 e alle relative disposizioni attuative, le controparti centrali mantengono su base continuativa un'adeguata autonomia organizzativa e decisionale rispetto ai servizi di compensazione centralizzata da esse prestati.
+
 7. Il Ministro dell'economia e delle finanze, sentite la Banca d'Italia e la Consob, determina con regolamento i requisiti di onorabilita', professionalita' e indipendenza dei soggetti che svolgono funzioni di amministrazione, direzione e controllo nella controparte centrale, in conformita' a quanto previsto dall'articolo 13. Il difetto dei requisiti determina la decadenza dalla carica.
 
 Essa e' dichiarata dal consiglio di amministrazione, dal consiglio di sorveglianza o dal consiglio di gestione entro trenta giorni dalla nomina o dalla conoscenza del difetto sopravvenuto. In caso di inerzia, la decadenza e' pronunciata dalla Banca d'Italia o dalla Consob.

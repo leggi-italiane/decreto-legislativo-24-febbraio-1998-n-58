@@ -1,1 +1,1 @@
-## Sezione IV · Accesso alle sedi di negoziazione
+## Sezione II · Organizzazione e funzionamento delle sedi di negoziazione

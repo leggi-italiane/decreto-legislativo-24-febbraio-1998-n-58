@@ -1,1 +1,1 @@
-## Sezione I · Gestione accentrata in regime di dematerializzazione
+## Sezione II · Crisi dei depositari centrali

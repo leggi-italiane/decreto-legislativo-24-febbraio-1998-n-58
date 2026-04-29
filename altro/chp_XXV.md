@@ -1,1 +1,1 @@
-## Titolo III-Bis · Gestione di portali per la raccolta di capitali per le piccole e medie imprese e per le imprese sociali Capo I Gestione di portali per la raccolta di capitali per le piccole e medie imprese e per le imprese sociali
+## CAPO III-BIS · STRUTTURE MASTER-FEEDER CAPO ABROGATO DAL D.LGS. 4 MARZO 2014, N. 44

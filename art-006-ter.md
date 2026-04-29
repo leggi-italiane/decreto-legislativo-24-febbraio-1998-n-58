@@ -1,4 +1,4 @@
-## Art. 6-ter. · (Poteri ispettivi).
+## Art. 6-ter. · (Poteri ispettivi)
 
 1. La Banca d'Italia e la Consob possono, nell'ambito delle rispettive competenze e nel rispetto delle disposizioni normative europee, effettuare ispezioni e richiedere l'esibizione dei documenti e il compimento degli atti ritenuti necessari nei confronti dei soggetti abilitati e di coloro ai quali i soggetti abilitati abbiano esternalizzato funzioni aziendali essenziali o importanti e al loro personale. Si applicano i commi 9 e 10 dell'articolo 6-bis.
 
@@ -12,7 +12,7 @@ Quando sussistono particolari necessita' e non sia possibile provvedere con riso
 
 5. Ciascuna autorita' comunica le ispezioni disposte all'altra autorita', la quale puo' chiedere accertamenti su profili di propria competenza.
 
-6. La Banca d'Italia e la Consob possono chiedere alle autorita' competenti di uno Stato UE di effettuare accertamenti presso succursali di Sim, di Sgr e di banche stabilite sul territorio di detto Stato ovvero concordare altre modalita' per le verifiche.
+6. La Banca d'Italia e la Consob possono chiedere alle autorita' competenti di uno Stato UE di effettuare accertamenti presso succursali di Sim, di gestori autorizzati e di banche stabilite sul territorio di detto Stato ovvero concordare altre modalita' per le verifiche.
 
 7. Le autorita' competenti di uno Stato UE, dopo aver informato la Banca d'Italia e la Consob, possono ispezionare, anche tramite loro incaricati, le succursali di imprese di investimento UE, di banche UE, di societa' di gestione UE e di GEFIA UE dalle stesse autorizzate, stabilite nel territorio della Repubblica. Se le autorita' di uno Stato dell'Unione europea lo richiedono, la Banca d'Italia e la Consob, nell'ambito delle rispettive competenze, procedono direttamente agli accertamenti ovvero concordano altre modalita' per le verifiche.
 

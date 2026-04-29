@@ -6,4 +6,4 @@
 
 3. La Banca d'Italia istituisce il collegio di autorita', previsto dall'articolo 18 del regolamento (UE) n. 648/2012, e lo gestisce e copresiede insieme a uno dei membri indipendenti del comitato di vigilanza della CCP di cui all'articolo 24-bis, paragrafo 2, lettera b), del medesimo regolamento.
 
-4. La Banca d'Italia e' l'autorita' competente ai sensi dell'articolo 25, paragrafo 3, lettera a), del regolamento di cui al comma 1, nell'ambito della procedura per il riconoscimento delle controparti centrali dei Paesi terzi. Il parere e' reso all'AESFEM dalla Banca d'Italia, d'intesa con la Consob.
+4. La Banca d'Italia e' l'autorita' competente ai sensi dell'articolo 25, paragrafo 3, lettera a), del regolamento di cui al comma 1, nell'ambito della procedura per il riconoscimento delle controparti centrali dei Paesi terzi. Il parere e' reso all'AESFEM dalla Banca d'Italia ....

@@ -1,10 +1,10 @@
-## Art. 6-bis. · (Poteri informativi e di indagine).
+## Art. 6-bis. · (Poteri informativi e di indagine)
 
 1. La Banca d'Italia puo' chiedere, nell'ambito delle sue competenze, ai soggetti abilitati la comunicazione di dati e notizie e la trasmissione di atti e documenti con le modalita' e nei termini dalla stessa stabiliti. La Banca d'Italia, nell'ambito delle sue competenze, puo' chiedere informazioni al personale dei soggetti abilitati, anche per il tramite di questi ultimi.
 
 2. Gli obblighi previsti dal comma 1 si applicano anche a coloro ai quali i soggetti abilitati abbiano esternalizzato funzioni aziendali essenziali o importanti e al loro personale.
 
-3. I poteri previsti dal comma 1 possono essere esercitati anche nei confronti del soggetto incaricato della revisione legale dei conti.
+3. I poteri previsti dal comma 1 possono essere esercitati anche nei confronti del soggetto incaricato della revisione legale dei conti da parte dei soggetti abilitati e degli Oicr societari in gestione esterna.
 
 4. La Consob, nell'ambito delle sue competenze, puo':
 
@@ -42,4 +42,4 @@ i) procedere al sequestro dei beni che possono formare oggetto di confisca ai se
 
 10. Tutte le notizie, le informazioni e i dati acquisiti dalla Guardia di Finanza nell'assolvimento dei compiti previsti dal comma 9 sono coperti dal segreto d'ufficio e vengono, senza indugio, comunicati esclusivamente alla Consob.
 
-11. La Banca d'Italia, nell'ambito delle sue competenze, puo' esercitare il potere previsto dal comma 4, lettera b), nei confronti degli esponenti e del personale dei soggetti abilitati. In tale caso si applica il comma 8.
+11. La Banca d'Italia, nell'ambito delle sue competenze, puo' esercitare il potere previsto dal comma 4, lettera b), nei confronti degli esponenti e del personale dei soggetti abilitati e degli Oicr societari in gestione esterna. In tale caso si applica il comma 8.0

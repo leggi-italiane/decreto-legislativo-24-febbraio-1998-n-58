@@ -1,8 +1,8 @@
-## Art. 90-ter. · (Individuazione delle autorita' nazionali competenti in materia di accesso tra sedi di negoziazione e infrastrutture di post-trading).
+## Art. 90-ter. · (Individuazione delle autorita' nazionali competenti in materia di accesso tra sedi di negoziazione e infrastrutture di post-trading)
 
 1. In materia di accesso tra sedi di negoziazione e depositari centrali:
 
-a) la Consob e' l'autorita' competente a ricevere i reclami e a svolgere, d'intesa con la Banca d'Italia, le funzioni indicate all'articolo 53, paragrafo 3, quinto comma, del regolamento (UE) n. 909/2014, quando le richieste sono presentate da sedi di negoziazione ai sensi del paragrafo 1, secondo comma, del medesimo articolo;
+a) la Consob e' l'autorita' competente a ricevere i reclami e a svolgere, sentita la Banca d'Italia, le funzioni indicate all'articolo 53, paragrafo 3, quinto comma, del regolamento (UE) n. 909/2014, quando le richieste sono presentate da sedi di negoziazione ai sensi del paragrafo 1, secondo comma, del medesimo articolo;
 
 b) la Consob e' l'autorita' competente a ricevere i reclami e a svolgere le funzioni indicate all'articolo 53, paragrafo 3, quinto comma, del regolamento (UE) n. 909/2014, quando le richieste di accesso sono presentate da depositari centrali ai sensi del paragrafo 1, primo comma, del medesimo articolo.
 

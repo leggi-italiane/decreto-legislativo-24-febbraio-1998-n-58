@@ -8,6 +8,6 @@ a) sono autorizzati a gestire nello Stato di origine FIA con caratteristiche ana
 
 b) hanno stipulato con il depositario un accordo idoneo ad assicurare a quest'ultimo la disponibilita' delle informazioni necessarie per lo svolgimento dei propri compiti.
 
-3. La Banca d'Italia, sentita la Consob, disciplina con regolamento il contenuto dell'accordo tra la societa' di gestione e il depositario previsto dal comma 2, lettera b).
+3. La Banca d'Italia ... disciplina con regolamento il contenuto dell'accordo tra la societa' di gestione e il depositario previsto dal comma 2, lettera b).
 
 4. I GEFIA UE che svolgono le attivita' previste dal comma 1 e dal capo II-ter nel territorio della Repubblica mediante stabilimento di succursali, sono tenute a rispettare le norme di condotta previste dall'articolo 35-decies e dalle relative disposizioni di attuazione e gli obblighi in materia di gestione dei conflitti di interessi adottati in attuazione dell'articolo 6, comma 2, lettera b-bis), numero 6), e comma 2-bis. La Banca d'Italia e la Consob possono chiedere, nell'ambito delle rispettive competenze, ai GEFIA UE la comunicazione di dati e notizie e la trasmissione di atti e documenti con le modalita' e nei termini dalle stesse stabiliti. La Banca d'Italia e la Consob, nell'ambito delle rispettive competenze, possono chiedere informazioni al personale dei GEFIA UE, anche per il tramite di questi ultimi.

@@ -10,8 +10,4 @@
 
 5. COMMA ABROGATO DALLA L. 5 MARZO 2024, N. 21.
 
-6. La Consob:
-
-a) puo' ... ordinare la revoca di una decisione di sospensione degli strumenti finanziari dalle negoziazioni, entro cinque giorni di mercato aperto dal ricevimento della comunicazione di cui al comma 3 se, sulla base degli elementi informativi diversi da quelli valutati, ai sensi del regolamento del mercato, dal gestore del mercato nel corso della propria istruttoria, ritiene la decisione contraria alle finalita' di cui all'articolo 62, comma 1;
-
-b) puo' chiedere al gestore del mercato regolamentato tutte le informazioni che ritenga utili per i fini di cui alla lettera a).
+6. COMMA ABROGATO DAL D.LGS. 27 MARZO 2026, N. 47.

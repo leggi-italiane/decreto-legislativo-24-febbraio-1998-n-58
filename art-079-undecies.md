@@ -14,13 +14,13 @@
 
 6-bis. Ai sensi dell'articolo 27-ter, paragrafo 4, del regolamento di cui al comma 1, la Consob e la Banca d'Italia individuano e rendono pubblico l'elenco delle informazioni necessarie per effettuare la valutazione prevista dal medesimo articolo.
 
-7. La Consob esercita, d'intesa con la Banca d'Italia, le competenze indicate dall'articolo 23 del regolamento di cui al comma 1 in qualita' di autorita' competente dello Stato membro d'origine e in qualita' di autorita' competente dello Stato membro ospitante.
+7. La Consob esercita, sentita la Banca d'Italia, le competenze indicate dall'articolo 23 del regolamento di cui al comma 1 in qualita' di autorita' competente dello Stato membro d'origine e in qualita' di autorita' competente dello Stato membro ospitante.
 
 8. Fermo restando quanto previsto dal comma 5, la Consob e la Banca d'Italia, nell'ambito delle rispettive attribuzioni, collaborano con le autorita' dello Stato membro d'origine o di quello ospitante e scambiano informazioni, ai sensi dell'articolo 24, del regolamento di cui al comma 1. Le predette autorita', nell'ambito delle rispettive attribuzioni, adottano le misure previste dal paragrafo 5 del medesimo articolo e possono effettuare ispezioni presso le succursali. Ciascuna autorita' comunica le ispezioni disposte all'altra autorita', la quale puo' chiedere di svolgere accertamenti su aspetti di propria competenza.
 
 8-bis. La Consob istituisce, gestisce e presiede il collegio di autorita' previsto dall'articolo 24-bis del regolamento di cui al comma 1.
 
-9. La Consob esercita, d'intesa con la Banca d'Italia, le competenze indicate dall'articolo 25, paragrafi 6 e 7, del regolamento di cui al comma 1.
+9. La Consob esercita ... le competenze indicate dall'articolo 25, paragrafi 6 e 7, del regolamento di cui al comma 1.
 
 9-bis. La Consob puo' adottare, d'intesa con la Banca d'Italia, le disposizioni previste dall'articolo 4-undecies, comma 4.
 

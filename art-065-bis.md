@@ -16,6 +16,8 @@ d) almeno tre membri o partecipanti o clienti concretamente attivi, ciascuno dei
 
 3. Il gestore di un sistema multilaterale di negoziazione o di un sistema organizzato di negoziazione fornisce alla Consob:
 
-a) una descrizione dettagliata del funzionamento del sistema tra cui, fatto salvo quanto previsto dall'articolo 65-quater, commi 2, 3 e 4, gli eventuali legami o la partecipazione di un mercato regolamentato, un sistema multilaterale di negoziazione, un sistema organizzato di negoziazione o un internalizzatore sistematico di proprieta' dello stesso gestore;
+a) una descrizione dettagliata del funzionamento del sistema tra cui, fatto salvo quanto previsto dall'articolo 65-quater, commi 2 e 3, gli eventuali legami o la partecipazione di un mercato regolamentato, un sistema multilaterale di negoziazione, un sistema organizzato di negoziazione o un internalizzatore sistematico di proprieta' dello stesso gestore;
 
 b) un elenco dei membri, partecipanti o clienti.
+
+3-bis. Ai sistemi multilaterali di negoziazione e ai sistemi organizzati di negoziazione si applica l'articolo 64-quater, commi 6, 6-bis e 6-ter.

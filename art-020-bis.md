@@ -16,6 +16,6 @@ d) nel caso delle Sim di classe 1, non sia stata ottenuta l'autorizzazione previ
 
 Entro sessanta giorni dalla comunicazione del provvedimento di revoca, la Sim comunica alla Banca d'Italia e alla Consob il programma di liquidazione della societa'. La Consob, sentita la Banca d'Italia, puo' autorizzare, anche contestualmente alla revoca, l'esercizio provvisorio di attivita' ai sensi dell'articolo 2487 del codice civile. L'organo liquidatore trasmette riferimenti periodici sullo stato di avanzamento della liquidazione alla Banca d'Italia e, per il periodo di eventuale esercizio provvisorio di attivita', alla Consob. La Banca d'Italia vigila sul regolare svolgimento della procedura di liquidazione. Nei confronti delle societa' in liquidazione restano fermi i poteri del Ministero dell'economia e delle finanze, della Banca d'Italia e della Consob previsti nel presente decreto.
 
-4. La revoca dell'autorizzazione all'esercizio dei servizi e delle attivita' d'investimento delle banche, nei casi previsti dal comma 2, lettere a), b) e c), e' disposta dalla Banca d'Italia, sentita la Consob.
+4. La revoca dell'autorizzazione all'esercizio dei servizi e delle attivita' d'investimento delle banche, nei casi previsti dal comma 2, lettere a), b) e c), e' disposta dalla Banca Centrale Europea o dalla Banca d'Italia, sentita la Consob, nell'ambito del riparto di competenze definito nell'articolo 19, comma 4.
 
 5. Il presente articolo si applica anche alle imprese di paesi terzi autorizzate ai sensi degli articoli 28 e 29-ter.

@@ -16,13 +16,13 @@ c) organizza e gestisce il servizio di stoccaggio centralizzato delle informazio
 
 5. La Consob, in relazione alle informazioni regolamentate, stabilisce con regolamento:
 
-a) modalita' e termini per il deposito di cui al comma 2;
+a) modalita' e termini per il deposito di cui al comma 2 , tenendo conto della necessita' di minimizzare gli oneri legati all'adempimento del deposito e verificando, nel contesto della revisione periodica prevista dall'articolo 23 della legge 28 dicembre 2005, n. 262, la disponibilita' di tecnologie che riducano tali oneri anche in considerazione dell'accessibilita' delle informazioni per il tramite del punto di accesso unico europeo (ESAP) previsto dal regolamento (UE) 2023/2859 del Parlamento europeo e del Consiglio, del 13 dicembre 2023;
 
 b) requisiti e condizioni per il rilascio dell'autorizzazione all'esercizio del servizio di diffusione, nonche' disposizioni per lo svolgimento di tale attivita', avendo riguardo agli obiettivi di cui al comma 3;
 
 c) requisiti e condizioni per il rilascio dell'autorizzazione all'esercizio del servizio di stoccaggio, nonche' disposizioni per lo svolgimento di tale attivita' che garantiscano sicurezza, certezza delle fonti d'informazione, registrazione dell'ora e della data della ricezione delle informazioni regolamentate, agevole accesso per gli utenti finali, procedure allineate con quelle previste per il deposito presso la Consob;
 
-d) la lingua in cui devono essere comunicate;
+d) la lingua in cui devono essere comunicate , tenendo conto della lingua comunemente utilizzata nel mondo della finanza internazionale anche al fine di ridurre al minimo gli oneri connessi alla comunicazione;
 
 e) eventuali esenzioni dagli obblighi di deposito, diffusione e stoccaggio in conformita' alla disciplina comunitaria.
 

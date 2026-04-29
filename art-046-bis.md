@@ -18,7 +18,7 @@ e) "capitale del FIA", i conferimenti di capitale aggregati e gli impegni non an
 
 f) "FIA che investe anche in credito", i FIA, diversi dai FIA di credito, che investono in almeno un credito.
 
-1. I FIA italiani possono investire in crediti, a valere sul proprio patrimonio ... nel rispetto delle norme del presente decreto e delle relative disposizioni attuative adottate ai sensi degli articoli 6, comma 1, e 39.
+1. I FIA italiani possono investire in crediti, a valere sul proprio patrimonio nel rispetto delle norme del presente decreto e delle relative disposizioni attuative adottate ai sensi dell'articolo 6, comma 1.
 
 1-bis. I FIA di credito e i FIA che investono anche in credito italiani non investono in crediti erogati ai seguenti soggetti:
 
@@ -36,6 +36,4 @@ d) i soggetti appartenenti al gruppo del GEFIA, salvo il caso in cui essi siano 
 
 1-quinquies. Un FIA di credito italiano puo' essere istituito in forma aperta, a condizione che il gestore del fondo sia in grado di dimostrare alla Banca d'Italia che il sistema di gestione del rischio di liquidita' del FIA di credito e' compatibile con la strategia di investimento e la politica di rimborso del FIA, in conformita' con quanto previsto dagli atti dell'Unione europea direttamente applicabili. La Banca d'Italia vieta, sentita la Consob, l'istituzione del FIA di credito in forma aperta quando ritenga che non ricorrono le condizioni previste dalla normativa europea e nazionale applicabile.
 
-1-sexies. La Banca d'Italia, sentita la Consob, detta disposizioni attuative del presente articolo e dell'articolo 46-ter.
-
-La Banca d'Italia detta disposizioni attuative dell'articolo 46-quater.
+1-sexies. La Banca d'Italia, sentita la Consob, detta disposizioni attuative del presente articolo e dell'articolo 46-ter. La Banca d'Italia detta disposizioni attuative dell'articolo 46-quater.

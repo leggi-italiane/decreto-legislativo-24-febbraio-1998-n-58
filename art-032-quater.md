@@ -1,6 +1,8 @@
 ## Art. 32-quater. · (Riserva di attivita').
 
-1. L'esercizio in via professionale del servizio di gestione collettiva del risparmio e' riservato alle Sgr, alle Sicav, alle Sicaf, alle societa' di gestione UE che gestiscono OICVM italiani, ai GEFIA UE e ai GEFIA non UE che gestiscono un FIA italiano, secondo le disposizioni del presente titolo.
+1. L'esercizio in via professionale del servizio di gestione collettiva del risparmio e' riservato alle Sgr, alle Sicav in gestione interna, alle Sicaf in gestione interna e alle societa' di partenariato in gestione interna, nonche' alle societa' di gestione UE che gestiscono OICVM italiani, ai GEFIA UE e ai GEFIA non UE che gestiscono un FIA italiano, secondo le disposizioni del presente titolo.
+
+1-bis. I GEFIA sotto soglia registrati esercitano in via professionale il servizio di gestione collettiva del risparmio esclusivamente nei limiti e alle condizioni previste dal capo I-ter del presente titolo.
 
 2. Le disposizioni del presente titolo non si applicano:
 

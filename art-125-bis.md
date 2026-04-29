@@ -24,7 +24,7 @@ c) la data indicata nell'articolo 83-sexies, comma 2, con la precisazione che co
 
 d) le modalita' e i termini di reperibilita' del testo integrale delle proposte di deliberazione, unitamente alle relazioni illustrative, e dei documenti che saranno sottoposti all'assemblea;
 
-d-bis) le modalita' e i termini di presentazione delle liste per l'elezione dei componenti del consiglio di amministrazione e del componente di minoranza del collegio sindacale o del consiglio di sorveglianza;
+d-bis) le modalita' e i termini di presentazione delle liste o delle candidature per l'elezione dei componenti del consiglio di amministrazione e del componente di minoranza del collegio sindacale o del consiglio di sorveglianza;
 
 e) l'indirizzo del sito Internet indicato nell'articolo 125-quater;
 

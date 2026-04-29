@@ -1,4 +1,4 @@
-## Art. 127-quinquies. · (Maggiorazione del voto).
+## Art. 127-quinquies. · (Maggiorazione del voto)
 
 1. Gli statuti possono disporre che sia attribuito voto maggiorato, fino a un massimo di due voti, per ciascuna azione appartenuta al medesimo soggetto per un periodo continuativo non inferiore a ventiquattro mesi a decorrere dalla data di iscrizione nell'elenco previsto dal comma 4.
 
@@ -26,4 +26,16 @@ Tale previsione trova applicazione anche nel caso di un'operazione di fusione, s
 
 10. Se lo statuto non dispone diversamente, la maggiorazione del diritto di voto si computa anche per la determinazione dei quorum costitutivi e deliberativi che fanno riferimento ad aliquote del capitale sociale. La maggiorazione non ha effetto sui diritti, diversi dal voto, spettanti in forza del possesso di determinate aliquote di capitale.
 
-11. Nei casi di fusione, scissione o trasformazione transfrontaliera ai sensi del decreto legislativo 2 marzo 2023, n. 19, o ai sensi dell'articolo 25, comma 3, della legge 31 maggio 1995, n. 218, se la societa' risultante da dette operazioni e' una societa' con azioni quotate o in corso di quotazione, lo statuto puo' prevedere che, ai fini del computo del periodo continuativo previsto al comma 1, rilevi anche il periodo di titolarita' ininterrotta prima dell'iscrizione nell'elenco previsto dal comma 4 di azioni con diritto di voto della societa' incorporata, scissa o soggetta a trasformazione comprovato dall'attestazione rilasciata da un intermediario autorizzato ovvero con altri mezzi idonei ai sensi dell'ordinamento dello Stato che disciplina la societa' incorporata, scissa o soggetta a trasformazione
+10-bis. In ogni caso, il diritto di voto maggiorato di cui ai commi 1 e 2 non ha effetto e le azioni attribuiscono un solo voto ai fini dell'assunzione delle delibere assembleari aventi ad oggetto:
+
+a) operazioni di fusione che comportino l'esclusione dei titoli dalle negoziazioni sul mercato regolamentato italiano;
+
+b) il trasferimento della sede sociale all'estero;
+
+c) l'acquisto totalitario su autorizzazione dei soci ai sensi dell'articolo 112-bis;
+
+d) le operazioni che comportano l'esclusione dalle negoziazioni delle azioni sul mercato regolamentato italiano, ai sensi dell'articolo 133, comma 1;
+
+e) il trasferimento delle negoziazioni delle azioni su un sistema multilaterale di negoziazione, ai sensi dell'articolo 133, comma 1-bis.
+
+11. Nei casi di fusione, scissione o trasformazione transfrontaliera ai sensi del decreto legislativo 2 marzo 2023, n. 19, o ai sensi dell'articolo 25, comma 3, della legge 31 maggio 1995, n. 218, se la societa' risultante da dette operazioni e' una societa' con azioni quotate o in corso di quotazione, lo statuto puo' prevedere che, ai fini del computo del periodo continuativo previsto al comma 1, rilevi anche il periodo di titolarita' ininterrotta prima dell'iscrizione nell'elenco previsto dal comma 4 di azioni con diritto di voto della societa' incorporata, scissa o soggetta a trasformazione comprovato dall'attestazione rilasciata da un intermediario autorizzato ovvero con altri mezzi idonei ai sensi dell'ordinamento dello Stato che disciplina la societa' incorporata, scissa o soggetta a trasformazione.
