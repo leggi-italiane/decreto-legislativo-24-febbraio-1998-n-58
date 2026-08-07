@@ -26,7 +26,7 @@ a) avvalersi della collaborazione delle pubbliche amministrazioni, richiedendo l
 
 a-bis) accedere direttamente, mediante apposita connessione telematica, ai dati contenuti negli elenchi di cui all'articolo 55, comma 7, del decreto legislativo 1° agosto 2003, n. 259;
 
-b) chiedere l'acquisizione presso il fornitore dei dati relativi al traffico di cui al decreto legislativo 30 giugno 2003, n. 196 , o acquisire direttamente tali dati mediante connessione telematica;
+b) chiedere l'acquisizione presso il fornitore dei dati relativi al traffico di cui al decreto legislativo 30 giugno 2003, n. 196, o acquisire direttamente tali dati mediante connessione telematica;
 
 c) richiedere la comunicazione di dati personali anche in deroga ai divieti di cui all'articolo 25, comma 1, del decreto legislativo 30 giugno 2003, n. 196;
 
@@ -58,7 +58,7 @@ a) e' deceduto l'autore della violazione;
 
 b) viene provato che gli aventi diritto sono terzi estranei all'illecito;
 
-c) l'atto di contestazione degli addebiti non e' notificato nei termini prescritti dall'articolo 187-septies, comma 1;
+c) l'atto di contestazione degli addebiti non e' notificato nei termini prescritti dall'articolo 195, comma 1;
 
 d) la sanzione amministrativa pecuniaria non e' stata applicata entro il termine di due anni dall'accertamento della violazione.
 

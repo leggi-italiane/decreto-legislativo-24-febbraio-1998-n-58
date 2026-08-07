@@ -10,6 +10,6 @@ b) violi le misure adottate dall'autorita' competente di cui all'articolo 4-ter 
 
 3. Le sanzioni amministrative pecuniarie previste al comma 2, lettere a) e b), sono aumentate fino al triplo o fino al maggiore importo di dieci volte il prodotto o il profitto conseguito dall'illecito quando, per le qualita' personali del colpevole, per l'entita' del prodotto o del profitto conseguito dall'illecito ovvero per gli effetti prodotti sul mercato, esse appaiono inadeguate anche se applicate nel massimo.
 
-4. L'applicazione delle sanzioni amministrative pecuniarie previste dal presente articolo comporta sempre la confisca del prodotto o del profitto dell'illecito. Qualora non sia possibile eseguire la confisca, la stessa puo' avere ad oggetto somme di denaro, beni o altre utilita' di valore equivalente.
+4. L'applicazione delle sanzioni amministrative previste dal presente articolo comporta sempre la confisca di una somma pari al profitto dell'illecito. Si applica, in tal caso, l'articolo 187-sexies, commi 2, 3 e 3-bis.
 
 5. COMMA ABROGATO DAL D.LGS. 3 AGOSTO 2017, N. 129.

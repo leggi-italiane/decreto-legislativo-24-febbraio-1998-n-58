@@ -10,7 +10,7 @@ b) la condotta ha contribuito a determinare la mancata ottemperanza della societ
 
 c) le violazioni riguardano obblighi imposti ai sensi dell'articolo 6, commi, 2-septies, 2-octies, 2-novies, o dell'articolo 13, ovvero obblighi in materia di remunerazione e incentivazione, quando l'esponente o il personale e' la parte interessata.
 
-2. Nei confronti dei soggetti che svolgono funzioni di amministrazione, di direzione o di controllo, nonche' del personale, nei casi in cui la loro condotta abbia contribuito a determinare l'inosservanza dell'ordine di cui all'articolo 194-quater da parte della societa' o dell'ente, si applica la sanzione amministrativa pecuniaria da euro cinquemila fino a euro cinque milioni.
+2. Nei confronti dei soggetti che svolgono funzioni di amministrazione, di direzione o di controllo, nonche' del personale, nei casi in cui la loro condotta abbia contribuito a determinare l'inosservanza dell'ordine di cui all'articolo 194-bis.1 da parte della societa' o dell'ente, si applica la sanzione amministrativa pecuniaria da euro cinquemila fino a euro cinque milioni.
 
 3. Con il provvedimento di applicazione della sanzione, in ragione della gravita' della violazione accertata e tenuto conto dei criteri stabiliti dall'articolo 194-bis, la Banca d'Italia o la Consob possono applicare la sanzione amministrativa accessoria dell'interdizione, per un periodo non inferiore a sei mesi e non superiore a tre anni, dallo svolgimento di funzioni di amministrazione, direzione e controllo presso soggetti autorizzati ai sensi del presente decreto legislativo, del decreto legislativo 1° settembre 1993, n. 385, del decreto legislativo 7 settembre 2005, n. 209, o presso fondi pensione.
 
