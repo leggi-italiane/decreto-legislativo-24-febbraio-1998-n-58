@@ -18,6 +18,8 @@ g) precedenti violazioni in materia bancaria o finanziaria commesse da parte del
 
 g-bis) la criticita' dell'indice di riferimento per la stabilita' finanziaria;
 
+g-ter) l'onere per l'autore della violazione derivante dalla duplicazione dei procedimenti e delle sanzioni di natura penale e amministrativa per la stessa condotta;
+
 h) potenziali conseguenze sistemiche della violazione;
 
 h-bis) misure adottate dal responsabile della violazione, successivamente alla violazione stessa, al fine di evitare, in futuro, il suo ripetersi.

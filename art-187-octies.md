@@ -22,21 +22,23 @@ f) procedere a perquisizioni nei modi previsti dall'articolo 33 del decreto del 
 
 4. La CONSOB puo' altresi':
 
-a) avvalersi della collaborazione delle pubbliche amministrazioni, richiedendo la comunicazione di dati ed informazioni anche in deroga ai divieti di cui all'articolo 25, comma 1, del decreto legislativo 30 giugno 2003, n. 196, ed accedere al sistema informativo dell'anagrafe tributaria secondo le modalita' previste dagli articoli 2 e 3, comma 1, del decreto legislativo 12 luglio 1991, n. 212;
+a) avvalersi della collaborazione delle pubbliche amministrazioni, richiedendo la comunicazione di dati ed informazioni ... ed accedere al sistema informativo dell'anagrafe tributaria secondo le modalita' previste dagli articoli 2 e 3, comma 1, del decreto legislativo 12 luglio 1991, n. 212;
 
-a-bis) accedere direttamente, mediante apposita connessione telematica, ai dati contenuti negli elenchi di cui all'articolo 55, comma 7, del decreto legislativo 1° agosto 2003, n. 259;
+a-bis) accedere direttamente, mediante apposita connessione telematica, ai dati contenuti negli elenchi di cui all'articolo 98-undetricies, comma 1, del decreto legislativo 1° agosto 2003, n. 259;
 
 b) chiedere l'acquisizione presso il fornitore dei dati relativi al traffico di cui al decreto legislativo 30 giugno 2003, n. 196, o acquisire direttamente tali dati mediante connessione telematica;
 
-c) richiedere la comunicazione di dati personali anche in deroga ai divieti di cui all'articolo 25, comma 1, del decreto legislativo 30 giugno 2003, n. 196;
+c) richiedere la comunicazione di dati personali anche in relazione a servizi telematici o di telecomunicazione acceduti on-line;
 
-d) avvalersi, ove necessario, dei dati contenuti nell'anagrafe dei conti e dei depositi di cui all'articolo 20, comma 4, della legge 30 dicembre 1991, n. 413, secondo le modalita' indicate dall'articolo 3, comma 4, lettera b), del decreto-legge 3 maggio 1991, n. 143, convertito, con modificazioni, dalla legge 5 luglio 1991, n. 197, nonche' acquisire anche mediante accesso diretto i dati contenuti nell'archivio indicato all'articolo 13 del decreto-legge 15 dicembre 1979, n. 625, convertito, con modificazioni, dalla legge 6 febbraio 1980, n. 15;
+d) avvalersi, ove necessario, dei dati contenuti nell'anagrafe dei conti e dei depositi di cui all'articolo 20, comma 4, della legge 30 dicembre 1991, n. 413 ... nonche' acquisire anche mediante accesso diretto i dati contenuti nell'archivio indicato all'articolo 13 del decreto-legge 15 dicembre 1979, n. 625, convertito, con modificazioni, dalla legge 6 febbraio 1980, n. 15;
 
-e) accedere direttamente, mediante apposita connessione telematica, ai dati contenuti nella Centrale dei rischi della Banca d'Italia, di cui alla deliberazione del Comitato interministeriale per il credito e il risparmio del 29 marzo 1994, pubblicata nella Gazzetta Ufficiale n. 91 del 20 aprile 1994.
+e) accedere direttamente, mediante apposita connessione telematica, ai dati contenuti nella Centrale dei rischi della Banca d'Italia, di cui alla deliberazione del Comitato interministeriale per il credito e il risparmio del 29 marzo 1994, pubblicata nella Gazzetta Ufficiale n. 91 del 20 aprile 1994 ;
 
 e-bis) avvalersi, ove necessario, anche mediante connessione telematica, dei dati contenuti nell'apposita sezione dell'anagrafe tributaria di cui all'articolo 7, sesto comma, del decreto del Presidente della Repubblica 29 settembre 1973, n. 605.
 
-5. I poteri di cui al comma 3, lettere d) e f), e al comma 4, lettera b), sono esercitati previa autorizzazione del procuratore della Repubblica. Detta autorizzazione e' necessaria anche in caso di esercizio dei poteri di cui al comma 3, lettere b) ed e), e al comma 4, lettera c), nei confronti di soggetti diversi dai soggetti abilitati e dagli altri soggetti vigilati ai sensi del regolamento (UE) n. 596/2014 e del presente decreto.
+5. I poteri di cui al comma 3, lettere d) e f), e al comma 4, lettera b), sono esercitati previa autorizzazione del giudice. Detta autorizzazione e' necessaria anche in caso di esercizio dei poteri di cui al comma 3, lettere b) ed e), e al comma 4, lettera c), nei confronti di soggetti diversi dai soggetti abilitati , dagli amministratori di indici di riferimento o contributori sottoposti a vigilanza e dagli altri soggetti vigilati ai sensi del regolamento (UE) n. 596/2014 e del presente decreto.
+
+5-bis. Entro il termine di conservazione stabilito dalla legge, la richiesta di cui al comma 4, lettera b), puo' avere a oggetto esclusivamente dati riguardanti soggetti nei confronti dei quali la Consob ha precedentemente acquisito indizi di colpevolezza e relativi a un periodo temporale strettamente correlato alle esigenze di accertamento della violazione.
 
 6. Qualora sussistano elementi che facciano presumere l'esistenza di violazioni delle norme del regolamento (UE) n. 596/2014 e del presente titolo, la Consob puo' anche in via cautelare:
 
